@@ -1,0 +1,1375 @@
+{
+  "acharya2025star": [
+    "Star Attention splits long inputs into blocks that can be processed across hosts.",
+    "Shared anchors help connect the local block computations before the query attends across the cached context.",
+    "The evaluation measures efficiency and quality on long-sequence inference."
+  ],
+  "adnan2024keyformer": [
+    "KeyFormer reduces KV-cache size by selecting historical tokens that are important for generation.",
+    "It uses attention-based scores to maintain a compact set of key tokens alongside recent context.",
+    "The evaluation compares efficiency and output quality at reduced budgets."
+  ],
+  "agarwal2025gpt": [
+    "The model card describes two open-weight GPT-OSS reasoning models based on a mixture-of-experts Transformer.",
+    "It documents design and training choices alongside performance and safety evaluations.",
+    "The survey indexes the models because their attention operator incorporates an explicit sink alternative."
+  ],
+  "alzubayer2026plumbing": [
+    "The authors reproduce interventions on the GPT-2 circuit that routes attention to the first position.",
+    "They find that more than one pathway can supply a useful sink key.",
+    "Removing the query bias weakens the sink while leaving a substantial part of the effect in their setting."
+  ],
+  "aman2025bitmar": [
+    "BitMar pairs quantized text and vision encoders with a compact episodic memory for multimodal generation.",
+    "Its decoder combines retrieved representations with sink-anchored sliding-window attention for long or streamed inputs.",
+    "The paper evaluates the design as a memory-conscious option for image captioning and understanding."
+  ],
+  "an2025systematic": [
+    "The authors distinguish different kinds of systematically recurring activation outliers in language models.",
+    "They examine their location, function, and development during training.",
+    "The results show why treating all outliers as interchangeable can obscure both mechanisms and compression costs."
+  ],
+  "armstrong2026written": [
+    "The study asks how an earlier generated answer biases later answers.",
+    "It removes a representation direction associated with self-commitment.",
+    "Leaving the first-token state unedited retains much of the behavioral effect while reducing the perplexity cost."
+  ],
+  "arxiv2602_07775": [
+    "Rolling Sink manages bounded video diffusion caches when inference extends beyond the training horizon.",
+    "It combines a rolling anchor policy with a schedule for keeping useful semantic context.",
+    "The reported comparisons quantify one- and five-minute rollouts and show a longer qualitative example."
+  ],
+  "arxiv2603_09616": [
+    "The study identifies collapsed attention heads in ALiBi-based BLOOM models using entropy and BOS allocation.",
+    "It reinitializes selected projections and retrains only designated parameters.",
+    "The experiments examine whether local repair can restore more useful attention behavior."
+  ],
+  "arxiv2605_17887": [
+    "OASIS introduces null routes at both the token and depth levels of attention residuals.",
+    "It adjusts depth attention using centered statistics from the token-level null route.",
+    "The design tests whether explicit abstention can reduce sink-like concentration at both levels."
+  ],
+  "arxiv2605_22372": [
+    "ASAP treats an attention sink as a reference point for finding redundant visual tokens.",
+    "It estimates diffusion distances from cumulative attention, clusters tokens around the sink, and pools nearby background features.",
+    "The training-free reduction improves throughput in the tested image, video, and vision-language models."
+  ],
+  "arxiv2605_25799": [
+    "Token Importance Recalibration targets attention concentration during source-free adaptation of CLIP to few-shot domains.",
+    "It reweights visual tokens based on how discriminative they are for the target classes.",
+    "The experiments connect reduced reliance on class-indiscriminate tokens to better transfer accuracy within that setting."
+  ],
+  "arxiv2606_02378": [
+    "The paper follows attention development across checkpoints in Pythia, OLMo, and OLMoE.",
+    "It measures when first-token attraction appears and how it spreads through layers.",
+    "The resulting trajectories differ across the evaluated architectures, even at similar model sizes."
+  ],
+  "arxiv2606_06521": [
+    "The paper analyzes probability underflow during FP8 attention when large early logits dominate online softmax scaling.",
+    "It connects that problem to how probability casting represents smaller non-sink weights.",
+    "The analysis explains the effects of block order and power-of-two scaling."
+  ],
+  "arxiv2607_00434": [
+    "Information-Regularized Attention controls how visual information enters intermediate transformer states during multimodal instruction tuning.",
+    "It learns stochastic value representations and regularizes them in proportion to their uncertainty.",
+    "The tested models exhibit less visual attention sinking than ordinary full-parameter fine-tuning."
+  ],
+  "arxiv2607_01707": [
+    "LASER trains vision-language models to keep attention on useful visual evidence.",
+    "Its reward also discourages excessive visual-sink attention, conditioned on correct answers.",
+    "The experiments measure whether the combined reward improves visual grounding and reasoning."
+  ],
+  "arxiv2608_11805": [
+    "Hybrid Gated Attention combines input-based and post-attention gates.",
+    "The gates can interact across heads, with a learned null location incorporated into the operator.",
+    "The paper evaluates the resulting design as a way to manage unreliable or unwanted attention updates."
+  ],
+  "arxiv2608_12149": [
+    "Hybrid Gated DeltaNet models exhibit residual spikes before full attention and sometimes carry them across linear-attention blocks.",
+    "The paper traces how the states are written, maintained, and canceled.",
+    "Coordinate edits test their role in retrieval at fixed checkpoints."
+  ],
+  "arxiv2609_00746": [
+    "The paper links attention-sink strength in base language models to text capability changes after vision-language adaptation.",
+    "The degradation varies with input format.",
+    "Native QK normalization is associated with protection, while the tested post-training changes fail to reproduce it."
+  ],
+  "arxiv2609_01004": [
+    "SinkPruner pools selected visual activation outliers into a proxy before pruning.",
+    "It then retains diverse image tokens and uses text signals to refine selection.",
+    "The evaluation studies visual-token reduction without retraining the multimodal model."
+  ],
+  "arxiv2609_08574": [
+    "SinkProbe measures attention mass, massive activations, position-resolved recall, and recency bias at very long context lengths.",
+    "A controlled comparison across four small architectures finds that these measurements can move independently and that gating does not reproduce all previously reported effects.",
+    "The conclusions concern the tested scale and training setup."
+  ],
+  "arxiv2609_16795": [
+    "AREA filters image relevance signals that are distorted by visual sinks.",
+    "It varies the amount of cropped or selected evidence using entropy and sink mass.",
+    "The method tests an adaptive policy in frozen multimodal language models."
+  ],
+  "arxiv2609_23314": [
+    "ValueDiff ranks cached values by how far they lie from their mean.",
+    "It uses that geometry to choose which states survive eviction in sink-suppressed models.",
+    "The method shifts the retention signal from raw attention toward how distinctive a stored value is."
+  ],
+  "arxiv2609_23585": [
+    "The paper compares BOS-attention head rankings before and after four-bit NF4 weight quantization.",
+    "Global order is more stable than the exact set of top-ranked heads.",
+    "Domain and layer differences qualify when the same heads can be selected after quantization."
+  ],
+  "arxiv2610_06012": [
+    "The paper uses a probability-weighted token-difference operator to analyze attention geometry.",
+    "It separates sink-biased attention mass from the centered structure of token routing.",
+    "The resulting spectral measurements are used to estimate uncertainty."
+  ],
+  "arxiv2610_11469": [
+    "SAGE measures visual sink positions that persist across prompts and model depth.",
+    "It applies different logit offsets inside and outside a region of interest during decoding.",
+    "The paper tests visual grounding with the backbone frozen."
+  ],
+  "arxiv2610_22975": [
+    "Sink-Sparse Hybrid Attention uses a reusable attention mask that preserves important positions in image and video diffusion transformers.",
+    "A lightweight pooled KV branch supplies information from outside the sparse mask.",
+    "The inference-only change accelerates the tested generators while keeping their weights and sampling schedules fixed."
+  ],
+  "bae2026affine": [
+    "Affine-Scaled Attention relaxes the fixed unit sum of standard attention weights.",
+    "Its design allows the operator to control update magnitude separately from the distribution across tokens.",
+    "The paper evaluates whether this flexibility makes Transformer training more stable."
+  ],
+  "baek2025large": [
+    "This study identifies attention heads that recover text embedded in images and compares them with general retrieval heads.",
+    "Masking and downstream interventions support a distinct role for OCR heads.",
+    "Redistributing sink-token values within these heads improves performance on the tasks examined."
+  ],
+  "bai2025does": [
+    "The study compares BERT and RoBERTa under sequential learning.",
+    "It analyzes attention paid to sink positions as tasks accumulate.",
+    "The comparison motivates attention calibration and examines whether stronger performance on individual tasks transfers to better retention during continual learning."
+  ],
+  "bandyopadhyay2025block": [
+    "Block Cascading overlaps the denoising of consecutive blocks in autoregressive video generation.",
+    "Later blocks begin using partially denoised context from their predecessors.",
+    "Experiments show higher throughput across several block-causal pipelines without a significant quality drop in the reported comparisons."
+  ],
+  "barbero2024transformers": [
+    "The paper studies how information from a long input reaches the final token in a causal Transformer.",
+    "The analysis models a bottleneck in propagating many earlier signals through the same representation.",
+    "It relates this constraint to performance on language tasks."
+  ],
+  "barbero2025llms": [
+    "The authors ask whether first-token attention helps prevent excessive mixing of token representations.",
+    "They compare how a small input change propagates with and without the first-token anchor.",
+    "Their tests support a mixing-control interpretation in the evaluated models."
+  ],
+  "binkowski2026attention": [
+    "The paper evaluates attention sinks as internal signals for detecting hallucinations.",
+    "It investigates how attention to these positions differs between more and less reliable responses.",
+    "The study connects an empirical detector to interpretable properties of the attention maps."
+  ],
+  "blayney2026looped": [
+    "The authors trace what happens when the same layers run repeatedly in recurrent-depth language models, using attention profiles and residual-state trajectories.",
+    "The fraction of heads exceeding a first-position attention threshold often follows a similar pattern within successive passes of the shared block. The paper also measures concentration at other positions and analyzes when hidden-state convergence can stabilize attention."
+  ],
+  "bondarenko2021understanding": [
+    "The study links large activation ranges in BERT to attention patterns that often emphasize the separator token.",
+    "It evaluates several quantization remedies, including per-embedding-group quantization, on GLUE."
+  ],
+  "bondarenko2023quantizable": [
+    "Some vision and language heads concentrate attention while contributing a small update.",
+    "The authors connect this behavior to extreme activations that make quantization difficult.",
+    "They test clipping or gating mechanisms that let a head suppress its update without routing all probability through ordinary tokens."
+  ],
+  "bruce2026spread": [
+    "This study explains why adding patches at higher image resolution can dilute existing attention concentrations.",
+    "A test-time logit rescaling based on the change in token count partially restores register mass and recovers some accuracy.",
+    "Gains on controlled models without sink slots show that the rescaling also addresses broader attention dilution."
+  ],
+  "bu2025value": [
+    "Value-State Gated Attention computes gates from value states and applies them before aggregation.",
+    "The mechanism separates the treatment of low-value states from query-side output gating.",
+    "Experiments track extreme-token patterns, model performance, and quantization behavior."
+  ],
+  "bui2026trimkv": [
+    "TRIM-KV learns cache eviction scores with lightweight gates on a frozen language model.",
+    "Retention is optimized around future usefulness under a fixed budget.",
+    "In some heads the learned policy keeps initial tokens without enforcing a shared fixed prefix."
+  ],
+  "cai2024pyramidkv": [
+    "PyramidKV observes that attention often becomes more concentrated as information passes into deeper layers.",
+    "It consequently assigns different KV budgets across layers instead of keeping a uniform cache size.",
+    "The policy is evaluated on long-context inference with compressed caches."
+  ],
+  "cakar2026statespace": [
+    "State Space Attention learns which context states to retain under a memory budget.",
+    "On multi-key variable tracking, it approaches the performance of a strong query-aware cache baseline.",
+    "The comparison distinguishes learned retention from policies that can inspect the question before selecting tokens."
+  ],
+  "cancedda2024spectral": [
+    "The paper partitions embedding and unembedding directions by their singular spectra.",
+    "These filters help analyze intermediate signals that are difficult to interpret through a standard logit lens.",
+    "The study uses the framework to examine attention sinks and other internal computations."
+  ],
+  "cao2026mlv": [
+    "MLV-Edit processes minute-scale video edits in segments.",
+    "It aligns motion fields across adjacent segments and retains global reference frames as attention anchors to curb structural drift.",
+    "The reported comparisons assess temporal stability and fidelity to the edit."
+  ],
+  "cappellazzo2025mitigating": [
+    "Audio-visual speech models exhibit sinks at both the beginning of a sequence and intermediate low-semantic tokens.",
+    "The study links the intermediate cases to shared activation features and similarity to the beginning-of-sequence representation.",
+    "A decorrelation loss weakens these sinks and improves word error rate under aggressive feature downsampling."
+  ],
+  "chen2024prefixquant": [
+    "PrefixQuant isolates token-wise outliers using prefixed tokens.",
+    "The intervention reduces the scale range that quantization must cover for ordinary tokens.",
+    "The authors compare static and dynamic low-precision settings for weights, activations, and KV states."
+  ],
+  "chen2024rotary": [
+    "The study uses rotary frequency structure to probe query and key weights.",
+    "It relates different positional components to syntactic and higher-level semantic patterns.",
+    "The analysis provides a way to connect attention features to their representation in model weights."
+  ],
+  "chen2025edgeinfinite": [
+    "EdgeInfinite is designed to process long sequences on memory-constrained devices.",
+    "It changes how historical states are retained and made available instead of keeping a full cache.",
+    "Experiments examine whether this policy can sustain long generations with manageable memory."
+  ],
+  "chen2025magicpig": [
+    "MagicPIG uses locality-sensitive hashing to sample cached entries likely to matter to a query.",
+    "It estimates attention over the retrieved subset instead of scanning the entire cache.",
+    "The work tests how sampling changes memory bandwidth and generation accuracy."
+  ],
+  "chen2025omnisparse": [
+    "OmniSparse sparsifies queries, keys, and values with a policy used during both training and inference.",
+    "It prunes redundant queries using a distinction between locally focused and more active queries, then adapts KV retrieval by head.",
+    "Long-video experiments measure the resulting prefill and decoding savings against full attention."
+  ],
+  "chen2025vision": [
+    "Post Hoc Registers distills a pretrained vision transformer into a student augmented with registers.",
+    "Augmented views passed through a frozen teacher produce denoised dense features that supervise the student.",
+    "Training a limited subset of parameters reduces artifacts and improves tested depth and segmentation probes."
+  ],
+  "chen2026attention": [
+    "The authors study attention sinks from the perspective of backpropagation.",
+    "They analyze how attention allocation and large residual norms influence gradients in pre-normalized Transformers.",
+    "This links an apparently forward-pass phenomenon to the way training updates are distributed."
+  ],
+  "chen2026spikefree": [
+    "The authors find that normalized spike states can supply reproducible sink keys with small values.",
+    "InsertQuant clips large activations and restores calibrated key/value and residual contributions.",
+    "The design targets quantization error while preserving the computations that the spikes supported."
+  ],
+  "chen2026vocabulary": [
+    "Inert visual tokens map to a small, fixed set of vocabulary entries across layers in the tested models.",
+    "The paper excludes those tokens when identifying heads that attend to informative visual content.",
+    "Its training-free HAVAE intervention reinforces the selected heads and improves hallucination benchmarks."
+  ],
+  "cheng2026longstream": [
+    "LongStream treats attention-sink reliance, drift, and cache saturation as problems for long visual-geometry sequences.",
+    "Cache-consistent training and periodic refresh reduce the mismatch between short training and long streaming inference.",
+    "The authors demonstrate reconstruction on kilometer-scale trajectories at real-time rates."
+  ],
+  "chenvocabulary": [
+    "Logit-lens probes find that visual sink tokens repeatedly map to a small set of low-information words.",
+    "The authors use this signal to identify sinks and select heads for an inference-time intervention that strengthens visual grounding."
+  ],
+  "choi2026sinks": [
+    "This study distinguishes visual sinks that originate in the vision encoder from those that arise deeper in the language model.",
+    "Perturbations show that sinks can supply scene-level priors while competing with local evidence.",
+    "Layer-wise Sink Gating learns to balance their contribution against other visual tokens with the backbone frozen."
+  ],
+  "clark2019does": [
+    "BERT heads attend to delimiter tokens, fixed relative offsets, and linguistic relations such as coreference.",
+    "An attention-based probe shows that some of these patterns carry substantial syntactic information."
+  ],
+  "cui2026lol": [
+    "LoL studies sink collapse, where long video generation repeatedly returns to the appearance or motion of an anchor frame.",
+    "It relates this pattern to synchronized attention across heads under rotary position encoding and perturbs the position encoding by head.",
+    "The authors report reduced collapse and show hour-scale examples under the tested conditions."
+  ],
+  "dai2026revealing": [
+    "The study tracks how attention-prioritized tokens change during masked diffusion language modeling.",
+    "Shallow layers use these floating tokens to organize global structure, whereas deeper layers emphasize content.",
+    "The authors relate the resulting division of labor to in-context learning on the evaluated tasks."
+  ],
+  "darcet2024vision": [
+    "This paper identifies high-norm artifacts in weakly informative image regions across supervised and self-supervised vision transformers.",
+    "Learned registers give the model dedicated positions for the internal computations previously placed at some patch positions.",
+    "This yields cleaner dense feature maps and improves several localization and dense prediction tasks."
+  ],
+  "deepseekai2026deepseekv4": [
+    "The DeepSeek-V4 report describes a mixture-of-experts family designed for million-token contexts.",
+    "It combines compressed and sparse attention to lower the cost of processing long histories.",
+    "The report evaluates long-context capabilities alongside training and deployment efficiency."
+  ],
+  "delisle2026saeconfound": [
+    "Massive activations can cause a single principal component to dominate sparse-autoencoder reconstruction metrics.",
+    "The authors bypass that component during training and also test a post-hoc feature filter.",
+    "Their experiments show why high reconstruction scores can coexist with unstable learned features."
+  ],
+  "deng2025unigist": [
+    "UniGist compresses long contexts at the sequence level by consolidating information before discarding token-level KV entries.",
+    "The design aims to keep the resulting cache compatible with efficient hardware layouts.",
+    "The study measures compression, throughput, and retained contextual quality."
+  ],
+  "deng2026lt2": [
+    "LT2 combines repeated Transformer blocks with efficient attention mixers.",
+    "Its full-attention reference shows stronger first-token attention and larger residual peaks over successive loops.",
+    "Retrained output gates weaken those effects, while hybrid experiments separately report improved perplexity."
+  ],
+  "desai2026vattention": [
+    "vAttention uses sampling to check whether a sparse computation approximates full attention.",
+    "The design responds to variation in sparse-attention accuracy across queries and heads.",
+    "It evaluates how verification affects inference efficiency and approximation quality."
+  ],
+  "dong2024exploring": [
+    "The study separates positional vectors from other components of language-model hidden states and measures their effect on attention beyond the training window.",
+    "It uses the results to devise two training-free extensions based on replacing positional vectors or widening attention."
+  ],
+  "dong2025hymba": [
+    "Hymba combines attention heads and state-space heads within small language models.",
+    "Learned memory tokens and cross-layer KV sharing complement a partial sliding-window design.",
+    "A controlled comparison reports favorable accuracy, cache size, and throughput for the hybrid architecture."
+  ],
+  "duanmu2024skvq": [
+    "SKVQ combines low-bit quantization of cached states with special handling of a recent window.",
+    "Its design exploits the fact that recent and older context need not use the same precision.",
+    "The authors evaluate memory savings and long-generation quality."
+  ],
+  "elawady2024relic": [
+    "ReLIC studies in-context reinforcement learning for embodied agents with very long histories.",
+    "Its recipe lets a policy use interaction experience from the current environment during later decisions.",
+    "Experiments scale the available history to tens of thousands of steps."
+  ],
+  "fan2025visipruner": [
+    "VisiPruner uses the observation that visual and textual information interact in distinct stages across depth.",
+    "Shallow layers register task intent, a subset of visual tokens drives fusion in middle layers, and deeper layers emphasize linguistic refinement.",
+    "The training-free method prunes visual computation differently across those stages."
+  ],
+  "fang2025artificial": [
+    "The paper introduces a memory architecture inspired by complementary short- and long-term stores.",
+    "It combines compact memory with access to selected detailed history.",
+    "The design is evaluated as a compromise between fixed-size recurrent memory and an ever-growing Transformer cache."
+  ],
+  "feng2026edit": [
+    "EDIT separates patch self-attention from the classification token’s cross-attention in a layer-aligned encoder–decoder.",
+    "The decoder reads progressively deeper encoder features.",
+    "The resulting model improves on the evaluated DeiT-III baselines in classification and transfer."
+  ],
+  "fesser2026unifyingsinks": [
+    "Value interventions distinguish near-null sinks from those that broadcast shared information in pretrained vision transformers.",
+    "Gating, registers, and a position-free global pathway reorganize these functions in different ways.",
+    "Dense prediction probes favor an explicit pathway for shared communication over sink count as an isolated target."
+  ],
+  "fu2025h2eal": [
+    "H2EAL co-designs an accelerator and a hybrid sparse attention policy for long-context language-model inference.",
+    "It addresses the cost of moving KV data from memory.",
+    "The study evaluates hardware efficiency together with the model effects of restricted attention."
+  ],
+  "fu2025sliding": [
+    "SWAT trains a Transformer with sliding-window attention, sigmoid weighting, and a combination of ALiBi and rotary position encodings.",
+    "The authors connect the design to reducing sink concentration and compare its efficiency and accuracy against recurrent alternatives on eight benchmarks."
+  ],
+  "fu2026attention": [
+    "Lazy Attention combines position-aware biases with Elastic-Softmax, which offsets normalized weights before rectification.",
+    "The authors analyze attention overload and the tendency to allocate mass even when few tokens matter.",
+    "Component comparisons report sink weights, validation loss, and task performance."
+  ],
+  "fu2026attention2": [
+    "The paper relates uneven head activity to the way attention heads use a sink.",
+    "It interprets some patterns as a native form of conditional computation within attention.",
+    "A sink-aware training strategy is proposed to counter head collapse."
+  ],
+  "fu2026wherebits": [
+    "WhereBits compares visual routing under a question and under a generic prompt.",
+    "It converts that difference into a signal for choosing layers and locating image evidence.",
+    "The selected signals drive localization and zoom-in at inference time."
+  ],
+  "gan2025unleashing": [
+    "DiTF extracts visual correspondences from diffusion transformers by controlling channels with massive activations.",
+    "It uses adaptive layer normalization to localize and rescale these features and can discard particularly disruptive channels.",
+    "The resulting representations improve the tested matching tasks without training a new backbone."
+  ],
+  "gao2025softplus": [
+    "The authors replace standard softmax with a softplus-based attention rule and reweight its outputs.",
+    "They study how this operator behaves when contexts exceed training lengths.",
+    "The experiments compare extrapolation quality and the stability of attention across lengths."
+  ],
+  "ge2023model": [
+    "The paper profiles a model’s attention heads before choosing a KV-cache policy.",
+    "It uses observed differences among modules to decide which context each needs to retain.",
+    "The proposed compression reduces memory without changing the pretrained parameters."
+  ],
+  "ge2025little": [
+    "The paper studies partial contexts as a way to lower the costs of long-context training and serving.",
+    "It couples context extension with a policy that uses only selected parts of the history.",
+    "The evaluation examines how much quality can be preserved without processing every position in the same way."
+  ],
+  "geshkovski2023emergence": [
+    "The paper models self-attention as a dynamical system of interacting token representations.",
+    "It analyzes how iterated updates can make tokens converge into clusters.",
+    "The theory gives a controlled example of how repeated attention can reduce representational diversity."
+  ],
+  "gu2025attention": [
+    "The study varies model, data, and training choices to examine when first-token attention emerges.",
+    "It measures sink concentration during training instead of assuming it is present from initialization.",
+    "The comparisons identify conditions that encourage or weaken the phenomenon."
+  ],
+  "gu2025obcache": [
+    "OBCache ranks cached tokens by their estimated effect on an attention output.",
+    "This replaces a heuristic that considers accumulated attention alone.",
+    "The paper evaluates whether output-sensitive pruning preserves more useful context at a given cache budget."
+  ],
+  "guo2024active": [
+    "The paper interprets extreme-token patterns through input-dependent active and dormant attention behavior.",
+    "In the dormant regime, a head can route strongly to a sink while contributing little to the output.",
+    "The authors use interventions to test whether the same head plays different roles across inputs."
+  ],
+  "guo2024attention": [
+    "The paper compares attention allocation with the magnitude of the value states that actually enter the output.",
+    "It argues that attention scores alone can overestimate the importance of some tokens.",
+    "A value-aware criterion is evaluated for KV-cache reduction."
+  ],
+  "gurnee2024universal": [
+    "The authors compare neuron behavior across independently trained GPT-2 models.",
+    "They identify features that recur in different checkpoints and investigate what they do.",
+    "The study supplies a basis for distinguishing model-specific pathways from more general patterns."
+  ],
+  "han2024lm": [
+    "LM-Infinite modifies which positions a pretrained model can attend to at long lengths.",
+    "Its mask preserves early anchors and local context under a bounded distance policy.",
+    "It evaluates zero-shot extrapolation to inputs beyond the training window."
+  ],
+  "han2026zerotuning": [
+    "ZeroTuning modifies how a frozen language model uses its initial token.",
+    "It uses that common target in place of task-specific heuristics for picking important tokens.",
+    "The work tests whether this simple inference-time change can improve downstream performance."
+  ],
+  "hanevolving": [
+    "The method treats token importance as a quantity that evolves as decoding proceeds.",
+    "It accumulates sparse signals across steps and propagates query-aware selections using retrieval heads.",
+    "The evaluations measure both long-context quality and end-to-end speed."
+  ],
+  "he2025task": [
+    "Task-KV uses the different functions of attention heads to allocate cache resources by task.",
+    "The policy preserves context according to the kind of inference being performed.",
+    "The evaluation contrasts task-aware retention with a uniform cache policy."
+  ],
+  "he2025trianglemix": [
+    "TriangleMix reduces prefill work by using a static triangular attention pattern in layers where most query positions contribute little to later decoding.",
+    "Other layers retain dense attention.",
+    "The reported experiments find largely preserved task quality and lower time to first token, including when combined with dynamic sparsity."
+  ],
+  "hong2026dump": [
+    "DUMP adds trainable prefix tokens to both queries and passages in a retrieval encoder.",
+    "The prefixes are learned with the existing contrastive objective.",
+    "Final-layer diagnostics show changes in token norms and attention routing as the model learns to use the new positions."
+  ],
+  "hongvariance": [
+    "The study examines how scaling a set of attention logits lowers softmax entropy.",
+    "It relates sharp distributions to variance sensitivity during training.",
+    "The analysis distinguishes the concentration of an individual attention row from the identity of any persistent sink."
+  ],
+  "hooper2024kvquant": [
+    "KVQuant applies ultra-low-bit quantization to keys and values to reduce long-context memory.",
+    "It treats difficult dimensions and outliers separately to control numerical error.",
+    "The authors evaluate how these choices affect accuracy and achievable context length."
+  ],
+  "hosseini2026innerq": [
+    "InnerQ targets the cost of loading cached keys and values during decoding.",
+    "It uses a tuning-free quantization design that accounts for accelerator behavior.",
+    "The study measures low-bit cache efficiency and generation quality together."
+  ],
+  "hu2025epic": [
+    "EPIC reuses KV states for recurring documents even when serving requests attach different prefixes.",
+    "Its LegoLink method addresses excess attention to the beginning of each separately cached document.",
+    "The experiments report lower prefill latency with little accuracy loss."
+  ],
+  "huang2026threshold": [
+    "Threshold Differential Attention combines a differential attention signal with thresholding.",
+    "The design avoids a forced unit-sum distribution while suppressing small, dispersed weights.",
+    "The paper evaluates sparse long-context attention and its effect on language-model quality."
+  ],
+  "jamal2026diffusion": [
+    "Of four diffusion transformer architectures examined, Flux-Schnell and PixArt-Sigma exhibit high-norm image states with register-like behavior.",
+    "Linear probes recover global image information from those states, while qualitative ablations show little change in the presented generations."
+  ],
+  "jiang2024minference": [
+    "MInference accelerates prompt prefill by exploiting structured attention sparsity.",
+    "It uses different sparse patterns for heads with different routing behavior and selects relevant positions dynamically.",
+    "The study evaluates prefill efficiency at very long input lengths."
+  ],
+  "jiang2025vision": [
+    "This work traces visual attention artifacts to a small set of neurons that produce large activations.",
+    "A test-time register receives those activations in a model originally trained without registers.",
+    "The intervention cleans up feature maps and helps several dense visual evaluations without training a new backbone."
+  ],
+  "jiang2026kvsmooth": [
+    "KVSmooth applies a moving average to cached keys and values during vision-language decoding.",
+    "The entropy of a token’s attention distribution adjusts how strongly its states are smoothed.",
+    "In the reported evaluations, the intervention reduces object hallucination without requiring a second decoding pass."
+  ],
+  "jiao2025don": [
+    "GaslightingBench measures how misleading textual assertions affect vision-language responses.",
+    "GasEraser reallocates attention toward image evidence and reduces the influence of misleading text at inference.",
+    "The tested models become more robust to negation-based misdirection without retraining."
+  ],
+  "jiao2026spar": [
+    "The authors separate semantic routing from structure-induced biases in attention.",
+    "Their method characterizes these components in the attention manifold.",
+    "The resulting decomposition is used to examine and adjust routing in multimodal models."
+  ],
+  "jin2025massive": [
+    "The study finds concentrated large coordinates in query and key projections without the same pattern in value projections.",
+    "It analyzes which components contribute to contextual understanding.",
+    "The comparison helps distinguish routing signals from the representations passed along the value path."
+  ],
+  "jo2024a2sf": [
+    "A2SF scores cache entries using accumulated attention with a forgetting factor.",
+    "Discounting older scores lets the policy react when the useful part of the context changes.",
+    "The paper evaluates token pruning in long-context decoder models."
+  ],
+  "jung2026probing": [
+    "This study traces how audio information enters video-token representations and how video information enters audio-token representations.",
+    "It finds that a subset of sink tokens carries much of the integrated information.",
+    "Encouraging reliance on those positions reduces hallucination in its audio-visual evaluations."
+  ],
+  "kamoda2025weight": [
+    "The paper uses model weights to study how early layers combine subwords into more meaningful units.",
+    "Its analysis examines connections to an internal vocabulary without requiring a separate run for each probe input.",
+    "It provides a weight-based view of early representation construction."
+  ],
+  "kang2025pevlm": [
+    "PEVLM encodes long video frames in parallel to reduce attention cost.",
+    "It preserves selected visual sink positions so compact encodings can still support cross-frame and cross-modal processing.",
+    "The evaluated models attain lower latency than full attention while retaining competitive video-understanding accuracy."
+  ],
+  "kang2025see": [
+    "Visual Attention Redistribution distinguishes highly attended image tokens from the visual evidence useful to the task.",
+    "In image-centric heads, the method transfers part of the mass on identified sink positions to other image tokens.",
+    "The study reports improvements on visual grounding and related benchmarks without retraining."
+  ],
+  "kaul2025attention": [
+    "The study analyzes both first-token attention and large hidden-state outliers in autoregressive Transformers.",
+    "It compares the softmax allocation pattern with the behavior of extreme activations.",
+    "The findings connect the phenomena while distinguishing which parts of attention create each observation."
+  ],
+  "khaki2025sparsevila": [
+    "SparseVILA separates visual-token pruning during prefill from query-conditioned retrieval during decoding.",
+    "Retaining a larger backing visual cache lets later turns retrieve evidence that was unimportant to the initial query.",
+    "The authors report lower long-video latency and stronger multi-turn fidelity than static pruning."
+  ],
+  "khalil2025singular": [
+    "The paper measures attention to the first four positions across several decoder model families.",
+    "The first position dominates across the sampled text types, while the magnitude varies by model family.",
+    "The study provides a comparative observation over a bounded prompt set."
+  ],
+  "kim2025text": [
+    "This study finds that syntactic relations encoded in text self-attention can be lost when a diffusion model conditions on text embeddings.",
+    "Test-time optimization transfers a relation signal from text attention into image cross-attention.",
+    "The resulting generations align better with the tested prompts without an external guidance model."
+  ],
+  "kim2026sink": [
+    "Sink-Token-Aware Pruning gives visual tokens a score for their tendency to attract excessive attention.",
+    "Existing video pruning methods use this signal to discourage retaining sinks in place of fine-grained evidence.",
+    "The evaluation includes open-ended video understanding, where small visual details matter more than on many multiple-choice tasks."
+  ],
+  "kim2026spectralspikes": [
+    "The study links persistent sink columns to spectral spikes in token-space attention.",
+    "It analyzes how learned output gates attenuate these modes and alter value-path gradients.",
+    "Matched training experiments report changes in sink strength and activation outliers."
+  ],
+  "kiya2026valuenonmixing": [
+    "The study tests whether forcing a position to attend heavily to itself can induce a sink.",
+    "It observes sinks and massive activations at a later position after this intervention.",
+    "Repeated-token experiments help separate the role of value mixing from that of positional encoding."
+  ],
+  "kobyzev2025integral": [
+    "Integral attention averages signals sampled from the logit distribution to suppress noise while preserving useful special-token contributions.",
+    "The tested configuration keeps conventional attention in early layers and uses integral attention deeper in the model, improving several reasoning and knowledge evaluations."
+  ],
+  "koo2025retovla": [
+    "RetoVLA reuses internal visual register tokens for spatial reasoning in a robot policy.",
+    "A dedicated path supplies this compact global image context to its action planner.",
+    "The authors report better success rates on real manipulation tasks under their evaluation setup."
+  ],
+  "kovaleva2021bert": [
+    "The paper isolates a small set of hidden dimensions in pretrained Transformer encoders.",
+    "Removing these dimensions causes sharp performance losses despite the small number of affected parameters.",
+    "Their persistence across layers helps explain why isolated activation outliers deserve separate analysis."
+  ],
+  "lappe2025register": [
+    "Register tokens clean up patch attention maps while providing a separate channel for global image features.",
+    "The study shows that in large vision backbones, clean patch maps can understate the role of registers in global predictions.",
+    "Models without registers can exhibit a related separation through the classification token."
+  ],
+  "lee2025tale": [
+    "TALE approximates KV states with token-adaptive low ranks, assigning different capacity to tokens of different importance.",
+    "Its attention computation avoids explicitly reconstructing the dense cache.",
+    "The study evaluates the accuracy and cache savings of combining this design with low-bit storage."
+  ],
+  "li2024snapkv": [
+    "SnapKV estimates useful prompt positions from attention near the end of the input.",
+    "It retains the selected states before autoregressive generation rather than storing every prompt token.",
+    "The context available at selection time includes the user’s question."
+  ],
+  "li2024streamingdialogue": [
+    "StreamingDialogue uses end-of-utterance positions to aggregate information in a long conversation.",
+    "It retains those states while compressing the broader dialogue history.",
+    "The method is evaluated for both efficiency and conversational consistency."
+  ],
+  "li2025ctr": [
+    "CTR-Sink adapts a language model to click-through rate prediction from sequences of user behavior.",
+    "Sink positions serve as anchors for aggregating behavior information.",
+    "The method illustrates how a frequently attended token can carry task-relevant context in recommendation."
+  ],
+  "li2025radial": [
+    "Radial Attention uses the decay of attention with temporal distance to construct a structured sparse pattern for video diffusion.",
+    "Dense local neighborhoods are paired with progressively sparser access to distant frames.",
+    "The method accelerates tested generators and supports further length extrapolation after limited fine-tuning."
+  ],
+  "li2026imagesinks": [
+    "This study compares concentrated attention across autoregressive and diffusion text-to-image models.",
+    "Perturbing sink-ranked heads and positions shows that their importance varies with architecture and generation stage.",
+    "Adding register tokens redistributes attention and preserves or modestly improves generation quality in several tested configurations."
+  ],
+  "li2026implicitregisters": [
+    "Template tokens from the text encoder become attention sinks that help maintain object identity inside a diffusion transformer.",
+    "Causal interventions indicate that they acquire identity from image latents after prompt information enters the model.",
+    "The analysis also distinguishes prompt-reading heads that can be pruned from heads that are important to visual rendering."
+  ],
+  "li2026paosc": [
+    "PAOSC dynamically steers attention toward informative tokens to improve semantic consistency during inference.",
+    "Its generator selects token candidates, and a discriminator shapes that selection using confidence and loss signals.",
+    "Evaluation across eight language models tests the effects on task F1 and token use."
+  ],
+  "li2026structural": [
+    "This study traces first-token sink formation to variance differences induced by attention and amplified by feed-forward outlier features.",
+    "Changing aggregation or token variance can reproduce concentration at other positions.",
+    "A proof-of-concept head-wise RMSNorm stabilizes aggregation and improves convergence in the tested pretraining setup."
+  ],
+  "li2026train": [
+    "FLEX extends generation beyond the training duration of autoregressive video models without additional training.",
+    "It combines motion priors with an inference-time attention sink and temporal position modulation.",
+    "Experiments compare extrapolated video quality across models and length targets."
+  ],
+  "li2026transformers": [
+    "Randomly initialized transformers can strongly favor some output tokens even before language-model training.",
+    "The authors link this preference to a seed-dependent direction reinforced by asymmetric feed-forward activations and token aggregation.",
+    "Their SeedPrint method uses the persistent bias to identify model initialization."
+  ],
+  "liang2025tweo": [
+    "TWEO targets activation outliers that make native FP8 training and quantization difficult.",
+    "It modifies Transformer computations to limit extreme states.",
+    "The study evaluates the effect on numerical precision and model training at lower bit widths."
+  ],
+  "liao2024free": [
+    "The paper modifies outlier-reducing softmax so that normalization is invariant to sequence length.",
+    "This addresses a mismatch between training and fine-tuning and makes the method more practical for pretraining causal language models."
+  ],
+  "lin2025look": [
+    "The authors convert causal language models into text encoders without additional training.",
+    "They let the model attend in both directions and adjust how it handles sink positions.",
+    "The experiments evaluate the resulting embeddings on representation tasks."
+  ],
+  "lin2025withdrawal": [
+    "Visual Tokens Withdrawal removes image tokens after earlier language-model layers have processed them.",
+    "Calibration finds a withdrawal point where the output distribution remains close to standard decoding.",
+    "The method reduces late-layer token processing and shows how visual information can persist in the remaining states."
+  ],
+  "litman2026you": [
+    "GOAT interprets standard attention as entropy-regularized optimal transport with an implicit uniform prior.",
+    "It learns a continuous prior that changes mass allocation and models positional preference, providing a way to address sink formation without changing optimized attention kernels."
+  ],
+  "liu2024intactkv": [
+    "IntactKV preserves high-precision states at selected pivotal tokens during language-model quantization.",
+    "The method targets positions whose corrupted keys or values can strongly affect later computation.",
+    "Experiments quantify the effect of protecting them on quantized performance."
+  ],
+  "liu2025sgd": [
+    "SGD-KV uses summarization to guide compression of the cache.",
+    "Its policy is head-aware, so different attention heads need not retain identical information.",
+    "The work evaluates how much long-context quality can survive with a smaller cache."
+  ],
+  "liu2026agenticlonglive": [
+    "Agentic LongLive adds asynchronous text and image memory to a streaming video generator.",
+    "An agent records and recalls information about characters and places beyond the generator’s immediate context.",
+    "The evaluation measures continuity across revisit events and the latency cost of the memory companion."
+  ],
+  "liu2026depth": [
+    "The paper studies four-bit weights and activations in a controlled SwiGLU language model.",
+    "It separates the sites that generate extreme activations from the layers whose reads are damaged by them.",
+    "Depth registers target the bottleneck identified by these interventions."
+  ],
+  "liu2026krause": [
+    "The paper models normalized attention as a synchronization process across token representations.",
+    "It links repeated global averaging to collapse and concentration on dominant positions.",
+    "A different interaction rule is used to study whether models can preserve more local structure."
+  ],
+  "liu2026rolling": [
+    "Rolling Forcing trains an autoregressive video diffusion model to denoise within rolling windows.",
+    "Initial-frame KV states act as global anchors, and distillation on self-generated history reduces the gap between training and long rollouts.",
+    "The authors report multi-minute real-time generation with less accumulated error."
+  ],
+  "liu2026sinkrouter": [
+    "SinkRouter reduces the KV-cache traffic of long-context decoding.",
+    "It uses sink-aware routing to decide when a smaller attention computation is appropriate.",
+    "The method is evaluated in language and multimodal models for both decoding cost and task quality."
+  ],
+  "liu2026sinktrack": [
+    "SinkTrack uses persistent sink positions to anchor a language model to its input context during generation.",
+    "The design addresses the drift of attention toward newly generated tokens.",
+    "The study evaluates context retention and generation behavior under this anchoring policy."
+  ],
+  "liu2026slash": [
+    "SLASH observes an attention pattern that tracks adjacency when graphs are serialized as text.",
+    "Attention to sinks can weaken this pattern, so the method redistributes attention at inference to sharpen local graph structure.",
+    "The authors report improvements on graph reasoning and molecular prediction."
+  ],
+  "liu2026surgery": [
+    "Surgery uses sink-associated components to mitigate loss of safety alignment during harmful fine-tuning.",
+    "It evaluates the resulting behavior on both harmful and ordinary inputs.",
+    "The reported defense and utility trade-offs are measured in the tested adaptation settings."
+  ],
+  "long2026focus": [
+    "Focus-dLLM uses decoding confidence to focus attention computation on relevant regions of long contexts.",
+    "Its pruning retains influential sink positions and reuses their detected locations across layers.",
+    "Experiments test the resulting speed and task accuracy in long-context diffusion language modeling."
+  ],
+  "lu2025artifacts": [
+    "This study distinguishes massive visual sink tokens from artifact tokens and examines how they suppress one another.",
+    "Fast Nyström Attention uses their structured attention patterns to approximate full attention at lower cost.",
+    "A separate masking intervention tests whether reducing artifact noise benefits downstream predictions."
+  ],
+  "lu2025reward": [
+    "Reward Forcing addresses how dependence on static initial anchors can make streamed videos repeat frames or lose motion.",
+    "EMA-Sink mixes evicted states into a fixed-size anchor, and reward-weighted distillation favors dynamic examples.",
+    "The paper evaluates the combination on motion, quality, and streaming speed."
+  ],
+  "luo2021positional": [
+    "BERT and RoBERTa contain hidden dimensions whose activations track token position.",
+    "The authors follow these features through encoder layers and analyze how they alter contextual embeddings.",
+    "The finding identifies a positional artifact that can influence comparisons between token representations."
+  ],
+  "luo2026sink": [
+    "This study follows high-norm vision-encoder sink tokens into the language backbone.",
+    "It finds that these representations can carry high-level image semantics.",
+    "Training-free and learned interventions make those representations more accessible to the decoder and improve the tested visual reasoning tasks."
+  ],
+  "lyu2026revealing": [
+    "Positive Attention Dynamics Enhancement tracks increases in visual attention to find semantically important image regions.",
+    "It scales the intervention per head and compensates for changes to attention on instruction tokens.",
+    "The authors report stronger grounding and fewer hallucinations across their evaluated models."
+  ],
+  "mao2026activationchannel": [
+    "The authors identify an input channel that triggers a large feed-forward activation early in a language model.",
+    "Editing that channel changes the residual outlier and first-token attention in the evaluated LLaMA model.",
+    "The experiment connects a specific feature pathway to sink strength."
+  ],
+  "mao2026packforcing": [
+    "PackForcing partitions the video KV cache into full-resolution initial anchors, compressed/selected intermediate history, and recent frames.",
+    "It adjusts temporal position encodings to accommodate gaps left by dropped frames.",
+    "The experiments show minute-scale extrapolation from short clips with a bounded cache."
+  ],
+  "mcclendon2026lifecycle": [
+    "Checkpoint continuation and perturbation experiments track a massive activation from emergence to consolidation.",
+    "They examine how weight decay, normalization, and optimizer state affect its growth.",
+    "The findings distinguish which channel becomes an outlier from how its amplitude is maintained."
+  ],
+  "meng2024enhanced": [
+    "GFSSM augments a structured state-space model with grouped finite impulse response filters.",
+    "It also adapts a sink-inspired mechanism from streaming transformers to stabilize processing over longer sequences.",
+    "The paper evaluates this combination as an alternative sequence-modeling design."
+  ],
+  "mu2025sals": [
+    "SALS stores low-rank key and value representations and uses latent-space attention to select important tokens.",
+    "Reconstructing only those tokens reduces the cost of operating on the compressed cache, with competitive accuracy on the reported long-context evaluations."
+  ],
+  "mutisya2026attention": [
+    "Special and punctuation tokens dominate much of the measured decoder cross-attention in NLLB-200.",
+    "Recomputing alignments over content tokens exposes cross-lingual differences that raw attention maps obscure, including differences between teacher-forced and generated translations."
+  ],
+  "myrzakhan2026sink": [
+    "Sink-Aware Pruning tracks whether heavily attended positions persist across diffusion language-model denoising steps.",
+    "It prunes unstable sinks whose locations change, exploiting the lower sensitivity to removal observed in that setting.",
+    "The reported compute-matched comparisons favor the method over several earlier pruning policies."
+  ],
+  "ngnawe2026mindspike": [
+    "The authors trace large visual activation spikes to feed-forward pathways inherited from the language model.",
+    "Projecting a trigger direction out of the input reduces these spikes.",
+    "The study reports activation spikes and attention sinks as distinct measurements."
+  ],
+  "owen2025refined": [
+    "The authors reexamine how massive activations respond to explicit key/value biases in a LLaMA-style model.",
+    "In their training setting, biases alone leave activation outliers, and some later attention returns to BOS.",
+    "The result bounds the transfer of earlier GPT-2 findings."
+  ],
+  "park2025keydiff": [
+    "KeyDiff uses the geometry of keys to select KV cache entries without retraining.",
+    "It favors distinctive directions that are less similar to the rest of the cache.",
+    "The paper tests whether this score provides a useful proxy for which tokens should survive eviction."
+  ],
+  "park2025outlier": [
+    "Outlier-Safe Pre-Training combines changes to normalization, embeddings, and optimization to reduce extreme activations.",
+    "It measures the tail of the activation distribution during training.",
+    "The resulting checkpoints are evaluated for robustness to four-bit quantization."
+  ],
+  "peng2026attention": [
+    "The study asks what makes the first position a consistent attention target in causal language models.",
+    "It analyzes internal computations that distinguish position zero from ordinary tokens.",
+    "The paper uses this evidence to examine proposed functional explanations of the sink."
+  ],
+  "puccetti2022outlier": [
+    "The paper links unusually influential BERT dimensions to the frequency of input tokens.",
+    "It studies the embedding-space structure behind these dimensions and the impact of disabling them.",
+    "The experiments show why a tiny feature subset can matter disproportionately for downstream accuracy."
+  ],
+  "pulfer2024robustness": [
+    "Robustness Tokens adapts a frozen vision transformer by training a small collection of private input tokens.",
+    "The method seeks robustness against adversarial examples crafted using the shared backbone.",
+    "Experiments examine the improvement in robustness alongside retention of ordinary downstream performance."
+  ],
+  "qi2025capturing": [
+    "GIFT identifies visually salient regions from positive changes in attention while the model processes a user query.",
+    "It uses this map during decoding to reinforce attention to both the query and the supporting image regions.",
+    "Reported results show lower hallucination on generative and classification tasks."
+  ],
+  "qi2025deltallm": [
+    "DeltaLLM accelerates prompt prefill on edge hardware by reusing key differences across grouped query heads.",
+    "It preserves exact attention near the diagonal and approximates more distant interactions, reporting higher throughput with little accuracy loss on two small models."
+  ],
+  "qiu2025gated": [
+    "A query-dependent sigmoid gate modulates each head’s output after scaled dot-product attention.",
+    "Across the tested placements and model sizes, this design improves training stability, weakens attention sinks, and improves long-context extrapolation."
+  ],
+  "qiu2026unifiedviewattentionresidual": [
+    "The paper treats large attention logits and residual features as related sources of rescaling.",
+    "It studies how softmax and RMSNorm can turn an outlier into a control on ordinary components.",
+    "Experiments test the implications of modifying those outlier paths in training."
+  ],
+  "queipo2026attention": [
+    "The authors connect attention sinks with layers where representations become easier to compress.",
+    "They trace both observations to large residual activations.",
+    "The study uses this link to relate attention routing to changes in information carried by the residual stream."
+  ],
+  "qwenai2026": [
+    "Qwen3-Next interleaves Gated DeltaNet with gated full-attention layers.",
+    "Its model design also uses sparse experts to improve training and inference efficiency.",
+    "The technical note describes the architecture and reports results for the released models."
+  ],
+  "ran2026attention": [
+    "The paper analyzes trigger-conditional tasks in a restricted softmax Transformer setting.",
+    "It identifies conditions under which a learned model needs an attention sink to implement the task.",
+    "The necessity claim applies to the specified task and architecture assumptions."
+  ],
+  "ran2026mechanistic": [
+    "The paper traces an attention-sink circuit in GPT-2 models with learned absolute positions.",
+    "It identifies a contribution from the learned query bias and the key projection of position zero.",
+    "Targeted interventions test how much those components account for the sink in that architecture."
+  ],
+  "rulli2025attention": [
+    "Attention sinks in diffusion language models move as the sequence is denoised.",
+    "Masking the detected sinks degrades reported performance less than analogous interventions in autoregressive models.",
+    "The difference motivates measuring sink behavior over both layers and denoising steps."
+  ],
+  "ruscio2025you": [
+    "The authors interpret attention sinks as geometric reference points.",
+    "They analyze how alignments in representation space can give one position a consistent advantage across queries.",
+    "This account explains why anchoring can occur at special tokens or at other positions with the right geometry."
+  ],
+  "salvatore2025lost": [
+    "The paper links lost-in-the-middle behavior to the distribution of retrieval demands during pretraining.",
+    "It compares settings that reward information near the end with settings requiring recall across the sequence.",
+    "The analysis offers a mechanism for context-position biases that emerge during learning."
+  ],
+  "sandal2024zero": [
+    "The study explores language-model generation of register-transfer-level hardware code without task-specific examples.",
+    "It modifies the generation setup to include attention-sink augmentation.",
+    "The experiments examine whether the resulting model produces more useful RTL code."
+  ],
+  "sandovalsegura2026inactive": [
+    "This study tests how to identify inactive heads across 14 pretrained language models.",
+    "It compares attention-based heuristics with head-output norms and checks the selected heads through ablations. Output norms identify heads that first-token heuristics miss, including heads that attend to later or multiple sink positions."
+  ],
+  "sezer2026rawatta": [
+    "The study profiles global attention in multi-view 3D Transformers and uses the measured layer roles to guide training-free acceleration.",
+    "Three late VGGT-Ω blocks send 52–62% of attention from other frames to the first frame in the 10-frame setting. Swapping the image in that slot preserves the concentration, which is weaker in VGGT-1B and absent in the tested π³ model."
+  ],
+  "shang2025forgetting": [
+    "The paper studies whether unlearning can appear effective under ordinary evaluation while leaving a recoverable behavior.",
+    "The analysis draws attention to the influence of sink-associated components.",
+    "Its results motivate measuring unlearning robustness alongside retained utility."
+  ],
+  "shi2026single": [
+    "In several language-model families, massive activations first appear in one early layer, where RMSNorm and feed-forward parameters jointly produce the spike.",
+    "The residual stream carries the unusually stable representation into deeper layers.",
+    "Relaxing its rigidity weakens sink attention and improves several tested reasoning and instruction-following tasks."
+  ],
+  "shin2025orthorank": [
+    "OrthoRank uses the orientation of keys relative to sink keys to rank cached tokens.",
+    "It treats orthogonality as a signal that a token contributes something distinct from the anchor.",
+    "The ranking is tested as a way to reduce inference cost."
+  ],
+  "shin2026motionstream": [
+    "MotionStream generates video interactively in response to motion controls such as trajectories and camera paths.",
+    "Self-rollout training exposes the model to the rolling KV cache and attention sinks used at inference.",
+    "The fixed-context design supports streaming beyond the length of a training clip."
+  ],
+  "shukla2026sage": [
+    "SAGE uses sink events during generation as opportunities to check whether a concept is grounded in the image.",
+    "It compares the spatial signals from self-attention and gradient attribution and adjusts the concentration of attention accordingly.",
+    "The authors report lower hallucination while retaining descriptive coverage on several vision-language models."
+  ],
+  "shutova2025cache": [
+    "The paper allocates KV-cache precision adaptively instead of using one precision for all stored states.",
+    "Its strategy targets the memory pressure of long inputs and generations.",
+    "The evaluation considers where lower precision is tolerable and how much utility remains."
+  ],
+  "simeoni2025dinov3": [
+    "DINOv3 develops large self-supervised visual backbones and a training recipe for dense features.",
+    "Gram anchoring limits degradation of those features during long training.",
+    "Released models cover multiple sizes and resolutions and provide a practical reference for dense vision tasks."
+  ],
+  "sok2026garbage": [
+    "The authors study whether heads dominated by BOS attention are comparatively redundant.",
+    "They analyze differences in pruning sensitivity across depth.",
+    "Their sink-aware pruning experiments test where removing such heads preserves model behavior."
+  ],
+  "son2024prefixing": [
+    "The study introduces prefix sink positions to concentrate activation outliers away from ordinary input tokens.",
+    "This changes which states require a large numerical range.",
+    "Experiments test the benefit for low-precision activation quantization."
+  ],
+  "sood2026underscoring": [
+    "The study diagnoses what can go wrong when Softpick starts training.",
+    "It separates the denominator used in the forward computation from the one controlling gradients.",
+    "A stop-gradient variant tests whether training can improve while keeping the forward operator."
+  ],
+  "starodubcev2026registers": [
+    "Pixel-space diffusion transformers benefit from registers even though the study finds no ViT-style patch-token outliers.",
+    "Registers yield cleaner intermediate features at high noise levels, with smaller benefits in the tested latent-space models.",
+    "The authors use this observation to design Register Guidance for more coherent image structure."
+  ],
+  "su2025akvq": [
+    "AKVQ-VL allocates KV cache precision using early-layer textual salience and later-layer pivot-token salience.",
+    "A Walsh–Hadamard transform makes KV outliers easier to quantize at low bit widths.",
+    "The study tests adaptive 2-bit caching on long-context and multimodal tasks and reports memory and throughput gains."
+  ],
+  "su2025kvsink": [
+    "KVSink examines why low-bit cache quantization can harm a language model’s existing sink behavior.",
+    "It analyzes the role of key and value states at the initial positions.",
+    "Its protection strategy treats selected cached states differently from the rest of the sequence."
+  ],
+  "su2025rotatekv": [
+    "RotateKV rotates keys and values to smooth activation outliers before low-bit quantization.",
+    "It also uses massive activations to identify sink states that require protection.",
+    "The two-bit experiments report memory savings with limited perplexity degradation."
+  ],
+  "su2026omniforcing": [
+    "OmniForcing streams audio and video jointly using rolling caches for the two modalities.",
+    "Its sink tokens provide persistent temporal references, and a self-forcing distillation objective addresses cross-modal errors over long rollouts.",
+    "Experiments measure synchronization and visual quality alongside real-time generation speed."
+  ],
+  "su2026oscar": [
+    "OScaR combines channel rotation with reversible token-wise rescaling for extreme KV-cache quantization.",
+    "It maps large variation in key norms to a more quantization-friendly range within each block.",
+    "Diagnostics of sink positions help motivate the treatment of unusually small cached states."
+  ],
+  "su2026quantmla": [
+    "QuantMLA quantizes the shared content and rotary-key paths of multi-head latent attention separately.",
+    "It protects a small set of initial and recent states at higher precision.",
+    "The method is evaluated alongside a low-bit attention kernel that preserves token visibility."
+  ],
+  "su2026quantstream3d": [
+    "QuantStream3D studies which KV states require more precision in streaming visual geometry transformers.",
+    "It protects the first-frame anchor and a sensitive attention layer while quantizing most of the history more aggressively.",
+    "The experiments connect the allocation to pose and reconstruction accuracy under a constrained cache budget."
+  ],
+  "su2026unveiling": [
+    "A few super experts have disproportionate importance in the tested mixture-of-experts language models.",
+    "Pruning them damages task performance, especially mathematical reasoning.",
+    "Analysis of routes and activations links expert compression to disruption of the activation outliers that support native attention sinks."
+  ],
+  "su2026xstreamvggt": [
+    "XStreamVGGT compresses and prunes the KV cache of a pretrained streaming visual geometry model.",
+    "It preserves the first frame as a geometric reference and reduces storage for the retained states.",
+    "The study evaluates how this policy trades cache memory against reconstruction quality."
+  ],
+  "sukenik2026sink": [
+    "The paper compares two patterns that can keep a Transformer from overmixing: sink columns and diagonal attention.",
+    "It studies geometric conditions for a shared sink and how attention switches between common and local routes.",
+    "The analysis explains why the same functional role can be implemented by different patterns."
+  ],
+  "sun2024massive": [
+    "A few activation features become extremely large and remain nearly constant across inputs in the tested models.",
+    "The authors connect those features to sink attention and show that they can act as internal bias terms.",
+    "They also examine massive activations in vision transformers."
+  ],
+  "sun2026karma": [
+    "KARMA aligns language-model knowledge with user actions for personalized search.",
+    "It uses a multimodal training objective tailored to recommendation and retrieval behavior.",
+    "The paper evaluates how this alignment supports an industrial Taobao search setting."
+  ],
+  "sun2026sepseq": [
+    "SepSeq inserts separator tokens into long numerical inputs to counter dispersed attention.",
+    "The added tokens act as local anchors, and the authors report better numerical task accuracy across nine language models without retraining."
+  ],
+  "sun2026spike": [
+    "The study examines why large residual activations and attention sinks often appear at the same positions.",
+    "It analyzes the contributions of individual features and of different stages in the attention computation.",
+    "Its interventions distinguish co-occurrence from a functional dependency."
+  ],
+  "tao2026qkmap": [
+    "This paper replaces query and key normalization with a bounded periodic feature map while retaining information about input magnitude.",
+    "Its 7B model assigns less attention to the first key than either comparison model across all 55 tested domain and context-length combinations. The authors evaluate how the mapping affects useful attention signal separately."
+  ],
+  "team2025longcat": [
+    "The LongCat-Flash report describes an efficient mixture-of-experts language model for agentic tasks.",
+    "Its design includes zero-computation experts and shortcut connections to vary work across tokens.",
+    "The report presents capabilities and deployment trade-offs for the resulting model."
+  ],
+  "tu2026attention": [
+    "AttnReal reallocates excessive attention on previously generated text to visual tokens.",
+    "The transfer strength controls how strongly generation relies on the image.",
+    "The study measures the trade-off between faithfulness and general task performance across several models and decoding strategies."
+  ],
+  "wang2024greater": [
+    "Temp-LoRA updates a temporary adapter during long-text generation.",
+    "Experiments on book-length language modeling and discourse-level translation show that this inference-time adaptation can complement a shorter attention window."
+  ],
+  "wang2025llms": [
+    "The study uses signals from a language model’s own attention to decide which tokens can be dropped from its cache.",
+    "The policy targets both memory and decoding cost for long contexts.",
+    "Experiments compare retention quality at bounded cache sizes."
+  ],
+  "wang2025mamba": [
+    "Mamba-Reg introduces register tokens into a vision state-space model.",
+    "The registers absorb high-norm artifacts and leave spatial tokens more tied to image content.",
+    "Classification and segmentation experiments evaluate the effect as the backbone scales."
+  ],
+  "wang2025mirage": [
+    "This paper studies the relationship between visual attention sinks and hallucination under adversarial image inputs.",
+    "It uses changes in attention as evidence that image-conditioned responses can remain fluent while losing visual grounding.",
+    "Evaluations across several models illustrate a robustness concern for multimodal generation."
+  ],
+  "wang2025position": [
+    "The study uses differences across input positions as a supervision signal for distillation.",
+    "It transfers knowledge between positions to reduce uneven use of long contexts.",
+    "The experiments test whether this targeted tuning improves location robustness."
+  ],
+  "wang2025vggt": [
+    "VGGT jointly estimates cameras, depth, 3D points, and point tracks with a visual geometry transformer.",
+    "Its feed-forward design predicts these quantities from one or more input views, avoiding a separate optimization stage in its standard setup.",
+    "It provides a visual geometry backbone used by later streaming and cache-compression studies."
+  ],
+  "wang2026abstention": [
+    "The paper separates two operations that normalized softmax couples: abstaining from routing and filtering unwanted value content.",
+    "It compares gates, modified denominators, and learned sink logits in controlled settings.",
+    "The comparisons clarify why different operators can affect different aspects of sink behavior."
+  ],
+  "wang2026activationlink": [
+    "The study probes the relationship between unusually large hidden activations and attention sinks.",
+    "It compares attention after interventions on the corresponding representation features.",
+    "The analysis distinguishes the influence of activation direction and scale from their mere co-occurrence."
+  ],
+  "wang2026autohorizon": [
+    "AutoHorizon adjusts how many actions from a predicted chunk a robot executes before replanning.",
+    "The design uses attention among action tokens, including stable endpoints, as a signal of the policy’s predictive horizon.",
+    "The authors evaluate the resulting policy on simulated and real manipulation tasks."
+  ],
+  "wang2026smelt": [
+    "SMELT repeats the middle half of a mixture-of-experts stack under a comparison that closely matches parameters, per-token compute and cache size.",
+    "Across one million held-out tokens, attention to segment starts generally drops on the second pass. In one four-shot bracket task, an identified head shifts attention from BOS to the demonstration answers on that pass."
+  ],
+  "wang2026summarize": [
+    "ARACH adds an adaptive context hub to pool input information and reallocate attention in a frozen language model.",
+    "The reported language-modeling gains come with modest inference overhead, and attention measurements show less existing sink concentration."
+  ],
+  "wang2026vit": [
+    "ViT-5 evaluates updated normalization, activation, position encoding, gating, and learnable tokens within a conventional vision-transformer backbone.",
+    "The selected components yield a backbone evaluated on recognition and image generation.",
+    "The paper reports stronger ImageNet accuracy and improved diffusion quality under its evaluated configurations."
+  ],
+  "wen2025videodit": [
+    "This analysis studies the symmetry, sparsity, and sink structure of attention in video diffusion transformers.",
+    "Interventions show that layers with apparently sparse attention can still be sensitive to pruning.",
+    "The paper also examines how transferring self-attention maps supports video editing and how video sinks differ from language-model sinks."
+  ],
+  "willette2025delta": [
+    "Delta Attention approximates a dense attention computation with sparse support and a correction term.",
+    "It uses the correction to recover information that straightforward sparsification would omit.",
+    "The paper evaluates inference speed together with approximation quality."
+  ],
+  "wong2025existence": [
+    "Secondary sinks appear when selected middle-layer feed-forward blocks align other token states with the direction of the primary sink.",
+    "The magnitude of the resulting vectors predicts how much attention the secondary sinks receive and how long they persist.",
+    "A first-token-only analysis misses these patterns."
+  ],
+  "wu2025emergence": [
+    "The paper represents the attention mask as a graph over token positions.",
+    "It analyzes how that graph and positional encodings influence biases that accumulate across layers.",
+    "This framework relates architectural choices to early-token preference and other location effects."
+  ],
+  "wu2025retrievalheads": [
+    "Some attention heads repeatedly copy evidence from distant context and can be identified through retrieval probes.",
+    "Masking them disrupts retrieval and evidence-dependent reasoning more than masking random heads, with smaller effects on tasks answered from parametric knowledge."
+  ],
+  "wu2025scope": [
+    "SCOPE retains the prefill cache and separately compresses states added during generation.",
+    "A sliding selection policy follows shifts in the tokens that draw attention over long outputs.",
+    "LongGenBench evaluates this separation and its compatibility with policies that compress the prompt."
+  ],
+  "wu2026attention": [
+    "The study identifies dominant keys at each step of text-to-image denoising and intervenes on their attention scores or values.",
+    "Removing one sink per head leaves text alignment and preference proxies largely unchanged in the tested diffusion models.",
+    "A matched-budget comparison reveals larger perceptual shifts than random masking, while stronger interventions affect some preference metrics."
+  ],
+  "wu2026taming": [
+    "Dual-Stage Registers addresses high-norm patch features in both the visual encoder and the denoiser of representation-autoencoder diffusion pipelines.",
+    "The approach uses trained or test-time encoder registers and separate diffusion registers in the denoiser.",
+    "Its experiments distinguish the benefits of this two-stage design from simply masking high-norm tokens."
+  ],
+  "xiang2025dfrot": [
+    "DFRot designs rotations to reduce extreme activations before low-bit quantization.",
+    "It builds on evidence that some rotation families handle activation outliers more effectively than others.",
+    "The paper compares quantized accuracy and the distribution of transformed features."
+  ],
+  "xiao2024efficient": [
+    "StreamingLLM keeps a few initial tokens together with a recent context window.",
+    "Preserving those initial KV states avoids the instability seen when a rolling cache evicts them.",
+    "The paper tests continuous decoding with fixed cache memory."
+  ],
+  "xiao2024infllm": [
+    "InfLLM adds a memory policy for extrapolating a pretrained language model to longer inputs.",
+    "It selects relevant blocks from earlier history and combines them with current context.",
+    "The design is evaluated without retraining the underlying model."
+  ],
+  "xiao2025duoattention": [
+    "DuoAttention separates retrieval heads from streaming heads.",
+    "Retrieval heads keep access to the full cache, while streaming heads read initial and recent positions.",
+    "The paper measures the resulting memory savings and passkey retrieval performance."
+  ],
+  "xiao2025efficient": [
+    "The study accelerates many-shot in-context learning using dynamic block-sparse attention.",
+    "It aims to preserve useful demonstrations while avoiding dense operations over every example.",
+    "The evaluation compares the savings with accuracy on many-shot tasks."
+  ],
+  "xiao2025focus": [
+    "FOCUS explains which wavelength bands a frozen vision transformer uses in hyperspectral imagery.",
+    "Spectral prompts direct attention toward informative groups, while a learned sink token absorbs attention in selected auxiliary heads.",
+    "A single forward pass yields spatial-spectral saliency maps and band-importance curves."
+  ],
+  "xiao2026loom": [
+    "Loom Attention lets an attention layer read context written earlier in the stack through a replaceable writer.",
+    "In a matched 2.8B comparison, layers 17–32 allocate 1.5% of their attention to the first two tokens in LoomPythia versus 26.4% in Pythia. The study also analyzes how heads use the context supplied by earlier layers."
+  ],
+  "xiao2026mimo": [
+    "MiMo-V2-Flash is a mixture-of-experts language model designed for reasoning and agentic inference.",
+    "Its attention stack mixes sliding-window and global layers.",
+    "The technical report relates this architecture to decoding efficiency and benchmark performance."
+  ],
+  "xiao2026not": [
+    "This work argues that apparently irrelevant visual sink tokens can carry useful context.",
+    "Its ACE method compares decoding signals under ordinary and counter-commonsense visual contexts to separate image evidence from brittle language priors.",
+    "The reported experiments find better visual grounding without additional training."
+  ],
+  "xiong2025dope": [
+    "DoPE analyzes the spectral effects of rotary position embeddings on attention.",
+    "It finds that low-frequency components can create strongly aligned, low-rank patterns.",
+    "A denoising intervention tests whether changing those components reduces undesirable concentration."
+  ],
+  "xu2026streamingvlm": [
+    "StreamingVLM processes long video streams using different retention windows for text and vision.",
+    "It preserves early text anchors, a short visual window, and more recent text.",
+    "Its ablations test how each part of the cache budget contributes to video understanding."
+  ],
+  "yan2024unveiling": [
+    "The study probes why many Transformers attend strongly to their first position.",
+    "It analyzes the formation of that pattern and tests ways to change the distribution.",
+    "The findings link the diagnosis to cache control and length extrapolation."
+  ],
+  "yang2025cacheclip": [
+    "CacheClip reuses KV states for retrieval-augmented generation.",
+    "It addresses quality loss from inter-chunk isolation and repeated chunk-level sinks.",
+    "The method seeks to improve time to first token while retaining cross-chunk context."
+  ],
+  "yang2025earn": [
+    "EARN introduces register tokens for generative recommendation with language models.",
+    "The registers carry information from interaction histories that would otherwise remain in a longer prompt or cache.",
+    "The method targets latency in a workload with relatively few decoding steps."
+  ],
+  "yang2025longlive": [
+    "LongLive pairs short-window attention with persistent frame-level anchors for long interactive generation.",
+    "Training on self-generated sequences and an inference cache designed for context changes enable minute-scale videos.",
+    "The experiments evaluate the balance between latency, motion, and long-range visual consistency."
+  ],
+  "yang2025seed": [
+    "SEED-Story generates interleaved text and images with a multimodal language model and a visual detokenizer.",
+    "A multimodal attention-sink mechanism supports continued autoregressive generation beyond the sequence lengths used in training.",
+    "StoryStream supplies long, illustrated narratives for training and evaluation."
+  ],
+  "yang2026presink": [
+    "The authors look for geometric signatures before attention sinks appear.",
+    "Norm-controlled edits to selected singular directions change later first-token concentration.",
+    "The intervention preserves the current layer's attention and tests a representation-level precursor."
+  ],
+  "yao2025learn": [
+    "The paper accelerates sparse decoding by exploiting information carried across previous steps.",
+    "Its index identifies promising KV entries instead of scanning the entire cache each time.",
+    "Evaluation focuses on retrieval accuracy and the cost of accessing long histories."
+  ],
+  "ye2026dysink": [
+    "DySink replaces pinned initial video frames with visually relevant blocks retrieved from a compact history. A layer-wise gate drops a block when too many heads favor it over the local window before softmax.",
+    "In a matched 50-second test with six retrieved and nine local frames, the gate raises the percentage of videos without a detected return to earlier content from 31.25% to 85.16%."
+  ],
+  "yellapragada2025leveraging": [
+    "This study combines average-pooled register embeddings with the classification-token embedding for downstream prediction.",
+    "The resulting features improve out-of-distribution classification and anomaly rejection in the evaluated vision transformers.",
+    "It illustrates a downstream use for information that the model stores in registers."
+  ],
+  "yi2025deep": [
+    "Deep Forcing finds that directly keeping initial frames as sinks can lead to stagnant motion and deteriorating quality.",
+    "It realigns persistent anchors in temporal position space and prunes history based on recent attention participation.",
+    "The two inference-time changes improve long-video extrapolation in the tested autoregressive diffusion models."
+  ],
+  "yona2025interpreting": [
+    "Long runs of repeated input tokens can disrupt the circuit that maintains initial-token sink attention and produce anomalous responses.",
+    "The authors trace this disruption to internal states and test a targeted repair on both repeated and non-repeating inputs."
+  ],
+  "yoo2026nature": [
+    "This work analyzes how persistent sink values shape attention outputs in models that jointly process video, audio, and text.",
+    "It finds that the shared value contribution can organize other token representations and uses that observation for the OutRo inference intervention.",
+    "Across seven video QA benchmarks, the authors report stronger reasoning with a modest decoding cost."
+  ],
+  "yu2024unveiling": [
+    "The authors identify persistent attention concentrations beyond the most obvious sink positions.",
+    "Their Attention Calibration method modifies heads during inference with the model weights frozen.",
+    "The experiments test when adjusting those distributions improves downstream behavior."
+  ],
+  "yu2025sliding": [
+    "The paper studies how to adapt full-attention checkpoints to sliding-window inference.",
+    "It addresses both the training–inference mismatch and reduced access to distant tokens.",
+    "The evaluations measure how far the adapted models can extend context while reducing cost."
+  ],
+  "yu2025two": [
+    "The study tests whether smaller Transformer computations can approximate a model on a larger input.",
+    "It uses several shorter-context operations to exchange or combine useful information.",
+    "The goal is to exploit hardware that handles smaller attention problems more efficiently."
+  ],
+  "yu2026disenforcing": [
+    "Disen-Forcing separates heads that use initial frames for semantics from heads that model recent motion.",
+    "Its distillation method routes context selectively and regularizes motion specialization.",
+    "Tested video models improve long-range consistency and dynamics together."
+  ],
+  "yu2026smart": [
+    "SMART redistributes attention in multimodal Transformers with a policy that accounts for modality.",
+    "It uses identified sink positions as a source of attention mass that can be redirected.",
+    "The method evaluates whether modality-aware allocation improves the use of relevant input evidence."
+  ],
+  "zeng2025subkv": [
+    "SubKV studies low-bit KV caching for language models below one billion parameters.",
+    "It targets the hardware and memory limits of edge deployment.",
+    "The work measures the trade-off between cache size and long-context performance in this smaller model regime."
+  ],
+  "zhang2023h2o": [
+    "H2O retains tokens that accumulate high attention scores and reserves space for recent tokens.",
+    "The policy uses a compact cache during generation without needing a full history at each step.",
+    "The evaluation compares memory, throughput, and quality across cache budgets."
+  ],
+  "zhang2024q": [
+    "Q-Hitter jointly considers a token’s accumulated attention and how well its KV states tolerate low-bit quantization.",
+    "It addresses errors caused by composing heavy-hitter eviction and quantization independently.",
+    "Experiments compare cache size, generation quality, and throughput."
+  ],
+  "zhang2024sinklora": [
+    "SinkLoRA combines parameter-efficient tuning with a sink-aware policy for long contexts.",
+    "Its design targets both resource use and the ability to continue multi-turn conversations.",
+    "The evaluation measures long-context quality and inference behavior after adaptation."
+  ],
+  "zhang2025anchor": [
+    "AnchorCoder learns token-level anchors that summarize earlier code context and lets layers communicate through those anchors.",
+    "Its experiments report a smaller KV cache while retaining most of the baseline's code-generation performance."
+  ],
+  "zhang2025attention": [
+    "The paper studies how pretrained full-attention models behave when input segments are encoded in parallel.",
+    "It finds that attention entropy is useful for diagnosing the quality of this approximation.",
+    "The analysis relates routing statistics to lost cross-segment context."
+  ],
+  "zhang2025leank": [
+    "LeanK learns a hardware-aligned mask for unimportant key-cache channels before deployment.",
+    "Its custom decoding kernel turns channel sparsity into memory and latency savings, while the tested settings retain long-context accuracy."
+  ],
+  "zhang2025shallow": [
+    "Enhancing Attention Heads uses a shallow-layer head that already attends strongly to visual sinks.",
+    "It broadcasts this attention pattern to other heads in the same layer to strengthen visual focus.",
+    "Tested models hallucinate less, showing that selected shallow sinks can carry useful image information."
+  ],
+  "zhang2026borrowedsinks": [
+    "The study identifies visual sink positions by comparing their keys with a text-sink direction.",
+    "It edits that component to improve attention maps for a crop-and-relook procedure.",
+    "This supports a cross-modal explanation in the evaluated vision-language models."
+  ],
+  "zhang2026drives": [
+    "The study examines how massive activations and rotary positional encoding influence attention sinks in large vision-language models.",
+    "Its Vision Attention Allocation intervention combines redistribution within image-focused heads with a positional-encoding change.",
+    "The reported improvement is evidence for selective allocation in the tested models."
+  ],
+  "zhang2026freetext": [
+    "FreeText improves the legibility of text in generated images without retraining the diffusion model.",
+    "It first localizes where text should appear and then introduces a frequency-filtered glyph prior.",
+    "The evaluations track readability together with semantic alignment and image quality."
+  ],
+  "zhang2026one": [
+    "This paper adds a dedicated sink token to diffusion language models to stabilize attention across denoising.",
+    "The modified mask lets other tokens read it while limiting what it can attend to.",
+    "Position and content ablations support its role as a structural destination for attention."
+  ],
+  "zhang2026tsgate": [
+    "Standard gated attention suppresses sinks in diffusion transformers, but can also reduce image-to-text attention early in denoising.",
+    "TSGate conditions the gate on diffusion timestep to adapt its behavior during sampling.",
+    "The tested models improve raw-prompt alignment and image generation relative to both ungated and fixed-gate baselines."
+  ],
+  "zhangattention": [
+    "The paper proposes a catch, tag, and release account of sink embeddings.",
+    "It compares the fixed first position with input-dependent sinks such as punctuation.",
+    "The mechanism describes how incoming attention and later representation changes can give those positions different roles."
+  ],
+  "zhao2024buzz": [
+    "Buzz partitions the KV cache into segments and tracks heavily used tokens within them.",
+    "The structure allocates space to useful older history alongside local states.",
+    "The evaluation studies long-context inference under a smaller cache budget."
+  ],
+  "zheng2026radial": [
+    "This study tests whether the first and last action tokens of a flow-based robot policy behave like conventional attention sinks.",
+    "In one checkpoint, rotary position encoding explains their excess attention, while their value norms resemble those of other action tokens.",
+    "Separate perturbations distinguish endpoint routing from the more sink-like beginning-of-sequence token."
+  ],
+  "zhu2025ojakv": [
+    "OjaKV updates a low-rank representation of the KV cache online using a version of Oja’s rule.",
+    "The basis adapts to the current context instead of remaining fixed for all requests.",
+    "The evaluation measures cache compression alongside generation performance."
+  ],
+  "zhu2026bossummary": [
+    "BOS Summary lets the beginning-of-sequence token read the text and image prompt at a selected prefill layer.",
+    "The frozen model can reuse that aggregated representation throughout decoding.",
+    "Experiments link the change to better tested reasoning accuracy and weaker concentration on BOS."
+  ],
+  "zhu2026sinkkeyediting": [
+    "Shrink edits the keys in selected vision-language heads along an identified sink direction.",
+    "Applying the edit to all visible keys can change their relative attention weights.",
+    "The paper reports reasoning improvements in specific models and evaluation settings."
+  ],
+  "zhuang2025vasparse": [
+    "VASparse combines visual-aware token selection with sparse contrastive decoding and attention recalibration.",
+    "The latter reduces excessive concentration on text during image-conditioned generation.",
+    "Across the evaluated vision-language models, the method lowers visual hallucination while maintaining competitive decoding speed."
+  ],
+  "zuhri2025softpick": [
+    "Softpick rectifies a shifted weighting rule without forcing the weights to sum to one.",
+    "The evaluated models show much lower first-token concentration and fewer massive activations.",
+    "Language-model and task results also reveal quality costs in some configurations."
+  ]
+}

@@ -1,29 +1,33 @@
-# Online literature library
+# Official Paper List
 
-The [Attention Sink Research Library](https://zunhaisu.github.io/Awesome-Attention-Sink/) accompanies the survey. Open `docs/index.html` in a browser to preview the version in this branch.
+The [online Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/) accompanies the survey. Open `docs/index.html` in a browser to preview this branch's version.
 
-## Collections
+## Coverage and order
 
-- **Survey appendix** reproduces Appendix A.1 of the long manuscript, with 273 papers across 303 architecture entries. A paper may appear under several architectures. D marks direct evidence and R marks related evidence.
-- **Companion catalog** contains 255 papers. It starts with all 208 rows from the original Feishu export in source order, followed by 47 papers whose relevant primary-source sections were checked. Use `#catalog` to open this view directly.
-- **All resources** is the broader discovery index of 2,415 records. It includes unclassified citation and keyword leads.
+The table lists the 280 papers in the long manuscript's Appendix A.1, one row per paper. Paper details retain the classification, source, and evidence for each applicable architecture. D indicates direct evidence and R indicates related evidence. An unassigned mark means the manuscript does not assign an evidence status.
 
-All three views use the original ten-column layout. Filters and table labels use the survey's formal terminology. The individual record details retain the original row, labels, publication entry, and paper link for inherited records. Selecting **Original Feishu order** displays a single row per paper. **Group by model** displays architecture groups instead.
+Paper titles link to their sources. The expandable Summary column appears between Pub and Architecture. The first 207 papers follow the order of the 208 original rows. One preprint and its published version share a paper entry. The 73 remaining papers follow in Appendix A.1 order. Filters preserve the order of matching papers and apply the selected conditions to the same architecture entry.
 
-The appendix search follow-up extends through 30 November 2026. The companion catalog's latest dated search is 24 November. The [November source review](REVIEW_20261124.md) documents the queries, reading scope, and classification decisions for that catalog update.
+Search by title, author, or mechanism, or use the category checkboxes. Expand **Other subtypes** to select a named subtype individually. The **More filters** section shows architecture and application checkboxes by default. Selections within a group match any selected option. Selections across groups must match the same architecture entry.
+
+The **Looped Transformers** filter includes LT2, Blayney et al., and SMELT. LT2 also appears under its original model groups, where the full-attention evidence and hybrid linear-attention comparisons have separate notes.
+
+Pages show 50 papers by default, with options for 25 or 100. Each row has a star for saving a paper to the browser's reading list. Open the details to see the authors, evidence notes, and BibTeX for a paper. Use **View papers** next to the title-area search to jump to the results and **Copy BibTeX** immediately below it to cite the survey. The CSV export includes a Link field with the source URL. The full appendix is available as BibTeX.
 
 ## Regenerate
 
 From the repository root, refresh the appendix from a checked-out copy of the long manuscript:
 
 ```sh
-python scripts/survey_appendix.py /path/to/long-manuscript <commit>
-python scripts/catalog.py build
-python scripts/library.py build
-python scripts/build_site.py --pages-only
-python scripts/build_site.py --pages-only --check
+python maintenance/scripts/survey_appendix.py /path/to/long-manuscript <commit>
+python maintenance/scripts/build_site.py
+python maintenance/scripts/build_site.py --check
 ```
 
-The site uses `web/template.html`, `web/styles.css`, and `web/app.js`, together with the versioned data files. The generated `docs/index.html` includes the interactive table and generates CSV and BibTeX exports in the browser. Record citations and linked PDFs open at their online source.
+The build uses the appendix snapshot, original paper-list export, per-paper summaries in `maintenance/data/site/paper-summaries.json`, and the template in `maintenance/web/`. Add a summary for each new paper. Record verified source and publication corrections in `maintenance/data/site/paper-links.json`. The dated searches and earlier catalog exports are available in `maintenance/`.
 
-The active GitHub Pages site is published from `gh-pages`. The working branch keeps the README, source data, site generator, and its rendered preview together for review. [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+The site's survey BibTeX comes from the Citation section of `README.md`. After refreshing the appendix or correcting publication years, run `python maintenance/scripts/plot_research_trends.py` with Matplotlib installed to regenerate the README figure and check its alt text. The plot uses the publication year shown in the Paper List. The bar chart gives the number of papers in each period, and the lines show cumulative counts. A paper can count toward multiple research objectives and counts once in the overall total.
+
+The visitor map placeholder uses land geometry from [Natural Earth](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/).
+
+GitHub Pages currently publishes from `gh-pages`. The draft on the working branch can be reviewed separately from the online deployment.

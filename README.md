@@ -1,62 +1,132 @@
-<h1 align="center">Attention Sink in Transformers<br>A Survey on Utilization, Interpretation, and Mitigation</h1>
+<h1 align="center">🚀 Attention Sink in Transformers</h1>
+<p align="center"><strong>A Survey on Utilization, Interpretation, and Mitigation</strong></p>
 
 <div align="center">
 
-[Read the survey](https://arxiv.org/abs/2604.10098) · [PDF](https://arxiv.org/pdf/2604.10098) · [Online paper list](https://zunhaisu.github.io/Awesome-Attention-Sink/)
+[![PDF v2](https://img.shields.io/badge/PDF-v2-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://arxiv.org/pdf/2604.10098v2)
+[![arXiv v2](https://img.shields.io/badge/arXiv-2604.10098v2-b31b1b?style=for-the-badge)](https://arxiv.org/abs/2604.10098v2)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/ZunhaiSu/Awesome-Attention-Sink?style=social)](https://github.com/ZunhaiSu/Awesome-Attention-Sink/stargazers)
 
+**[Explore the Curated Paper List · 280 papers](https://zunhaisu.github.io/Awesome-Attention-Sink/)**<br>
+<sub>Companion index for the forthcoming survey revision.</sub>
+
 </div>
 
-## Latest News
+---
 
-- **2026-11-30.** The [June 5 arXiv appendix](https://arxiv.org/abs/2604.10098v2) listed **208 references across 222 architecture entries**. The revised appendix covers **273 distinct papers across 303 entries**. The update expands coverage of hybrid and looped Transformers, including *LT2*, and adds recent work such as *State Space Attention* and *Agentic LongLive*. [Online paper list](https://zunhaisu.github.io/Awesome-Attention-Sink/)
-- **2026-11-24.** Eight additions brought the companion catalog from **247 to 255 papers** after review of selected sections in the primary sources. [Source review and classification](docs/REVIEW_20261124.md)
-- **2026-06-05.** The second arXiv version added more than 50 papers and a dedicated subsection on Diffusion Transformers. [arXiv v2](https://arxiv.org/abs/2604.10098v2)
-- **2026-04-11.** The first version of the survey appeared on arXiv. [arXiv v1](https://arxiv.org/abs/2604.10098v1)
+## 📚 Table of Contents
 
-## Overview
+- [Latest News](#-latest-news)
+- [Overview](#-overview)
+- [Research Trends](#-research-trends)
+- [Three Research Objectives](#-three-research-objectives)
+- [Paper List](#-paper-list)
+- [Citation](#-citation)
+- [Contact](#-contact)
 
-Attention sinks are positions that repeatedly receive a disproportionate share of attention. The survey examines how models use these positions, what computations they support, and how changes to training or architecture can reduce dependence on them.
+---
+
+## 🔥 Latest News
+
+- **[2026-11-30]** 🚀 **Meet the new HTML Paper List!** We built a searchable companion to the survey, with paper summaries and a reading list for saved studies. [Explore the Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/)
+- **[2026-11-30]** 📚 **Survey revision · 280 distinct papers.** The revised Appendix A.1 expands on the June edition's **208 distinct references**. It adds direct evidence from three studies of Looped Transformers and broadens coverage of hybrid linear attention, autoregressive video diffusion, and 3D reconstruction. *Updated manuscript forthcoming.* <!-- Replace the status with a versioned manuscript link when the revision is public. -->
+- **[2026-06-05]** 📊 **Paper list migrated!** The surveyed paper list moved to an online spreadsheet for easier searching and continuous updates.
+- **[2026-06-05]** 📚 **Update!** The second arXiv version added **50+ new papers** and a dedicated subsection on attention sinks in Diffusion Transformers. Thank you for all the feedback! [arXiv v2](https://arxiv.org/abs/2604.10098v2)
+- **[2026-04-14]** ✨ We thanked the authors of related work for their contributions, shared that we were preparing the survey for journal submission, and invited readers to suggest papers for the list.
+- **[2026-04-14]** 🎉 We announced the arXiv release of *Attention Sink in Transformers: A Survey on Utilization, Interpretation, and Mitigation*. [arXiv v1](https://arxiv.org/abs/2604.10098v1)
+- **[2026-04-11]** 🚀 Repository launched to track the latest progress in attention sink research.
+
+---
+
+## 📖 Overview
+
+**Attention sinks** are token positions that repeatedly attract a disproportionate share of attention, often despite carrying little information relevant to the query. We review how sinks arise across Transformer architectures and how they affect interpretability, inference, and training.
 
 <div align="center">
   <img src="Figures/paper_overview.png" alt="The survey framework across model architectures, research objectives, and applications" width="95%">
+  <br>
+  <em>Figure 1. Survey framework across architectures, research objectives, and applications.</em>
 </div>
 
-### Three research objectives
-
-- **Fundamental Utilization.** Use sink-associated computation in existing models or assign it to dedicated tokens. The categories are Sink Token Preservation, Attention Redistribution, Learnable Prefix Tokens, and Sink Token Repurposing.
-- **Mechanistic Interpretation.** Explain how sinks form and what they do. The categories are Softmax Limitations and No-Op Theory, Outlier Circuits, Implicit Attention Bias, Geometric Anchoring, and Other Mechanistic Interpretations.
-- **Strategic Mitigation.** Change training or model design to reduce dependence on native sinks. The categories are Gated Attention Mechanisms, Modified Softmax Functions, Learnable Attention Bias, Pre-training Interventions, and Other Mitigation Techniques.
+## 📈 Research Trends
 
 <div align="center">
-  <img src="Figures/num_research.png" alt="Cumulative literature counts and research trends in the original survey" width="80%">
+  <a href="Figures/num_research.png"><img src="Figures/num_research.png" alt="Publication trends in the 280-paper list. By period, 2019–2022 has 5 papers, followed by 3 in 2023, 36 in 2024, 99 in 2025, and 137 in 2026 through November 30. The cumulative counts are 280 overall, 165 for utilization, 127 for interpretation, and 53 for mitigation. Objectives can overlap." width="95%"></a>
   <br>
-  <em>Literature trends in the original public edition.</em>
+  <em>Figure 2. Papers surveyed through 30 November 2026.</em>
 </div>
 
-## Paper List
+## 🔍 Three Research Objectives
 
-**[Browse the online literature library](https://zunhaisu.github.io/Awesome-Attention-Sink/)**
+We group studies by their research objective. The same technique can serve different objectives, and one study can address more than one.
 
-- **Survey appendix** follows Appendix A.1 of the revised long manuscript. It lists **273 distinct papers in 303 architecture entries** and includes direct (D) and related (R) evidence marks.
-- **Companion catalog** contains **255 papers**, starting with the **208 original entries in their original order**, followed by 47 source-reviewed additions. [Open the companion catalog](https://zunhaisu.github.io/Awesome-Attention-Sink/#catalog)
-- **All resources** includes **2,415 records** for broader discovery, including unclassified citation and keyword leads.
+### Fundamental Utilization
 
-The HTML tables retain the original ten columns and the survey's category names. Use the filters to narrow results by model, category, application, or reading status. Open a paper's details to see source notes and BibTeX when available. [Library format and maintenance](docs/WEB_LIBRARY.md) · [Contribute a paper or correction](CONTRIBUTING.md)
+> Use sink behavior in an existing model or train dedicated tokens to take on that role.
 
-## Citation
+- **Sink Token Preservation.** Keep selected sink positions accessible when applying sparse attention or compressing the KV cache.
+- **Attention Redistribution.** Redirect attention from identified sinks toward task-relevant tokens or recalibrate attention scores in an existing model.
+- **Learnable Prefix Tokens.** Learn auxiliary prefixes or registers that can receive sink attention or support internal computation.
+- **Sink Token Repurposing.** Reuse sink-associated representations or positions for tasks such as context compression or visual aggregation.
+
+### Mechanistic Interpretation
+
+> Explain how sinks form and what they contribute to computation, using attention measurements, representation analyses, and targeted interventions.
+
+- **Softmax Limitations and No-Op Theory.** For each query, softmax makes a head distribute a fixed total of attention. Allocating mass to a position whose value contributes little to the output can help the head make a small update.
+- **Outlier Circuits.** Trace how particular weights and activation outliers affect the query and key projections that produce sink attention.
+- **Implicit Attention Bias.** Test whether sinks contribute a similar output component across inputs or rescale other tokens' contributions.
+- **Geometric Anchoring.** Relate repeated attention to alignments and shared directions in queries, keys, and hidden states.
+- **Other Mechanistic Interpretations.** Study additional explanations, including positional biases and the hypothesis that sinks limit excessive mixing across tokens.
+
+### Strategic Mitigation
+
+> Reduce reliance on native sinks through changes to model design, pre-training, or adaptation.
+
+- **Gated Attention Mechanisms.** Train gates on head outputs or value states so the model can directly attenuate an update.
+- **Modified Softmax Functions.** Change the normalization rule or its input logits to alter how attention mass is allocated.
+- **Learnable Attention Bias.** Learn bias terms or explicit attention slots that give the model an alternative way to allocate attention or control its output.
+- **Pre-training Interventions.** Change the objective, optimizer, or parameterization during pre-training to affect outlier growth or sink dependence.
+- **Other Mitigation Techniques.** Use other architectural or training changes, such as residual rescaling, altered normalization layers, or auxiliary losses.
+
+---
+
+## 📑 Paper List
+
+**[Open the Attention Sink Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/)**
+
+The Paper List has one row for each of the **280 distinct papers** in Appendix A.1 of the forthcoming revision.
+
+### How we curated the Paper List
+
+- **Deduplication and ordering.** Preprints and published versions of the same study share one entry. The original entries keep their order, followed by new papers in appendix order.
+- **Classification and evidence.** We use the survey's formal category names and retain separate classifications for each architecture. When the appendix assigns an evidence status, the paper details distinguish direct from related evidence.
+- **Sources and summaries.** Each title links directly to the source. Entries pair checked publication details with an expandable summary and a BibTeX record.
+
+### Browse and export
+
+Search by title, author, or topic. Combine category, architecture, and application filters to narrow the results. Star papers to revisit them under **Saved**. Export the filtered results as CSV or the full list as BibTeX.
+
+To suggest a paper or report a correction, email Zunhai Su. [zunhai.su@connect.hku.hk](mailto:zunhai.su@connect.hku.hk)
+
+## 🌟 Citation
+
+Use this BibTeX to cite the public June 2026 arXiv edition.
 
 ```bibtex
 @article{su2026attention,
-  title={Attention Sink in Transformers: A Survey on Utilization, Interpretation, and Mitigation},
-  author={Su, Zunhai and Zhang, Hengyuan and Wu, Wei and Zhang, Yifan and Liu, Yaxiu and Xiao, He and Yang, Qingyao and Sun, Yuxuan and Yang, Rui and Zhang, Chao and others},
+  title={Attention sink in transformers: A survey on utilization, interpretation, and mitigation},
+  author={Su, Zunhai and Zhang, Hengyuan and Wu, Wei and Zhang, Yifan and Liu, Yaxiu and Xiao, He and Yang, Qingyao
+          and Sun, Yuxuan and Yang, Rui and Zhang, Chao and Xiong, Jing and Shen, Hui and Fan, Keyu and Ye, Weihao
+          and Tao, Chaofan and Wu, Taiqiang and Wan, Zhongwei and Zhang, Tiantian and Yan, Bowen and Li, Zhen and Zhang, Yiming
+          and Xie, Congkai and Qian, Yulei and Xie, Yuchen and Wu, Yik-Chung and Yang, Hongxia and Wong, Ngai},
   journal={arXiv preprint arXiv:2604.10098},
   year={2026}
 }
 ```
 
-## Contact
+## 📧 Contact
 
-For additions, corrections, or questions about the survey, open a repository issue or contact Zunhai Su. [zunhai.su@connect.hku.hk](mailto:zunhai.su@connect.hku.hk)
+**Zunhai Su** · Corresponding author · [zunhai.su@connect.hku.hk](mailto:zunhai.su@connect.hku.hk)

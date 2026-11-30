@@ -1,0 +1,30 @@
+{
+  "links": {
+    "https://aclanthology.org/2025.emnlp-main.421v2.pdf": "https://aclanthology.org/2025.emnlp-main.421/",
+    "https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.39/133612": "https://aclanthology.org/2025.tacl-1.59/",
+    "https://doi.org/10.1002/jsid.70086": "https://arxiv.org/abs/2602.21780",
+    "https://doi.org/10.1109/ICASSP55912.2026.11463794": "https://arxiv.org/abs/2510.22603",
+    "https://openreview.net/forum?id=VHhwhmtx3b": "https://arxiv.org/abs/2410.05648",
+    "https://openreview.net/forum?id=YPjcyMzhE2": "https://aclanthology.org/2026.acl-long.530/",
+    "https://openreview.net/forum?id=gVbPWbA97s": "https://arxiv.org/abs/2510.09608",
+    "https://openreview.net/forum?id=qCaq3jGb0S": "https://arxiv.org/abs/2512.03324",
+    "https://openreview.net/pdf/b192f1bfa40f51a5501e78eb839aa697e1a1a6c3.pdf": "https://arxiv.org/abs/2508.04257",
+    "https://openreview.net/pdf/d138f767360d7765520117d36637220c556ef885.pdf": "https://arxiv.org/abs/2507.23279",
+    "https://openreview.net/pdf?id=F7aAhfitX6": "https://arxiv.org/abs/2402.17762",
+    "https://openreview.net/pdf?id=XM31M3uSUU": "https://arxiv.org/abs/2609.03235",
+    "https://openreview.net/pdf?id=tu4dFUsW5z": "https://arxiv.org/abs/2504.02732"
+  },
+  "publications": {
+    "hanevolving": {
+      "entry": {
+        "venue": "ACL",
+        "year": "2026"
+      },
+      "paper": {
+        "arxiv": [],
+        "doi": "10.18653/v1/2026.acl-long.530",
+        "bibtex": "@inproceedings{han-etal-2026-evolving,\n    title = \"Evolving Sparsity: Leveraging Token Importance Dynamics for Efficient {LLM} Decoding with Sparse Attention\",\n    author = \"Han, Ruizi  and\n      Zhang, Miao  and\n      Qiao, Ziyue  and\n      Nie, Liqiang\",\n    editor = \"Liakata, Maria  and\n      Moreira, Viviane P.  and\n      Zhang, Jiajun  and\n      Jurgens, David\",\n    booktitle = \"Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)\",\n    month = jul,\n    year = \"2026\",\n    address = \"San Diego, California, United States\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.acl-long.530/\",\n    doi = \"10.18653/v1/2026.acl-long.530\",\n    pages = \"11554--11566\",\n    ISBN = \"979-8-89176-390-6\"\n}\n\n"
+      }
+    }
+  }
+}

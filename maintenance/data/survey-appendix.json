@@ -1,6 +1,6 @@
 {
-  "revision": "be1a079b5932b555d0d4b8f3989aaba831f57cab",
-  "appendix_sha256": "d1482f2c63282f431c74b588af8df78b5772b6774bd5d12a9b0089e4ba519c95",
+  "revision": "f090403aa4928e4dd77da6f53cbeddc7c287aeae",
+  "appendix_sha256": "96653dafa61dfb494427dab01dffb10923ab2353de339381a7ab21ae2138ca10",
   "architectures": [
     "Classical Language Models",
     "Large Language Models",
@@ -13,7 +13,8 @@
     "Vision-Language-Action Models",
     "3D Transformers",
     "Autoregressive Video Diffusion Models",
-    "Omni-modal Large Language Models"
+    "Omni-modal Large Language Models",
+    "Looped Transformers"
   ],
   "papers": {
     "delisle2026saeconfound": {
@@ -185,6 +186,55 @@
       ],
       "doi": "",
       "bibtex": "@article{deng2026lt2,\n  title={{LT2}: Linear-Time Looped Transformers},\n  author={Deng, Chunyuan and Zhang, Yizhe and Zhu, Rui-Jie and Xu, Yuanyuan and Liu, Jiarui and Ng, T. S. Eugene and Chen, Hanjie},\n  journal={arXiv preprint arXiv:2605.20670},\n  year={2026},\n  url={https://arxiv.org/abs/2605.20670v2}\n}\n"
+    },
+    "sandovalsegura2026inactive": {
+      "title": "Identifying and Evaluating Inactive Heads in Pretrained LLMs",
+      "authors": [
+        "Sandoval-Segura, Pedro",
+        "Wang, Xijun",
+        "Panda, Ashwinee",
+        "Goldblum, Micah",
+        "Basri, Ronen",
+        "Goldstein, Tom",
+        "Jacobs, David"
+      ],
+      "arxiv": [
+        "2504.03889"
+      ],
+      "doi": "",
+      "bibtex": "@inproceedings{sandovalsegura2026inactive,\n  title={Identifying and Evaluating Inactive Heads in Pretrained {LLMs}},\n  author={Sandoval-Segura, Pedro and Wang, Xijun and Panda, Ashwinee and Goldblum, Micah and Basri, Ronen and Goldstein, Tom and Jacobs, David},\n  booktitle={International Conference on Learning Representations},\n  year={2026},\n  url={https://arxiv.org/abs/2504.03889v4}\n}\n"
+    },
+    "xiao2026loom": {
+      "title": "Rewirable Circuits in Transformers with Loom Attention",
+      "authors": [
+        "Xiao, Da",
+        "Meng, Qingye",
+        "Li, Shengping",
+        "Yuan, Xingyuan"
+      ],
+      "arxiv": [
+        "2611.30634"
+      ],
+      "doi": "",
+      "bibtex": "@article{xiao2026loom,\n  title={Rewirable Circuits in Transformers with Loom Attention},\n  author={Xiao, Da and Meng, Qingye and Li, Shengping and Yuan, Xingyuan},\n  journal={arXiv preprint arXiv:2611.30634},\n  year={2026},\n  url={https://arxiv.org/abs/2611.30634v2}\n}\n"
+    },
+    "tao2026qkmap": {
+      "title": "Large Language Models without QK-Normalization",
+      "authors": [
+        "Tao, Yongding",
+        "Qiao, Yitong",
+        "Shao, Tianqi",
+        "Wang, Tian",
+        "Chu, Zhixuan",
+        "Wu, Xiaoming",
+        "Dong, Yihong",
+        "Li, Ge"
+      ],
+      "arxiv": [
+        "2611.10560"
+      ],
+      "doi": "",
+      "bibtex": "@article{tao2026qkmap,\n  title={Large Language Models without {QK}-Normalization},\n  author={Tao, Yongding and Qiao, Yitong and Shao, Tianqi and Wang, Tian and Chu, Zhixuan and Wu, Xiaoming and Dong, Yihong and Li, Ge},\n  journal={arXiv preprint arXiv:2611.10560},\n  year={2026},\n  url={https://arxiv.org/abs/2611.10560v1}\n}\n"
     },
     "cakar2026statespace": {
       "title": "State Space Attention: Learning Context-Dependent Memory Retention",
@@ -4022,6 +4072,18 @@
       "doi": "",
       "bibtex": "@article{koo2025retovla,\n  title={RetoVLA: Reusing Register Tokens for Spatial Reasoning in Vision-Language-Action Models},\n  author={Koo, Jiyeon and Cho, Taewan and Kang, Hyunjoon and Pyo, Eunseom and Oh, Tae Gyun and Kim, Taeryang and Choi, Andrew Jaeyong},\n  journal={arXiv preprint arXiv:2509.21243},\n  year={2025}\n}\n"
     },
+    "sezer2026rawatta": {
+      "title": "Training-Free Acceleration of Multi-View 3D Transformers via Regime-Aware Attention Approximation",
+      "authors": [
+        "Sezer, Muhammed Izzet",
+        "Dikkaya, Sevval Belkis"
+      ],
+      "arxiv": [
+        "2611.17629"
+      ],
+      "doi": "",
+      "bibtex": "@article{sezer2026rawatta,\n  title={Training-Free Acceleration of Multi-View {3D} Transformers via Regime-Aware Attention Approximation},\n  author={Sezer, Muhammed Izzet and Dikkaya, Sevval Belkis},\n  journal={arXiv preprint arXiv:2611.17629},\n  year={2026},\n  url={https://arxiv.org/abs/2611.17629v1}\n}\n"
+    },
     "su2026quantstream3d": {
       "title": "QuantStream3D: Geometry-Aligned Low-Bit KV Cache Quantization for Streaming Visual Geometry Transformers",
       "authors": [
@@ -4091,6 +4153,21 @@
       ],
       "doi": "",
       "bibtex": "@inproceedings{wang2025vggt,\n  title={Vggt: Visual geometry grounded transformer},\n  author={Wang, Jianyuan and Chen, Minghao and Karaev, Nikita and Vedaldi, Andrea and Rupprecht, Christian and Novotny, David},\n  booktitle={Proceedings of the Computer Vision and Pattern Recognition Conference},\n  pages={5294--5306},\n  year={2025}\n}\n"
+    },
+    "ye2026dysink": {
+      "title": "DySink: Dynamic Frame Sinks for Autoregressive Long Video Generation",
+      "authors": [
+        "Ye, Bo",
+        "Cui, Xinyu",
+        "Zhao, Jian",
+        "Wei, Tong",
+        "Zhang, Min-Ling"
+      ],
+      "arxiv": [
+        "2605.21028"
+      ],
+      "doi": "",
+      "bibtex": "@article{ye2026dysink,\n  title={{DySink}: Dynamic Frame Sinks for Autoregressive Long Video Generation},\n  author={Ye, Bo and Cui, Xinyu and Zhao, Jian and Wei, Tong and Zhang, Min-Ling},\n  journal={arXiv preprint arXiv:2605.21028},\n  year={2026},\n  url={https://arxiv.org/abs/2605.21028v5}\n}\n"
     },
     "liu2026agenticlonglive": {
       "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
@@ -4191,6 +4268,42 @@
       ],
       "doi": "",
       "bibtex": "@article{yoo2026nature,\n  title={On the Nature of Attention Sink that Shapes Decoding Strategy in Omni-LLMs},\n  author={Yoo, Suho and Jang, Youngjoon and Chung, Joon Son},\n  journal={arXiv preprint arXiv:2603.14337},\n  year={2026}\n}\n"
+    },
+    "blayney2026looped": {
+      "title": "A Mechanistic Analysis of Looped Reasoning Language Models",
+      "authors": [
+        "Blayney, Hugh",
+        "Arroyo, Alvaro",
+        "Obando-Ceron, Johan",
+        "Castro, Pablo Samuel",
+        "Courville, Aaron",
+        "Bronstein, Michael M.",
+        "Dong, Xiaowen"
+      ],
+      "arxiv": [
+        "2604.11791"
+      ],
+      "doi": "",
+      "bibtex": "@inproceedings{blayney2026looped,\n  title={A Mechanistic Analysis of Looped Reasoning Language Models},\n  author={Blayney, Hugh and Arroyo, {\\'A}lvaro and Obando-Ceron, Johan and Castro, Pablo Samuel and Courville, Aaron and Bronstein, Michael M. and Dong, Xiaowen},\n  booktitle={Advances in Neural Information Processing Systems},\n  year={2026},\n  url={https://arxiv.org/abs/2604.11791v2}\n}\n"
+    },
+    "wang2026smelt": {
+      "title": "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers",
+      "authors": [
+        "Wang, Shaowen",
+        "Zhang, Ge",
+        "Luo, Kairong",
+        "Wu, Yuhao",
+        "Liu, Shaofan",
+        "Liu, Jiaheng",
+        "Huang, Wenhao",
+        "Yan, Shen",
+        "Li, Jian"
+      ],
+      "arxiv": [
+        "2609.01343"
+      ],
+      "doi": "",
+      "bibtex": "@article{wang2026smelt,\n  title={{SMELT}: Scaling Laws for Compute-Matched {MoE} Looped Transformers},\n  author={Wang, Shaowen and Zhang, Ge and Luo, Kairong and Wu, Yuhao and Liu, Shaofan and Liu, Jiaheng and Huang, Wenhao and Yan, Shen and Li, Jian},\n  journal={arXiv preprint arXiv:2609.01343},\n  year={2026},\n  url={https://arxiv.org/abs/2609.01343v3}\n}\n"
     }
   },
   "rows": [
@@ -4708,6 +4821,108 @@
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2605.20670v2"
+    },
+    {
+      "paper": "sandovalsegura2026inactive",
+      "architecture": "Large Language Models",
+      "labels": {
+        "utilization": [],
+        "interpretation": [
+          "Other Mechanistic Interpretations"
+        ],
+        "mitigation": [],
+        "applications": [
+          "Mechanism Interpretability"
+        ]
+      },
+      "display_labels": {
+        "utilization": [],
+        "interpretation": [
+          {
+            "label": "Active-Dormant Attention",
+            "category": "Other Mechanistic Interpretations"
+          }
+        ],
+        "mitigation": [],
+        "applications": [
+          {
+            "label": "Mechanism Interpretability",
+            "category": "Mechanism Interpretability"
+          }
+        ]
+      },
+      "evidence": "D",
+      "venue": "ICLR",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2504.03889v4"
+    },
+    {
+      "paper": "xiao2026loom",
+      "architecture": "Large Language Models",
+      "labels": {
+        "utilization": [],
+        "interpretation": [
+          "Other Mechanistic Interpretations"
+        ],
+        "mitigation": [],
+        "applications": [
+          "Mechanism Interpretability"
+        ]
+      },
+      "display_labels": {
+        "utilization": [],
+        "interpretation": [
+          {
+            "label": "Active-Dormant Attention",
+            "category": "Other Mechanistic Interpretations"
+          }
+        ],
+        "mitigation": [],
+        "applications": [
+          {
+            "label": "Mechanism Interpretability",
+            "category": "Mechanism Interpretability"
+          }
+        ]
+      },
+      "evidence": "D",
+      "venue": "arXiv",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.30634v2"
+    },
+    {
+      "paper": "tao2026qkmap",
+      "architecture": "Large Language Models",
+      "labels": {
+        "utilization": [],
+        "interpretation": [
+          "Other Mechanistic Interpretations"
+        ],
+        "mitigation": [],
+        "applications": [
+          "Mechanism Interpretability"
+        ]
+      },
+      "display_labels": {
+        "utilization": [],
+        "interpretation": [
+          {
+            "label": "Structural Bias",
+            "category": "Other Mechanistic Interpretations"
+          }
+        ],
+        "mitigation": [],
+        "applications": [
+          {
+            "label": "Mechanism Interpretability",
+            "category": "Mechanism Interpretability"
+          }
+        ]
+      },
+      "evidence": "D",
+      "venue": "arXiv",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.10560v1"
     },
     {
       "paper": "cakar2026statespace",
@@ -15605,6 +15820,45 @@
       "url": "https://arxiv.org/abs/2509.21243"
     },
     {
+      "paper": "sezer2026rawatta",
+      "architecture": "3D Transformers",
+      "labels": {
+        "utilization": [
+          "Sink Token Preservation"
+        ],
+        "interpretation": [],
+        "mitigation": [],
+        "applications": [
+          "Efficient Inference",
+          "Mechanism Interpretability"
+        ]
+      },
+      "display_labels": {
+        "utilization": [
+          {
+            "label": "Sink Token Preservation",
+            "category": "Sink Token Preservation"
+          }
+        ],
+        "interpretation": [],
+        "mitigation": [],
+        "applications": [
+          {
+            "label": "Efficient Inference",
+            "category": "Efficient Inference"
+          },
+          {
+            "label": "Mechanism Interpretability",
+            "category": "Mechanism Interpretability"
+          }
+        ]
+      },
+      "evidence": "D",
+      "venue": "arXiv",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.17629v1"
+    },
+    {
       "paper": "su2026quantstream3d",
       "architecture": "3D Transformers",
       "labels": {
@@ -15754,6 +16008,40 @@
       "venue": "CVPR",
       "year": "2025",
       "url": "https://arxiv.org/abs/2503.11651"
+    },
+    {
+      "paper": "ye2026dysink",
+      "architecture": "Autoregressive Video Diffusion Models",
+      "labels": {
+        "utilization": [
+          "Sink Token Preservation"
+        ],
+        "interpretation": [],
+        "mitigation": [],
+        "applications": [
+          "Long-Context Enhancement"
+        ]
+      },
+      "display_labels": {
+        "utilization": [
+          {
+            "label": "Sink Token Preservation",
+            "category": "Sink Token Preservation"
+          }
+        ],
+        "interpretation": [],
+        "mitigation": [],
+        "applications": [
+          {
+            "label": "Long-Context Enhancement",
+            "category": "Long-Context Enhancement"
+          }
+        ]
+      },
+      "evidence": "R",
+      "venue": "arXiv",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.21028v5"
     },
     {
       "paper": "liu2026agenticlonglive",
@@ -15997,6 +16285,120 @@
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2603.14337"
+    },
+    {
+      "paper": "deng2026lt2",
+      "architecture": "Looped Transformers",
+      "labels": {
+        "utilization": [],
+        "interpretation": [
+          "Other Mechanistic Interpretations"
+        ],
+        "mitigation": [
+          "Gated Attention Mechanisms"
+        ],
+        "applications": [
+          "Model Pre-training",
+          "Mechanism Interpretability"
+        ]
+      },
+      "display_labels": {
+        "utilization": [],
+        "interpretation": [
+          {
+            "label": "Other Mechanistic Interpretations",
+            "category": "Other Mechanistic Interpretations"
+          }
+        ],
+        "mitigation": [
+          {
+            "label": "Gated Attention Mechanisms",
+            "category": "Gated Attention Mechanisms"
+          }
+        ],
+        "applications": [
+          {
+            "label": "Model Pre-training",
+            "category": "Model Pre-training"
+          },
+          {
+            "label": "Mechanism Interpretability",
+            "category": "Mechanism Interpretability"
+          }
+        ]
+      },
+      "evidence": "D",
+      "venue": "arXiv",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2605.20670v2"
+    },
+    {
+      "paper": "blayney2026looped",
+      "architecture": "Looped Transformers",
+      "labels": {
+        "utilization": [],
+        "interpretation": [
+          "Other Mechanistic Interpretations"
+        ],
+        "mitigation": [],
+        "applications": [
+          "Mechanism Interpretability"
+        ]
+      },
+      "display_labels": {
+        "utilization": [],
+        "interpretation": [
+          {
+            "label": "Other Mechanistic Interpretations",
+            "category": "Other Mechanistic Interpretations"
+          }
+        ],
+        "mitigation": [],
+        "applications": [
+          {
+            "label": "Mechanism Interpretability",
+            "category": "Mechanism Interpretability"
+          }
+        ]
+      },
+      "evidence": "D",
+      "venue": "NeurIPS",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2604.11791v2"
+    },
+    {
+      "paper": "wang2026smelt",
+      "architecture": "Looped Transformers",
+      "labels": {
+        "utilization": [],
+        "interpretation": [
+          "Other Mechanistic Interpretations"
+        ],
+        "mitigation": [],
+        "applications": [
+          "Mechanism Interpretability"
+        ]
+      },
+      "display_labels": {
+        "utilization": [],
+        "interpretation": [
+          {
+            "label": "Other Mechanistic Interpretations",
+            "category": "Other Mechanistic Interpretations"
+          }
+        ],
+        "mitigation": [],
+        "applications": [
+          {
+            "label": "Mechanism Interpretability",
+            "category": "Mechanism Interpretability"
+          }
+        ]
+      },
+      "evidence": "D",
+      "venue": "arXiv",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2609.01343v3"
     }
   ]
 }
