@@ -11,7 +11,7 @@
 
 ## Latest News
 
-- **2026-11-30.** The survey appendix grew from **270 to 273 papers**, and from **299 to 303 architecture entries**. The update adds *LT2*, *State Space Attention*, and *Agentic LongLive*, and expands the evidence notes for hybrid and looped models. [Online paper list](https://zunhaisu.github.io/Awesome-Attention-Sink/)
+- **2026-11-30.** The [June 5 arXiv appendix](https://arxiv.org/abs/2604.10098v2) listed **208 references across 222 architecture entries**. The revised appendix covers **273 distinct papers across 303 entries**. The update expands coverage of hybrid and looped Transformers, including *LT2*, and adds recent work such as *State Space Attention* and *Agentic LongLive*. [Online paper list](https://zunhaisu.github.io/Awesome-Attention-Sink/)
 - **2026-11-24.** Eight additions brought the companion catalog from **247 to 255 papers** after review of selected sections in the primary sources. [Source review and classification](docs/REVIEW_20261124.md)
 - **2026-06-05.** The second arXiv version added more than 50 papers and a dedicated subsection on Diffusion Transformers. [arXiv v2](https://arxiv.org/abs/2604.10098v2)
 - **2026-04-11.** The first version of the survey appeared on arXiv. [arXiv v1](https://arxiv.org/abs/2604.10098v1)
