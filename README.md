@@ -3,9 +3,7 @@
 
 <div align="center">
 
-[![PDF v2](https://img.shields.io/badge/PDF-v2-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://arxiv.org/pdf/2604.10098v2)
-[![arXiv v2](https://img.shields.io/badge/arXiv-2604.10098v2-b31b1b?style=for-the-badge)](https://arxiv.org/abs/2604.10098v2)
-
+[![arXiv v2](https://img.shields.io/badge/arXiv-v2-b31b1b?style=flat)](https://arxiv.org/abs/2604.10098v2)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/ZunhaiSu/Awesome-Attention-Sink?style=social)](https://github.com/ZunhaiSu/Awesome-Attention-Sink/stargazers)
 
