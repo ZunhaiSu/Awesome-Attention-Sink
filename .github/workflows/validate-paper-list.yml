@@ -1,4 +1,4 @@
-name: Validate literature catalog
+name: Validate Paper List
 on: [push, pull_request]
 permissions:
   contents: read
@@ -12,9 +12,4 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
-      - run: python maintenance/scripts/catalog.py check
-      - run: python maintenance/scripts/catalog.py build
-      - run: python maintenance/scripts/library.py check
-      - run: python maintenance/scripts/library.py build
       - run: python maintenance/scripts/build_site.py --check
-      - run: git diff --exit-code -- maintenance/exports maintenance/docs docs

@@ -9,7 +9,7 @@ import re
 from unicodedata import normalize
 from urllib.parse import unquote
 
-from catalog import ROOT, load
+from site_data import ROOT, load
 
 SITE_DATE='2026-11-30'
 CATEGORY_DESCRIPTIONS={
