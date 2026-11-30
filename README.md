@@ -3,11 +3,14 @@
 
 <div align="center">
 
-[![arXiv v2](https://img.shields.io/badge/arXiv-v2-b31b1b?style=flat)](https://arxiv.org/abs/2604.10098v2)
+[![HKU — The University of Hong Kong](https://img.shields.io/badge/HKU-The%20University%20of%20Hong%20Kong-295c9f?style=flat)](https://www.hku.hk/)
+[![Meituan — LongCat Team](https://img.shields.io/badge/Meituan-LongCat%20Team-14784e?style=flat)](https://github.com/meituan-longcat)
+[![THU — Tsinghua University](https://img.shields.io/badge/THU-Tsinghua%20University-7545ae?style=flat)](https://www.tsinghua.edu.cn/en/)
+
+[![arXiv 2604.10098](https://img.shields.io/badge/arXiv-2604.10098-b31b1b?style=flat)](https://arxiv.org/abs/2604.10098)
+[![Curated Paper List — 280 papers](https://img.shields.io/badge/Curated%20Paper%20List-280%20papers-246b77?style=flat)](https://zunhaisu.github.io/Awesome-Attention-Sink/)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/ZunhaiSu/Awesome-Attention-Sink?style=social)](https://github.com/ZunhaiSu/Awesome-Attention-Sink/stargazers)
-
-**[Explore the Curated Paper List · 280 papers](https://zunhaisu.github.io/Awesome-Attention-Sink/)**
 
 </div>
 
