@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The official paper list for the Attention Sink in Transformers survey, based on Appendix A.1.">
+<meta name="theme-color" content="#fdf7f2">
+<link rel="icon" type="image/webp" href="/*__ASSET:zunhai-su.webp__*/">
+<title>Attention Sink Paper List</title>
+<style>/*__STYLES__*/</style>
+</head>
+<body>
+<svg class="icon-definitions" width="0" height="0" aria-hidden="true">
+ <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 2.75 2.78 5.64 6.22.91-4.5 4.38 1.06 6.19L12 16.95l-5.56 2.92 1.06-6.19L3 9.3l6.22-.91L12 2.75Z"/></symbol>
+ <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.9 15.2A8.5 8.5 0 0 1 8.8 3.1a9 9 0 1 0 12.1 12.1Z"/></symbol>
+ <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol>
+ <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="2.75" y="5.25" width="18.5" height="13.5" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+ <symbol id="icon-utilization" viewBox="0 0 24 24"><path d="m13 2-8 12h6l-1 8 9-12h-6l1-8Z" fill="currentColor" fill-opacity=".18"/><path d="M18.5 3v4m-2-2h4M3 18h3"/></symbol>
+ <symbol id="icon-interpretation" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5" fill="currentColor" fill-opacity=".18"/><path d="m15 15 5 5m-13-9 2-2 2 2 2-3"/></symbol>
+ <symbol id="icon-mitigation" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.7 3.4 7.7 7.5 9.5 4.1-1.8 7.5-4.8 7.5-9.5V6L12 3Z" fill="currentColor" fill-opacity=".18"/><path d="m8.8 12 2.1 2.1 4.3-4.3"/></symbol>
+ <symbol id="icon-architecture" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 3.5V6m6-2.5V6m-6 12v2.5m6-2.5v2.5M3.5 9H6m-2.5 6H6m12-6h2.5M18 15h2.5M10 10h4v4h-4z"/></symbol>
+ <symbol id="icon-applications" viewBox="0 0 24 24"><path d="M4 4h6v6H4zm10 0h6v6h-6zM4 14h6v6H4zm10 0h6v6h-6z"/></symbol>
+ <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v11m-4-4 4 4 4-4M5 14v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></symbol>
+ <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
+ <symbol id="icon-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10m-7 6h4"/></symbol>
+ <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 7c-2.1-2.1-5.4-2.7-9-2v13c3.6-.7 6.9-.1 9 2 2.1-2.1 5.4-2.7 9-2V5c-3.6-.7-6.9-.1-9 2Zm0 0v13"/></symbol>
+ <symbol id="icon-reset" viewBox="0 0 24 24"><path d="M4.3 10A8 8 0 1 1 6 17.3M4 5v5h5"/></symbol>
+ <symbol id="icon-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+ <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="icon-cite" viewBox="0 0 24 24"><path d="M9.5 6.5H6a2 2 0 0 0-2 2V12h5.5v4.5H4m16-10h-3.5a2 2 0 0 0-2 2V12H20v4.5h-5.5"/></symbol>
+</svg>
+<a class="skip" href="#results">Skip to papers</a>
+<header class="topbar"><div class="topbar-inner">
+ <a class="brand" href="https://zunhaisu.github.io/" aria-label="Zunhai Su’s homepage"><img class="profile-avatar" src="/*__ASSET:zunhai-su.webp__*/" width="32" height="32" alt=""><span>Zunhai Su</span></a>
+ <nav aria-label="Library links"><a class="survey-link" href="https://arxiv.org/abs/2604.10098" target="_blank" rel="noopener" aria-label="Read the survey"><span>Read the </span>Survey</a><a href="https://github.com/ZunhaiSu/Awesome-Attention-Sink" target="_blank" rel="noopener">GitHub</a><button class="secondary-button theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Dark mode" title="Switch to dark mode"><svg class="theme-icon" aria-hidden="true"><use href="#icon-moon"></use></svg></button></nav>
+</div></header>
+<main class="page">
+ <section class="intro" aria-labelledby="page-title">
+  <h1 id="page-title">Attention Sink in Transformers</h1>
+  <div class="intro-aside">
+   <time class="update-date" id="edition-cutoff"></time>
+   <button class="text-button with-icon" id="snapshot-bib"><svg class="ui-icon" aria-hidden="true"><use href="#icon-download"></use></svg>Export list BibTeX</button>
+  </div>
+ </section>
+ <form class="search-bar" id="paper-search" role="search" aria-label="Paper List">
+  <div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg><label class="sr-only" for="search">Search papers by title, author, or topic</label><input id="search" type="search" placeholder="Search papers" autocomplete="off" aria-controls="results"></div>
+  <button class="secondary-button with-icon jump-to-papers" type="submit">View papers<svg class="ui-icon" aria-hidden="true"><use href="#icon-down"></use></svg></button>
+ </form>
+ <section class="survey-citation" aria-labelledby="survey-citation-heading">
+  <div class="survey-citation-controls">
+   <h2 id="survey-citation-heading">Cite this survey</h2>
+   <button id="copy-survey-bibtex" class="primary-button with-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-copy"></use></svg>Copy BibTeX</button>
+  </div>
+  <pre id="survey-bibtex" aria-label="Survey BibTeX" tabindex="0"></pre>
+  <button id="toggle-survey-bibtex" class="text-button" aria-expanded="false" aria-controls="survey-bibtex">Show full BibTeX</button>
+ </section>
+ <section class="papers-panel" aria-label="Filters and results">
+  <section id="filters-panel" aria-labelledby="filter-heading">
+   <div class="filter-toolbar">
+    <h2 id="filter-heading" class="with-icon" tabindex="-1"><svg class="ui-icon" aria-hidden="true"><use href="#icon-filter"></use></svg>Research categories</h2>
+    <button id="toggle-filters" class="text-button with-icon" aria-expanded="true" aria-controls="filter-controls"><svg class="ui-icon" aria-hidden="true"><use href="#icon-chevron"></use></svg><span>Hide filters</span></button>
+    <div class="filter-actions">
+     <button id="taxonomy-open" class="text-button with-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-book"></use></svg>Category definitions</button>
+     <button id="clear-filters" class="text-button with-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-reset"></use></svg>Reset filters</button>
+    </div>
+   </div>
+   <div id="filter-controls">
+    <div id="taxonomy-filters"></div>
+    <details class="more-filters" id="more-filters" open>
+     <summary>More filters</summary>
+     <div class="secondary-filters" id="secondary-filters"></div>
+    </details>
+   </div>
+  </section>
+   <div class="results-toolbar" id="results-toolbar" tabindex="-1">
+    <p id="result-count" role="status" aria-live="polite"></p>
+    <div class="results-controls">
+     <div class="results-settings">
+      <button id="back-to-filters" class="text-button with-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-filter"></use></svg>Filters</button>
+      <button id="saved-only" class="secondary-button saved-toggle" aria-pressed="false" aria-label="Show saved papers"><svg class="star-icon" aria-hidden="true"><use href="#icon-star"></use></svg><span>Saved <span id="saved-count"></span></span></button>
+      <label class="sr-only" for="page-size">Papers per page</label>
+      <select id="page-size"><option value="25">25 per page</option><option value="50" selected>50 per page</option><option value="100">100 per page</option></select>
+     </div>
+     <div class="results-navigation">
+      <nav class="pagination compact-pagination" aria-label="Results pages, top"><button class="secondary-button" data-page-change="-1" aria-label="Previous page">‹</button><span data-page-indicator></span><button class="secondary-button" data-page-change="1" aria-label="Next page">›</button></nav>
+      <button id="export-results" class="secondary-button with-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-download"></use></svg>Export results</button>
+     </div>
+    </div>
+   </div>
+   <div id="active-filters" class="active-filters" aria-label="Active filters"></div>
+   <div id="results" tabindex="-1"></div>
+   <nav class="pagination" aria-label="Results pages, bottom"><button id="previous-page" class="secondary-button" data-page-change="-1">Previous</button><span id="page-indicator" data-page-indicator></span><button id="next-page" class="secondary-button" data-page-change="1">Next</button></nav>
+ </section>
+</main>
+<footer class="profile-footer"><div class="page footer-inner">
+ <div class="footer-main">
+  <div class="footer-profile">
+   <a href="https://zunhaisu.github.io/" aria-label="Zunhai Su’s homepage"><img class="profile-avatar" src="/*__ASSET:zunhai-su.webp__*/" width="44" height="44" alt="" loading="lazy"></a>
+   <div><a class="profile-name" href="https://zunhaisu.github.io/">Zunhai Su</a><p class="footer-affiliation"><a href="https://www.hku.hk/" target="_blank" rel="noopener">The University of Hong Kong</a> · <a href="https://ece.hku.hk/" target="_blank" rel="noopener">Electrical and Computer Engineering</a> · <a href="https://hku-ngai.github.io/" target="_blank" rel="noopener">NGai Lab</a></p></div>
+  </div>
+  <nav class="profile-links" aria-label="Academic profiles and contact">
+   <a href="mailto:zunhai.su@connect.hku.hk" title="zunhai.su@connect.hku.hk"><svg class="mail-icon" aria-hidden="true"><use href="#icon-mail"></use></svg>Email</a>
+   <a href="https://github.com/ZunhaiSu" target="_blank" rel="noopener"><img class="profile-icon github-icon" src="/*__ASSET:marks/github.png__*/" alt="" width="18" height="18">GitHub</a>
+   <a href="https://scholar.google.com/citations?user=7rrAz1QAAAAJ" target="_blank" rel="noopener"><img class="profile-icon" src="/*__ASSET:marks/scholar.png__*/" alt="" width="18" height="18">Google Scholar</a>
+   <a href="https://huggingface.co/zunhai" target="_blank" rel="noopener"><img class="profile-icon" src="/*__ASSET:marks/huggingface.png__*/" alt="" width="18" height="18">Hugging Face</a>
+   <a href="https://www.linkedin.com/in/zunhai-su-4571a1403/" target="_blank" rel="noopener"><img class="profile-icon" src="/*__ASSET:marks/linkedin.png__*/" alt="" width="18" height="18">LinkedIn</a>
+   <a href="https://zunhaisu.github.io/contact/wechat.jpg" data-contact="WeChat"><img class="profile-icon" src="/*__ASSET:marks/wechat.png__*/" alt="" width="18" height="18">WeChat</a>
+   <a href="https://zunhaisu.github.io/contact/rednote.jpg" data-contact="Rednote"><img class="profile-icon rednote-icon" src="/*__ASSET:marks/rednote.png__*/" alt="" width="18" height="18">Rednote</a>
+  </nav>
+  <p class="footer-invitation">Feel free to say hello! 👋 If you’re new to LLMs, I’d be happy to share what I’ve learned. If my research interests you, I’d love to hear your ideas for collaboration. I’m also keen to work with experienced researchers on challenging questions and take responsibility for a key part of the project.</p>
+ </div>
+ <section class="footer-map" aria-labelledby="visitor-map-title">
+  <h2 id="visitor-map-title">Visitor map</h2>
+  <img src="/*__ASSET:visitor-map.webp__*/" alt="" width="840" height="432" loading="lazy">
+  <p>Visitor statistics coming soon</p>
+ </section>
+ <p class="footer-meta"><span>© 2026 <a href="https://zunhaisu.github.io/">Zunhai Su</a></span><span class="footer-updated">Last updated <time id="footer-updated"></time></span></p>
+</div></footer>
+<dialog id="contact-dialog" aria-labelledby="contact-title"><div class="dialog-heading"><h2 id="contact-title"></h2><button id="contact-close" class="secondary-button">Close</button></div><img id="contact-qr" alt="" decoding="async" referrerpolicy="no-referrer"><p id="contact-qr-error" role="status" hidden>Couldn’t load the QR code. <a id="contact-image-link" target="_blank" rel="noopener noreferrer">Open the original image</a>.</p></dialog>
+<dialog id="citation-dialog" aria-labelledby="citation-title"><div class="dialog-heading"><h2 id="citation-title">Cite this paper</h2><button id="citation-close" class="secondary-button">Close</button></div><pre id="citation-text"></pre><button id="citation-download" class="primary-button with-icon"><svg class="ui-icon" aria-hidden="true"><use href="#icon-download"></use></svg>Download BibTeX</button></dialog>
+<dialog id="paper-dialog" aria-labelledby="paper-dialog-title"><div class="dialog-heading"><h2 id="paper-dialog-title">Paper details</h2><button id="paper-close" class="secondary-button">Close</button></div><div id="paper-dialog-content"></div></dialog>
+<dialog id="taxonomy-dialog" aria-labelledby="taxonomy-title"><div class="dialog-heading"><h2 id="taxonomy-title">The original research taxonomy</h2><button id="taxonomy-close" class="secondary-button">Close</button></div><p>Three independent dimensions, with the survey's original fourteen method categories. A paper can receive labels in more than one dimension. The details show the categories assigned for each architecture.</p><div id="taxonomy-guide"></div></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<noscript><p class="noscript">JavaScript is required for the interactive literature table.</p></noscript>
+<script id="library-data" type="application/json">/*__DATA__*/</script>
+<script>/*__APP__*/</script>
+</body></html>

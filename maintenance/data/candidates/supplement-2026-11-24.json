@@ -1,0 +1,143 @@
+{
+  "as_of": "2026-11-24",
+  "query": "(ti:\"attention concentration\" OR abs:\"attention concentration\" OR ti:\"attention collapse\" OR abs:\"attention collapse\" OR ti:\"attention saturation\" OR abs:\"attention saturation\" OR ti:\"null attention\" OR abs:\"null attention\" OR ti:\"sink-free\" OR abs:\"sink-free\" OR ti:\"gated attention\") AND (cat:cs.LG OR cat:cs.CL OR cat:cs.CV OR cat:cs.AI OR cat:stat.ML) AND submittedDate:[202610290000 TO 202611242359]",
+  "pages": [
+    {
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22attention+concentration%22+OR+abs%3A%22attention+concentration%22+OR+ti%3A%22attention+collapse%22+OR+abs%3A%22attention+collapse%22+OR+ti%3A%22attention+saturation%22+OR+abs%3A%22attention+saturation%22+OR+ti%3A%22null+attention%22+OR+abs%3A%22null+attention%22+OR+ti%3A%22sink-free%22+OR+abs%3A%22sink-free%22+OR+ti%3A%22gated+attention%22%29+AND+%28cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.CV+OR+cat%3Acs.AI+OR+cat%3Astat.ML%29+AND+submittedDate%3A%5B202610290000+TO+202611242359%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending",
+      "sha256": "d72175ddeeeea6d450ab7b21187b3e24fd2eafa676b8f4df98ce3b7bd2e316c2",
+      "start": 0,
+      "returned": 6,
+      "total_results": 6
+    }
+  ],
+  "records": [
+    {
+      "arxiv_id": "2611.27167",
+      "version": "v1",
+      "title": "BusemannFormer: Horospherical Self-Attention for Hyperbolic Graph Transformers",
+      "published": "2026-11-20",
+      "updated": "2026-11-20",
+      "authors": [
+        "Youheng Yao",
+        "Ziyao Zeng",
+        "Wenbo Liao",
+        "Tianqi Wang"
+      ],
+      "url": "https://arxiv.org/abs/2611.27167",
+      "publication_note": "Accepted at NeurIPS 2026",
+      "doi": null,
+      "match_status": "new_discovery",
+      "retrieved_by": [
+        "concentration_gating_supplement"
+      ]
+    },
+    {
+      "arxiv_id": "2611.20403",
+      "version": "v1",
+      "title": "Attention Sinks as Spectral Spikes: A Mechanism Analysis of Gated Attention",
+      "published": "2026-11-16",
+      "updated": "2026-11-16",
+      "authors": [
+        "Seojin Kim",
+        "Yehjin Shin",
+        "Noseong Park"
+      ],
+      "url": "https://arxiv.org/abs/2611.20403",
+      "publication_note": "The 40th Conference on Neural Information Processing Systems (NeurIPS 2026)",
+      "doi": null,
+      "match_status": "new_discovery",
+      "retrieved_by": [
+        "concentration_gating_supplement"
+      ]
+    },
+    {
+      "arxiv_id": "2611.15530",
+      "version": "v1",
+      "title": "MAGIC: Modality-Aware Gini Inspection for Clinical Hallucination Detection in LMMs",
+      "published": "2026-11-11",
+      "updated": "2026-11-11",
+      "authors": [
+        "Sachin Acharya",
+        "Niyoj Oli",
+        "Shishir Adhikari",
+        "Aminu Lawal",
+        "Yash Raj Shrestha",
+        "Prashnna K Gyawali",
+        "Binod Bhattarai"
+      ],
+      "url": "https://arxiv.org/abs/2611.15530",
+      "publication_note": "",
+      "doi": null,
+      "match_status": "new_discovery",
+      "retrieved_by": [
+        "concentration_gating_supplement"
+      ]
+    },
+    {
+      "arxiv_id": "2611.08649",
+      "version": "v1",
+      "title": "VoluCompose: Constructing Compact Volumetric Visual Representations for Medical Image Understanding",
+      "published": "2026-11-05",
+      "updated": "2026-11-05",
+      "authors": [
+        "Zanting Ye",
+        "Yunrui Lin",
+        "Shengyuan Liu",
+        "Jing Hao",
+        "Chen Hu",
+        "Yefeng Zheng",
+        "Lijun Lu"
+      ],
+      "url": "https://arxiv.org/abs/2611.08649",
+      "publication_note": "",
+      "doi": null,
+      "match_status": "new_discovery",
+      "retrieved_by": [
+        "concentration_gating_supplement"
+      ]
+    },
+    {
+      "arxiv_id": "2611.04537",
+      "version": "v1",
+      "title": "BtsPruner: Role-Aware Visual Token Pruning for Large Vision-Language Models",
+      "published": "2026-11-03",
+      "updated": "2026-11-03",
+      "authors": [
+        "Zihao Qi",
+        "Zhibo Zhang",
+        "Miaoxin Zhang",
+        "Jincheng Cai",
+        "Zengqiang Yan"
+      ],
+      "url": "https://arxiv.org/abs/2611.04537",
+      "publication_note": "",
+      "doi": null,
+      "match_status": "new_discovery",
+      "retrieved_by": [
+        "concentration_gating_supplement"
+      ]
+    },
+    {
+      "arxiv_id": "2611.00333",
+      "version": "v1",
+      "title": "C3: Speech-Guided KV Retrieval for Long-Context SpeechLLM Inference",
+      "published": "2026-10-30",
+      "updated": "2026-10-30",
+      "authors": [
+        "Dancheng Liu",
+        "Markus Müller",
+        "Rupak Vignesh Swaminathan",
+        "Jing Liu",
+        "Srikanth Ronanki",
+        "Aram Galstyan"
+      ],
+      "url": "https://arxiv.org/abs/2611.00333",
+      "publication_note": "accepted to NeurIPS 2026 AXIOM workshop",
+      "doi": null,
+      "match_status": "new_discovery",
+      "retrieved_by": [
+        "concentration_gating_supplement"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "library_records": 2415,
+  "last_search_refresh": "2026-11-24",
+  "last_source_review": "2026-11-24",
+  "classified_catalog_records": 255,
+  "unclassified_library_records": 2160,
+  "classification_status_counts": {
+    "unassigned": 2160,
+    "source_sections_checked": 47,
+    "legacy_imported": 208
+  },
+  "scope_decision_counts": {
+    "awaiting_source_review": 2146,
+    "reviewed_context": 14,
+    "classified_catalog": 255
+  },
+  "evidence_counts": {
+    "seed_citation_index": 120,
+    "november_related_keywords": 6,
+    "seed_title_fulltext_index": 2029,
+    "source_reviewed_catalog": 23,
+    "november_sink_keywords": 8,
+    "attention_concentration_keywords": 198,
+    "citation_in_primary_reference_list": 57,
+    "prior_sink_keyword_discovery": 38,
+    "prior_classified_catalog": 232,
+    "prior_related_discovery": 49
+  },
+  "reading_status_counts": {
+    "index_metadata_only": 1983,
+    "key_sections_checked_context": 14,
+    "key_sections_checked": 47,
+    "metadata_only": 206,
+    "reference_list_checked": 55,
+    "legacy_imported_not_reassessed": 110
+  }
+}
