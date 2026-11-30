@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A searchable research library on attention sinks in Transformers, with the survey's original taxonomy, source-grounded reading notes, and transparent discovery status.">
+<meta name="theme-color" content="#102a3a">
+<title>Attention Sink Research Library</title>
+<style>/*__STYLES__*/</style>
+</head>
+<body>
+<a class="skip" href="#results">Skip to papers</a>
+<header class="topbar"><div class="topbar-inner">
+ <a class="brand" href="#"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>ATTENTION SINK<span class="brand-sub">RESEARCH LIBRARY</span></span></a>
+ <nav aria-label="Library links"><a href="https://arxiv.org/abs/2604.10098" target="_blank" rel="noopener">Read the survey</a><a href="https://github.com/ZunhaiSu/Awesome-Attention-Sink" target="_blank" rel="noopener">GitHub</a><button class="plain-button" id="scope-open">About this library</button></nav>
+</div></header>
+<main class="page">
+ <section class="intro" aria-labelledby="page-title">
+  <div><p class="eyebrow">The survey's companion library</p><h1 id="page-title">Attention Sink<br><span>in Transformers</span></h1><p class="lead">Research on how models use attention sinks, why they emerge,<br class="desktop-break"> and how training and design change their role.</p></div>
+  <div class="intro-aside"><p class="update-label">November edition</p><p class="update-date" id="edition-cutoff"></p><p class="coverage-dates" id="search-date"></p><button class="text-button" id="snapshot-bib">Export appendix BibTeX</button></div>
+ </section>
+ <section class="stat-grid" aria-label="Library coverage">
+  <div><strong id="stat-catalog"></strong><span>Papers in Appendix A.1</span><p>Deduplicated long-version snapshot</p></div>
+  <div><strong id="stat-reviewed"></strong><span>Architecture entries</span><p>Includes papers listed under multiple models</p></div>
+  <div><strong id="stat-all"></strong><span>Discovery records</span><p>Includes unreviewed citation and keyword leads</p></div>
+ </section>
+ <section class="papers-panel" aria-label="Search and results">
+   <div class="scope-tabs" role="tablist" aria-label="Collection">
+    <button id="snapshot-tab" role="tab" aria-selected="true" aria-controls="results" class="active">Survey appendix <span id="snapshot-count"></span></button>
+    <button id="catalog-tab" role="tab" aria-selected="false" aria-controls="results">Companion catalog <span id="catalog-count"></span></button>
+    <button id="all-tab" role="tab" aria-selected="false" aria-controls="results">All resources <span id="all-count"></span></button>
+   </div>
+   <div class="search-row"><div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 4 4"></path></svg><label class="sr-only" for="search">Search papers, authors, and mechanisms</label><input id="search" type="search" placeholder="Search papers or authors" autocomplete="off"></div><button id="table-filters" class="secondary-button" aria-expanded="false" aria-controls="filters-panel">Filters</button></div>
+  <aside id="filters-panel" class="sidebar" aria-labelledby="filter-heading" hidden>
+   <div class="sidebar-top"><h2 id="filter-heading">Research taxonomy</h2><button id="clear-filters" class="text-button">Reset</button></div>
+   <p class="sidebar-note">Original survey categories.<br>Labels can overlap.</p>
+   <button id="taxonomy-open" class="taxonomy-guide-button">Category definitions</button>
+   <div id="taxonomy-filters"></div>
+   <div class="secondary-filters">
+    <label for="model-filter">Architecture</label><div class="select-wrap"><select id="model-filter"><option value="">All architectures</option></select></div>
+    <label for="application-filter">Application</label><div class="select-wrap"><select id="application-filter"><option value="">All applications</option></select></div>
+    <label for="reading-filter">Reading status</label><div class="select-wrap"><select id="reading-filter"><option value="">All reading statuses</option><option value="direct">Appendix D (direct)</option><option value="related">Appendix R (related)</option><option value="source">Source sections checked</option><option value="inherited">Inherited classification</option><option value="context">Reviewed context</option><option value="reference">Reference list checked</option><option value="metadata">Metadata only</option></select></div>
+    <label class="check standalone"><input id="saved-only" type="checkbox"> Saved papers only <span id="saved-count"></span></label>
+   </div>
+   <p class="sidebar-foot">Selected categories use OR within a research dimension and AND across dimensions.</p>
+   <button class="primary-button" id="close-filters">Show results</button>
+  </aside>
+   <div class="results-toolbar"><p id="result-count" role="status" aria-live="polite"></p><div><label id="group-models-label" class="group-models"><input type="checkbox" id="group-models"> Group by model</label><label class="sr-only" for="sort">Sort papers</label><div class="select-wrap compact"><select id="sort"><option value="appendix">Appendix order</option><option value="source">Original Feishu order</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option><option value="reviewed">Source-reviewed first</option></select></div><button id="export-results" class="text-button">Export results</button></div></div>
+   <p class="scope-note" id="collection-note"></p>
+   <div id="active-filters" class="active-filters" aria-label="Active filters"></div>
+   <div id="results" tabindex="-1"></div>
+   <nav class="pagination" aria-label="Results pages"><button id="previous-page" class="secondary-button">Previous</button><span id="page-indicator"></span><button id="next-page" class="secondary-button">Next</button></nav>
+ </section>
+ <footer><div><strong>Attention Sink Research Library</strong><p>A companion resource for <em>Attention Sink in Transformers: A Survey on Utilization, Interpretation, and Mitigation.</em></p></div><div><a href="#results">Back to papers</a><button class="text-button" id="scope-footer">Scope and methods</button><p id="build-date"></p></div></footer>
+</main>
+<dialog id="scope-dialog" aria-labelledby="scope-title"><div class="dialog-heading"><h2 id="scope-title">Scope, evidence, and versions</h2><button id="scope-close" class="secondary-button">Close</button></div><div id="scope-content"></div></dialog>
+<dialog id="citation-dialog" aria-labelledby="citation-title"><div class="dialog-heading"><h2 id="citation-title">Cite this paper</h2><button id="citation-close" class="secondary-button">Close</button></div><pre id="citation-text"></pre><button id="citation-download" class="primary-button">Download BibTeX</button></dialog>
+<dialog id="paper-dialog" aria-labelledby="paper-dialog-title"><div class="dialog-heading"><h2 id="paper-dialog-title">Paper details</h2><button id="paper-close" class="secondary-button">Close</button></div><div id="paper-dialog-content"></div></dialog>
+<dialog id="taxonomy-dialog" aria-labelledby="taxonomy-title"><div class="dialog-heading"><h2 id="taxonomy-title">The original research taxonomy</h2><button id="taxonomy-close" class="secondary-button">Close</button></div><p>Three independent dimensions, with the survey's original fourteen method categories. A paper can receive labels in more than one dimension. Related work remains unclassified when these definitions do not fit.</p><div id="taxonomy-guide"></div></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<noscript><p class="noscript">JavaScript is required for the interactive literature table.</p></noscript>
+<script id="library-data" type="application/json">/*__DATA__*/</script>
+<script>/*__APP__*/</script>
+</body></html>

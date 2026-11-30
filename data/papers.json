@@ -14431,5 +14431,540 @@
         "Cache-behavior mismatch"
       ]
     }
+  },
+  {
+    "id": "as-arxiv-2611.23508",
+    "title": "BOS Summary: The First Token Matters",
+    "authors": [
+      "Hui Zhu",
+      "Saleh Zare Zade",
+      "Rafi Ibn Sultan",
+      "Deng Pan",
+      "Arun Ross",
+      "Dongxiao Zhu"
+    ],
+    "identifiers": {
+      "arxiv": "2611.23508"
+    },
+    "date": {
+      "value": "2026-11-17",
+      "precision": "day"
+    },
+    "publication": {
+      "label": "ArXiv",
+      "verification": "preprint_metadata_checked",
+      "authors_publication_note": "",
+      "venue_verification": "not_independently_verified"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.23508",
+      "original": "https://arxiv.org/abs/2611.23508",
+      "full_text": "https://arxiv.org/html/2611.23508v1"
+    },
+    "classification": {
+      "architectures": [
+        "Large Language Models",
+        "Multi-Modal Large Language Models"
+      ],
+      "utilization": [
+        "Sink Token Repurposing"
+      ],
+      "interpretation": [
+        "Other Mechanistic Interpretations"
+      ],
+      "mitigation": [],
+      "applications": [
+        "General Capability Enhancement",
+        "Multi-Modal Enhancement",
+        "Model Tuning"
+      ]
+    },
+    "verification": {
+      "classification": "source_sections_checked",
+      "review_in_this_update": "key_sections_of_full_text"
+    },
+    "provenance": {
+      "source_id": "source-review-2026-11-24",
+      "arxiv_id": "2611.23508",
+      "source_version": "v1"
+    },
+    "review": {
+      "review_id": "source-review-2026-11-24",
+      "relation": "direct_attention_sink",
+      "sections": "§§3, 4.1, 4.3–4.4, 5; Appendix E.1",
+      "finding": "BOS Summary relaxes only the BOS query's causal mask at one prefill layer, letting a frozen model store prompt context in its existing BOS pathway. Input-specific BOS representations also change later attention allocation.",
+      "classification_rationale": "The method repurposes an existing sink position as a context carrier. Redistribution is a measured downstream consequence, not a prescribed transfer rule; no sink-free architecture is trained. A separate matched-LoRA study tests compatibility with tuning.",
+      "limits": "The intervention layer is calibrated separately for each model and benchmark. Results are task- and metric-dependent; the study does not isolate the performance contributions of BOS content and displaced attention, and does not cover unrestricted long-form generation.",
+      "fine_grained": [
+        "One-row prefill mask relaxation",
+        "Input-conditioned BOS summary",
+        "Frozen-model sink repurposing",
+        "Separate matched-LoRA extension"
+      ]
+    }
+  },
+  {
+    "id": "as-arxiv-2611.23432",
+    "title": "Bits, Not Boxes: Label-Free Layer Selection for Visual Localization in VLMs",
+    "authors": [
+      "Haisheng Fu",
+      "Gexin Huang",
+      "Haikai Zhao",
+      "Jie Liang",
+      "Zhenman Fang",
+      "Jingning Han",
+      "Xiaoxiao Li"
+    ],
+    "identifiers": {
+      "arxiv": "2611.23432"
+    },
+    "date": {
+      "value": "2026-11-17",
+      "precision": "day"
+    },
+    "publication": {
+      "label": "ArXiv",
+      "verification": "preprint_metadata_checked",
+      "authors_publication_note": "35 pages, 9 figures, 56 tables",
+      "venue_verification": "not_independently_verified"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.23432",
+      "original": "https://arxiv.org/abs/2611.23432",
+      "full_text": "https://arxiv.org/html/2611.23432v1"
+    },
+    "classification": {
+      "architectures": [
+        "Multi-Modal Large Language Models"
+      ],
+      "utilization": [
+        "Sink Token Repurposing"
+      ],
+      "interpretation": [
+        "Implicit Attention Bias"
+      ],
+      "mitigation": [],
+      "applications": [
+        "Multi-Modal Enhancement",
+        "Mechanism Interpretability"
+      ]
+    },
+    "verification": {
+      "classification": "source_sections_checked",
+      "review_in_this_update": "key_sections_of_full_text"
+    },
+    "provenance": {
+      "source_id": "source-review-2026-11-24",
+      "arxiv_id": "2611.23432",
+      "source_version": "v1"
+    },
+    "review": {
+      "review_id": "source-review-2026-11-24",
+      "relation": "sink_dependent_application",
+      "sections": "§§3.1–3.5, 4, 5.3, 5.5, 6",
+      "finding": "WhereBits contrasts per-head visual routing under a question and generic prompt, derives a layer prior from routing-divergence bits, and uses the resulting maps for localization and zoom-in.",
+      "classification_rationale": "The method exploits shared sink-like logit components in a frozen-model readout, fitting Sink Token Repurposing. Its cancellation argument supports the Implicit Attention Bias interpretation under stated assumptions. It does not directly rewrite attention weights.",
+      "limits": "Three design constants were initially chosen using labeled COCO data; later model/resolution calibration is label-free. Shared-bias invariance does not cover all adaptive weights or crop rules. Localization and answer faithfulness differ; V* gains depend on answer scoring.",
+      "fine_grained": [
+        "Per-head visual-routing log-ratio",
+        "Whether-to-look versus where-to-look KL decomposition",
+        "Gray-image reference",
+        "Contrastive readout and cropping; no attention-weight edit"
+      ]
+    }
+  },
+  {
+    "id": "as-arxiv-2611.20403",
+    "title": "Attention Sinks as Spectral Spikes: A Mechanism Analysis of Gated Attention",
+    "authors": [
+      "Seojin Kim",
+      "Yehjin Shin",
+      "Noseong Park"
+    ],
+    "identifiers": {
+      "arxiv": "2611.20403"
+    },
+    "date": {
+      "value": "2026-11-16",
+      "precision": "day"
+    },
+    "publication": {
+      "label": "ArXiv",
+      "verification": "preprint_metadata_checked",
+      "authors_publication_note": "The 40th Conference on Neural Information Processing Systems (NeurIPS 2026)",
+      "venue_verification": "not_independently_verified"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.20403",
+      "original": "https://arxiv.org/abs/2611.20403",
+      "full_text": "https://arxiv.org/html/2611.20403v1"
+    },
+    "classification": {
+      "architectures": [
+        "Large Language Models"
+      ],
+      "utilization": [],
+      "interpretation": [
+        "Other Mechanistic Interpretations"
+      ],
+      "mitigation": [
+        "Gated Attention Mechanisms"
+      ],
+      "applications": [
+        "Model Pre-training",
+        "Mechanism Interpretability"
+      ]
+    },
+    "verification": {
+      "classification": "source_sections_checked",
+      "review_in_this_update": "key_sections_of_full_text"
+    },
+    "provenance": {
+      "source_id": "source-review-2026-11-24",
+      "arxiv_id": "2611.20403",
+      "source_version": "v1"
+    },
+    "review": {
+      "review_id": "source-review-2026-11-24",
+      "relation": "direct_attention_sink",
+      "sections": "§§2.1–2.4, 3.1–3.2, 4.1–4.3, 5; Appendices C, F.1–F.3, H",
+      "finding": "The study links high-mass sink columns to token-space spectral modes and analyzes how learned post-SDPA output gates contract those modes and local value-path gradients. Matched training shows lower sink, gradient, and activation signatures.",
+      "classification_rationale": "The intervention is an explicitly trained output gate, supporting Gated Attention Mechanisms. Sink-aligned covariance and gradient-valve analysis fit Other Mechanistic Interpretations; spectral terminology alone does not establish Geometric Anchoring.",
+      "limits": "The BBP statement uses an idealized isotropic reference; learned gates also change noise. Gradient contraction holds with attention and upstream signals fixed, not globally across training. Training comparisons adjust MLP width for parameter compensation; diagnostic samples and model scales remain bounded.",
+      "fine_grained": [
+        "Post-SDPA elementwise output gate",
+        "Sink-aligned token-space covariance",
+        "Local value-path gradient valve",
+        "Idealized BBP reference",
+        "Pythia-410M and 2.8B training diagnostics"
+      ]
+    }
+  },
+  {
+    "id": "as-arxiv-2611.13548",
+    "title": "Massive Activations Confound Sparse Autoencoders",
+    "authors": [
+      "Nathan Delisle",
+      "Chenhao Tan"
+    ],
+    "identifiers": {
+      "arxiv": "2611.13548"
+    },
+    "date": {
+      "value": "2026-11-10",
+      "precision": "day"
+    },
+    "publication": {
+      "label": "ArXiv",
+      "verification": "preprint_metadata_checked",
+      "authors_publication_note": "Accepted at NeurIPS 2026 (poster). Code: https://github.com/nathandelisle/massive-saes. SAEs: https://huggingface.co/nathandelisle/massive-saes",
+      "venue_verification": "not_independently_verified"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.13548",
+      "original": "https://arxiv.org/abs/2611.13548",
+      "full_text": "https://arxiv.org/html/2611.13548v1"
+    },
+    "classification": {
+      "architectures": [
+        "Classical Language Models",
+        "Large Language Models",
+        "Vision Transformers"
+      ],
+      "utilization": [],
+      "interpretation": [
+        "Other Mechanistic Interpretations"
+      ],
+      "mitigation": [],
+      "applications": [
+        "Mechanism Interpretability"
+      ]
+    },
+    "verification": {
+      "classification": "source_sections_checked",
+      "review_in_this_update": "key_sections_of_full_text"
+    },
+    "provenance": {
+      "source_id": "source-review-2026-11-24",
+      "arxiv_id": "2611.13548",
+      "source_version": "v1"
+    },
+    "review": {
+      "review_id": "source-review-2026-11-24",
+      "relation": "related_register_outlier",
+      "sections": "§§3, 4.1–4.3, 5, 6.1–6.4, 7.3, 8",
+      "finding": "Massive activations can make PC1 dominate SAE reconstruction metrics and produce seed-dependent high-importance features. PC1 bypass reconstructs that component separately while training an SAE on the remainder; post-hoc filtering offers a distinct option.",
+      "classification_rationale": "This is methodological evidence about interpreting outlier- and sink-associated representations. PC1 bypass preserves the underlying model's signal rather than training away attention sinks, so SAE repair is not labelled Strategic Mitigation of sinks.",
+      "limits": "PC1 dominance and benefits vary across models, layers, objectives, and ablation conventions. High variance or a large ablation effect alone does not identify a unique circuit, and more reproducible features are not universally more interpretable or more useful for steering.",
+      "fine_grained": [
+        "Total versus content FVU",
+        "Non-unique sparse PC1 reconstruction",
+        "PC1 bypass in SAE training",
+        "Post-hoc feature-importance filtering",
+        "Register-related vision controls"
+      ]
+    }
+  },
+  {
+    "id": "as-arxiv-2611.07298",
+    "title": "Reducing Representational Interference in Retrieval Embeddings with Trainable Prefix Tokens",
+    "authors": [
+      "Seongtae Hong",
+      "Youngjoon Jang",
+      "Jungseob Lee",
+      "Chanjun Park",
+      "Heuiseok Lim"
+    ],
+    "identifiers": {
+      "arxiv": "2611.07298"
+    },
+    "date": {
+      "value": "2026-11-05",
+      "precision": "day"
+    },
+    "publication": {
+      "label": "ArXiv",
+      "verification": "preprint_metadata_checked",
+      "authors_publication_note": "CIKM 2026",
+      "venue_verification": "not_independently_verified"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.07298",
+      "original": "https://arxiv.org/abs/2611.07298",
+      "full_text": "https://arxiv.org/html/2611.07298v1"
+    },
+    "classification": {
+      "architectures": [
+        "Classical Language Models"
+      ],
+      "utilization": [
+        "Learnable Prefix Tokens"
+      ],
+      "interpretation": [],
+      "mitigation": [],
+      "applications": [
+        "Model Tuning",
+        "Long-Context Enhancement"
+      ]
+    },
+    "verification": {
+      "classification": "source_sections_checked",
+      "review_in_this_update": "key_sections_of_full_text"
+    },
+    "provenance": {
+      "source_id": "source-review-2026-11-24",
+      "arxiv_id": "2611.07298",
+      "source_version": "v1"
+    },
+    "review": {
+      "review_id": "source-review-2026-11-24",
+      "relation": "sink_dependent_application",
+      "sections": "§§3.1–3.2, 4.1–4.2, 5.1–5.2, 6",
+      "finding": "Trainable DUMP tokens are prepended to queries and passages and jointly optimized with embedding models using the existing contrastive retrieval loss. Last-layer diagnostics show altered low-information-token norms and routing toward the learned prefixes.",
+      "classification_rationale": "Dedicated learned prefix slots match Learnable Prefix Tokens, including the survey's buffering implementations. They deliberately provide alternative routing positions rather than eliminate sink-like capacity. The evaluated encoder and decoder models are small retrieval models, not frontier LLMs.",
+      "limits": "Mechanistic diagnostics focus on one encoder and stopword-defined low-information tokens. Average retrieval gains coexist with individual regressions; the best prefix count varies. Norm changes and last-layer routing do not establish a complete causal account of the gains.",
+      "fine_grained": [
+        "Jointly learned DUMP prefix embeddings",
+        "Unchanged InfoNCE objective and pooling",
+        "Encoder and small-decoder retrieval models",
+        "Stopword-token routing diagnostics"
+      ]
+    }
+  },
+  {
+    "id": "as-arxiv-2611.03198",
+    "title": "Written Once, Read Differently How Language Models Own Answers Steer Their Next Ones",
+    "authors": [
+      "Marcus Armstrong"
+    ],
+    "identifiers": {
+      "arxiv": "2611.03198"
+    },
+    "date": {
+      "value": "2026-11-02",
+      "precision": "day"
+    },
+    "publication": {
+      "label": "ArXiv",
+      "verification": "preprint_metadata_checked",
+      "authors_publication_note": "",
+      "venue_verification": "not_independently_verified"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.03198",
+      "original": "https://arxiv.org/abs/2611.03198",
+      "full_text": "https://arxiv.org/pdf/2611.03198v1"
+    },
+    "classification": {
+      "architectures": [
+        "Large Language Models"
+      ],
+      "utilization": [
+        "Sink Token Preservation"
+      ],
+      "interpretation": [
+        "Other Mechanistic Interpretations"
+      ],
+      "mitigation": [],
+      "applications": [
+        "Safety & Robustness",
+        "Mechanism Interpretability"
+      ]
+    },
+    "verification": {
+      "classification": "source_sections_checked",
+      "review_in_this_update": "key_sections_of_full_text"
+    },
+    "provenance": {
+      "source_id": "source-review-2026-11-24",
+      "arxiv_id": "2611.03198",
+      "source_version": "v1"
+    },
+    "review": {
+      "review_id": "source-review-2026-11-24",
+      "relation": "sink_dependent_application",
+      "sections": "§§3.5–3.6, 4.2, 5; Table 4 (PDF pp. 4–8)",
+      "finding": "The study removes a self-commitment direction through inference-time mean ablation. Leaving the first-token sink unchanged retains most coupling removal while greatly reducing perplexity costs across the tested model panel.",
+      "classification_rationale": "The intervention protects an existing sink state while editing other positions, supporting Sink Token Preservation beyond cache selection. The cost comparison provides mechanistic boundary evidence; it does not train a sink-free model or establish that all large-norm positions are interchangeable.",
+      "limits": "The sink test uses 200 held-out question pairs per seed, 100 WikiText-2 passages and 200 MMLU questions. Perplexity remains costly in one model, and standalone answers shift substantially in two Qwen3 models. Controlled yes/no coupling is narrower than unrestricted conversational reliability.",
+      "fine_grained": [
+        "Sink-sparing directional mean ablation",
+        "Controlled one-token self-commitment contrast",
+        "First-token preservation versus high-norm threshold",
+        "Model-dependent editing costs"
+      ]
+    }
+  },
+  {
+    "id": "as-arxiv-2611.02822",
+    "title": "Disen-Forcing: Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion",
+    "authors": [
+      "Zhengyang Yu",
+      "Akio Hayakawa",
+      "Masato Ishii",
+      "Qingtao Yu",
+      "Xuesong Li",
+      "Takashi Shibuya",
+      "Yuki Mitsufuji",
+      "Jing Zhang"
+    ],
+    "identifiers": {
+      "arxiv": "2611.02822"
+    },
+    "date": {
+      "value": "2026-11-02",
+      "precision": "day"
+    },
+    "publication": {
+      "label": "ArXiv",
+      "verification": "preprint_metadata_checked",
+      "authors_publication_note": "NeurIPS 2026. Project page: https://disen-forcing.github.io/",
+      "venue_verification": "not_independently_verified"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.02822",
+      "original": "https://arxiv.org/abs/2611.02822",
+      "full_text": "https://arxiv.org/html/2611.02822v1"
+    },
+    "classification": {
+      "architectures": [
+        "Autoregressive Video Diffusion Model"
+      ],
+      "utilization": [],
+      "interpretation": [
+        "Other Mechanistic Interpretations"
+      ],
+      "mitigation": [],
+      "applications": [
+        "Model Tuning",
+        "Long-Context Enhancement",
+        "Multi-Modal Enhancement"
+      ]
+    },
+    "verification": {
+      "classification": "source_sections_checked",
+      "review_in_this_update": "key_sections_of_full_text"
+    },
+    "provenance": {
+      "source_id": "source-review-2026-11-24",
+      "arxiv_id": "2611.02822",
+      "source_version": "v1"
+    },
+    "review": {
+      "review_id": "source-review-2026-11-24",
+      "relation": "direct_attention_sink",
+      "sections": "§§3.1–3.3, 4.1–4.2, 5.1–5.2; Appendices A.1, F",
+      "finding": "Disen-Forcing finds that initial video frames support consistency through a sparse set of semantic anchor heads rather than a universal LLM-style sink. Distillation-time head-specific context routing and motion regularization improve the consistency–motion trade-off.",
+      "classification_rationale": "Direct attention and masking analyses provide boundary evidence for Other Mechanistic Interpretations. The trained method addresses semantic over-conditioning and motion, so it is not automatically labelled sink-free Strategic Mitigation or frozen-model Attention Redistribution.",
+      "limits": "Evidence centers on Wan-based Self-Forcing/Causal-Forcing distillation and 30-second/one-minute MovieGenBench rollouts. Anchor thresholds and regularized layers are selected empirically. The result limits a universal frame-sink analogy; it does not deny all concentrated attention in video models.",
+      "fine_grained": [
+        "Sparse anchor versus working heads",
+        "Frame-sink semantic anchoring boundary",
+        "Distillation-time head-specific context routing",
+        "Motion-disentangling regularization"
+      ]
+    }
+  },
+  {
+    "id": "as-arxiv-2611.18680",
+    "title": "Spread Too Thin: How Higher Resolution Dilutes a Vision Transformer's Attention, and a Training-Free Rescaling",
+    "authors": [
+      "Neil D. B. Bruce"
+    ],
+    "identifiers": {
+      "arxiv": "2611.18680"
+    },
+    "date": {
+      "value": "2026-11-01",
+      "precision": "day"
+    },
+    "publication": {
+      "label": "ArXiv",
+      "verification": "preprint_metadata_checked",
+      "authors_publication_note": "",
+      "venue_verification": "not_independently_verified"
+    },
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.18680",
+      "original": "https://arxiv.org/abs/2611.18680",
+      "full_text": "https://arxiv.org/html/2611.18680v1"
+    },
+    "classification": {
+      "architectures": [
+        "Vision Transformers"
+      ],
+      "utilization": [],
+      "interpretation": [
+        "Softmax Limitations and No-Op Theory"
+      ],
+      "mitigation": [],
+      "applications": [
+        "Mechanism Interpretability",
+        "General Capability Enhancement"
+      ]
+    },
+    "verification": {
+      "classification": "source_sections_checked",
+      "review_in_this_update": "key_sections_of_full_text"
+    },
+    "provenance": {
+      "source_id": "source-review-2026-11-24",
+      "arxiv_id": "2611.18680",
+      "source_version": "v1"
+    },
+    "review": {
+      "review_id": "source-review-2026-11-24",
+      "relation": "direct_attention_sink",
+      "sections": "§§3–6, 8; Appendix S5; Table 2",
+      "finding": "Increasing patch count dilutes register attention in tested vision Transformers. A test-time logit multiplier based on training and test token counts partly restores DINOv2 register attention. Controlled models without sink slots can also gain classification accuracy.",
+      "classification_rationale": "The resolution intervention tests how the softmax allocation budget changes a measured register share. It contributes to Softmax Limitations and No-Op Theory without establishing that all registers are no-ops. The uniform rescaling addresses resolution transfer and is not assigned a sink utilization or mitigation label.",
+      "limits": "The prediction assumes sufficiently separated scores at the training resolution. Public checkpoints can compensate for dilution in part, accuracy gains do not require sinks, and the intervention does not recover the original attention pattern or all lost accuracy.",
+      "fine_grained": [
+        "Token-count dilution",
+        "Register attention share",
+        "Training-free logit rescaling",
+        "Accuracy gains in sink-free controls"
+      ]
+    }
   }
 ]

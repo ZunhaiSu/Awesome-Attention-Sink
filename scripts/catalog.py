@@ -113,6 +113,13 @@ def discovery_state(through=None):
         for p in load(str(supplement.relative_to(ROOT)))['records']:
             if p['match_status']=='new_discovery':
                 records[p['arxiv_id']] = dict(p)
+    through_date=through.removeprefix('source-review-') if through else '9999-12-31'
+    for path in sorted((ROOT/'data/candidates').glob('*.json')):
+        if path.name in {'arxiv-2026-10-26.json','supplement-2026-10-26.json'}:continue
+        match=re.search(r'(20\d{2}-\d{2}-\d{2})',path.name)
+        if not match or match[1]>through_date:continue
+        for p in load(str(path.relative_to(ROOT))).get('records',[]):
+            if p.get('match_status','new_discovery')=='new_discovery':records.setdefault(p['arxiv_id'],dict(p))
     outcomes = {p['arxiv_id']:p for review in review_batches() if through is None or review['review_id'] <= through
                 for p in review['included'] + review['excluded']}
     for ident,p in records.items():
@@ -161,7 +168,7 @@ def build():
              'Inherited classification and publication labels were not reassessed. New labels are AI-assisted editorial assignments based on specified primary-source sections, not independent experimental verification.',
              'Dates retain source precision. The source `New` marker is historical.', '',
              '[CSV download](../exports/papers.csv) · [Canonical data](../data/papers.json) · [Migration notes](MIGRATION.md)', '',
-             '[Latest classification evidence](REVIEW_20261028.md) · [First source-review batch](REVIEW_20261026.md). Empty categories mean unassigned; no subtype is forced onto a study.', '',
+             '[Latest classification evidence](REVIEW_'+review_batches()[-1]['as_of'].replace('-','')+'.md) · [First source-review batch](REVIEW_20261026.md). Empty categories mean unassigned; no subtype is forced onto a study.', '',
              '| Paper | Date | Models | Fundamental Utilization | Mechanistic Interpretation | Strategic Mitigation | Application | Classification basis |',
              '|---|---|---|---|---|---|---|---|']
     for p in papers:
@@ -238,9 +245,9 @@ def build_review_notes(review):
 def build_later_review_notes(review):
     s=review['summary'];taxonomy=load('data/taxonomy.json')
     lines=['# Source review and classification — '+review['as_of'], '',
-           f"**{s['formal_additions']} newly classified papers** bring the catalog to **{s['formal_total']} records**. **{s['context_decisions']} other papers** remain reviewed context. All original 208 rows and the previous 24 additions are unchanged.", '',
+           f"**{s['formal_additions']} newly classified papers** bring the catalog to **{s['formal_total']} records**. **{s['context_decisions']} other papers** remain reviewed context. All {review['prior_catalog_records']} previous catalog records are unchanged.", '',
            review['review_method'], '', review['selection'], '',
-           f"This batch includes {s['new_primary_readings']} new key-section readings and scope reassessment of {s['prior_readings_reassessed']} prior readings. The dated arXiv query returned {review['new_search_records']} additional records; that is a bounded query result, not proof of complete coverage.", '',
+           f"This batch includes {s['new_primary_readings']} new key-section readings and scope reassessment of {s['prior_readings_reassessed']} prior readings. The dated arXiv queries retrieved {review['new_search_records']} distinct leads; that is a bounded query result, not proof of complete coverage.", '',
            '[Canonical decisions and query audit](../data/reviews/'+review['review_id']+'.json) · [All classified papers](CATALOG.md) · [Complete library](LIBRARY.md)', '',
            '## Classified additions','']
     for p in review['included']:
@@ -252,9 +259,15 @@ def build_later_review_notes(review):
         lines += ['**Classification.** '+p['rationale'],'','**Limits.** '+p['limits'],'']
     lines += ['## Reviewed context without forced sink-method labels','']
     for p in review['excluded']:
+        if p['decision']!='context_only':continue
         lines += [f"### [{p['title']}]({p['source_url']})",'',
                   '**Checked:** '+p['sections']+'.','','**Finding.** '+p['finding'],'',
                   '**Scope decision.** '+p['reason'],'','**Limits.** '+p['limits'],'']
+    screened=[p for p in review['excluded'] if p['decision']!='context_only']
+    if screened:
+        lines += ['## Title and abstract screening exclusions','']
+        for p in screened:
+            lines += [f"- [{p['title']}]({p['source_url']}): {p['reason']} Basis: {p['basis']}."]
     lines += ['## Scope limits','',*['- '+x for x in review['limits']]]
     (ROOT/'docs'/('REVIEW_'+review['as_of'].replace('-','')+'.md')).write_text('\n'.join(lines)+'\n')
 

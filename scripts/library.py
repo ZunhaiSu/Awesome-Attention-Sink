@@ -7,6 +7,21 @@ from catalog import AXES, ROOT, check as check_core, csv_file, load, review_batc
 def merged():
  broad=load('data/library/broad-2026-10-26.json')
  rows={p['id']:dict(p) for p in broad['records']}
+ for path in sorted((ROOT/'data/library').glob('update-*.json')):
+  for item in load(str(path.relative_to(ROOT)))['records']:
+   key=item['id']
+   if key not in rows:rows[key]=dict(item)
+   else:
+    old=rows[key]
+    for field in ['evidence','source_work_ids','metadata_sources','title_variants']:
+     old[field]=list(dict.fromkeys(old.get(field,[])+item.get(field,[])))
+    for name,value in item['identifiers'].items():
+     if name in old['identifiers'] and old['identifiers'][name]!=value:
+      assert name=='doi', 'Conflicting arXiv identifiers require explicit identity review.'
+      old['alternate_dois']=list(dict.fromkeys(old.get('alternate_dois',[])+[value]))
+      old['identifier_note']=' '.join(filter(None,[old.get('identifier_note',''),'Additional DOI supplied by the updated index: '+value+'. Publication status is not independently verified.']))
+     else:old['identifiers'][name]=value
+    if not old.get('authors'):old['authors']=item['authors']
  current_notes={p['arxiv_id']:p for p in load('data/library/concentration-reading-2026-10-26.json')['records']}
  for p in rows.values():
   if p['identifiers'].get('arxiv') in current_notes:
@@ -56,6 +71,8 @@ def merged():
 
 def stats(rows):
  return {'library_records':len(rows),
+  'last_search_refresh':max([p.stem.removeprefix('update-') for p in (ROOT/'data/library').glob('update-*.json')]+['2026-10-28']),
+  'last_source_review':max(b['as_of'] for b in review_batches()),
   'classified_catalog_records':sum(p['classification_status']!='unassigned' for p in rows),
   'unclassified_library_records':sum(p['classification_status']=='unassigned' for p in rows),
   'classification_status_counts':dict(Counter(p['classification_status'] for p in rows)),
@@ -68,12 +85,18 @@ def check():
  broad=load('data/library/broad-2026-10-26.json')
  rows=merged();s=stats(rows)
  assert len({p['id'] for p in rows})==len(rows)
- assert {p['id'] for p in rows}=={p['id'] for p in broad['records']}|{p['id'] for p in load('data/papers.json')}
+ updates=[load(str(p.relative_to(ROOT))) for p in (ROOT/'data/library').glob('update-*.json')]
+ assert {p['id'] for p in rows}=={p['id'] for p in broad['records']}|{p['id'] for u in updates for p in u['records']}|{p['id'] for p in load('data/papers.json')}
  assert s['classified_catalog_records']==len(load('data/papers.json'))
  assert len({x for p in broad['records'] for x in p['source_work_ids']})==broad['summary']['openalex_unique_records']
  for q in broad['queries']:
   assert q['pagination_complete']
   assert sum(p['returned'] for p in q['pages'])==q['returned']
+ for update in updates:
+  assert len({x for p in update['records'] for x in p['source_work_ids']}|set(update.get('excluded_source_work_ids',[])))==update['summary']['openalex_unique_records']
+  for q in update['queries']:
+   assert q['pagination_complete']
+   assert sum(p['returned'] for p in q['pages'])==q['returned']
  for p in rows:
   assert p['title'] and p['evidence'] and p['links']['paper'].startswith(('http://','https://'))
   if 'citation_in_primary_reference_list' in p['evidence']:
@@ -99,7 +122,7 @@ def build():
  (ROOT/'exports/library-summary.json').write_text(json.dumps(s,ensure_ascii=False,indent=2)+'\n')
  lines=['# Broad attention-sink and attention-concentration library','',
   f"**{len(rows):,} bibliographic records**, including **{s['classified_catalog_records']} classified catalog records** and {s['unclassified_library_records']:,} records without formal taxonomy assignments. The original 208 rows and previous 24 additions are unchanged. The expanded scope includes papers citing StreamingLLM and related attention-concentration work; exact sink keywords are not required.",'',
-  '[Download the complete library CSV](../exports/library.csv) · [Source snapshot and exact queries](../data/library/broad-2026-10-26.json) · [Latest classification evidence](REVIEW_20261028.md) · [Classified catalog](CATALOG.md)','',
+  '[Download the complete library CSV](../exports/library.csv) · [Original snapshot](../data/library/broad-2026-10-26.json) · [Latest search update](../data/library/update-2026-11-24.json) · [Latest classification evidence](REVIEW_20261124.md) · [Classified catalog](CATALOG.md)','',
   '## Inclusion evidence','',
   '- `seed_citation_index`: OpenAlex indexes a citation edge to StreamingLLM. The index can miss or mismatch references.',
   '- `seed_title_fulltext_index`: an exact-title full-text index query matched the seed title. This is a discovery signal and is not described as a checked citation.',
@@ -111,6 +134,7 @@ def build():
   'The 60 newest arXiv-linked discovery records were checked for the seed reference: 57 bibliographies confirmed it; 3 HTML versions were unavailable. This convenience batch is not a representative sample. The remaining index hits are not claimed to have been read or citation-verified.','',
   f"{s['reading_status_counts']['key_sections_checked']} records have specified method/mechanism key-section checks and formal classifications; {s['reading_status_counts']['key_sections_checked_context']} have contextual key-section readings without forced sink-method labels. The original 208 classifications remain inherited. Reading a reference list alone does not verify a method classification.",'',
   'The 28 October priority batch classified 15 papers already in the broad library and made six explicit context decisions. Four existing concentration readings were reassessed, so 21 decisions are not described as 21 newly read papers. A separate 27–28 October arXiv query returned zero records; this bounded result does not establish absence of relevant new work. Exact query and response hash are in the [batch audit](../data/reviews/source-review-2026-10-28.json).','',
+  'The 24 November topical search screened 30 distinct leads. Seven entered the classified catalog, seven became reviewed context, and sixteen were excluded after title and abstract screening. A separate primary-source review promoted one existing citation-index lead. Fifteen papers received named primary-section readings in total. Recent OpenAlex queries returned 66 citation edges and 153 full-text title matches across 166 distinct indexed works. Reconciliation added 157 records to the previous library. [Search and reconciliation](../data/library/update-2026-11-24.json) · [Reading evidence](REVIEW_20261124.md).','',
   'Coverage remains limited by index updates, unavailable full texts, vocabulary, and unresolved publication versions. A citation can be background-only; it does not by itself establish direct sink research. Low-rank/smoothed attention and low per-query entropy also require different interpretations.','',
   'The fourteen method categories and nine application names remain intact. Unread or broader related records can have empty method labels. The broad library is a collection of potential resources for the survey, and inclusion does not automatically add a claim or citation to a frozen manuscript.','',
   'Primary index documentation: [OpenAlex citations](https://help.openalex.org/data/works/citations/) and [paging](https://help.openalex.org/api/paging/). The seed is [Efficient Streaming Language Models with Attention Sinks](https://arxiv.org/abs/2309.17453).','',

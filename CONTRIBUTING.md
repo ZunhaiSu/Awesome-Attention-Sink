@@ -21,4 +21,4 @@ python scripts/catalog.py build
 python scripts/catalog.py check
 ```
 
-Include generated exports with the change. Preserve original source rows and explain corrections. Online catalog updates do not silently alter the literature coverage of a frozen manuscript version.
+Include generated exports with the change. See the [library build instructions](docs/WEB_LIBRARY.md) when updating the HTML. Preserve original source rows and explain corrections. Online catalog updates do not silently alter the literature coverage of a frozen manuscript version.

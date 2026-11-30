@@ -1,12 +1,12 @@
 # Surveyed paper catalog
 
-247 formal records: 208 inherited records and 39 source-section-reviewed additions.
+255 formal records: 208 inherited records and 47 source-section-reviewed additions.
 Inherited classification and publication labels were not reassessed. New labels are AI-assisted editorial assignments based on specified primary-source sections, not independent experimental verification.
 Dates retain source precision. The source `New` marker is historical.
 
 [CSV download](../exports/papers.csv) · [Canonical data](../data/papers.json) · [Migration notes](MIGRATION.md)
 
-[Latest classification evidence](REVIEW_20261028.md) · [First source-review batch](REVIEW_20261026.md). Empty categories mean unassigned; no subtype is forced onto a study.
+[Latest classification evidence](REVIEW_20261124.md) · [First source-review batch](REVIEW_20261026.md). Empty categories mean unassigned; no subtype is forced onto a study.
 
 | Paper | Date | Models | Fundamental Utilization | Mechanistic Interpretation | Strategic Mitigation | Application | Classification basis |
 |---|---|---|---|---|---|---|---|
@@ -257,3 +257,11 @@ Dates retain source precision. The source `New` marker is historical.
 | [ASAP: Attention Sink Anchored Pruning](https://arxiv.org/abs/2605.22372) | 2026-05-21 | Vision Transformers; Multi-Modal Large Language Models | Sink Token Repurposing | — | — | Efficient Inference; Multi-Modal Enhancement; Reducing Hallucination | source_sections_checked |
 | [Surgical Repair of Collapsed Attention Heads in ALiBi Transformers](https://arxiv.org/abs/2603.09616) | 2026-03-10 | Large Language Models | — | — | Other Mitigation Techniques | Model Tuning; Mechanism Interpretability | source_sections_checked |
 | [Rolling Sink: Bridging Limited-Horizon Training and Open-Ended Testing in Autoregressive Video Diffusion](https://arxiv.org/abs/2602.07775) | 2026-02-08 | Autoregressive Video Diffusion Model | Sink Token Preservation | — | — | Efficient Inference; Long-Context Enhancement; Multi-Modal Enhancement | source_sections_checked |
+| [BOS Summary: The First Token Matters](https://arxiv.org/abs/2611.23508) | 2026-11-17 | Large Language Models; Multi-Modal Large Language Models | Sink Token Repurposing | Other Mechanistic Interpretations | — | General Capability Enhancement; Multi-Modal Enhancement; Model Tuning | source_sections_checked |
+| [Bits, Not Boxes: Label-Free Layer Selection for Visual Localization in VLMs](https://arxiv.org/abs/2611.23432) | 2026-11-17 | Multi-Modal Large Language Models | Sink Token Repurposing | Implicit Attention Bias | — | Multi-Modal Enhancement; Mechanism Interpretability | source_sections_checked |
+| [Attention Sinks as Spectral Spikes: A Mechanism Analysis of Gated Attention](https://arxiv.org/abs/2611.20403) | 2026-11-16 | Large Language Models | — | Other Mechanistic Interpretations | Gated Attention Mechanisms | Model Pre-training; Mechanism Interpretability | source_sections_checked |
+| [Massive Activations Confound Sparse Autoencoders](https://arxiv.org/abs/2611.13548) | 2026-11-10 | Classical Language Models; Large Language Models; Vision Transformers | — | Other Mechanistic Interpretations | — | Mechanism Interpretability | source_sections_checked |
+| [Reducing Representational Interference in Retrieval Embeddings with Trainable Prefix Tokens](https://arxiv.org/abs/2611.07298) | 2026-11-05 | Classical Language Models | Learnable Prefix Tokens | — | — | Model Tuning; Long-Context Enhancement | source_sections_checked |
+| [Written Once, Read Differently How Language Models Own Answers Steer Their Next Ones](https://arxiv.org/abs/2611.03198) | 2026-11-02 | Large Language Models | Sink Token Preservation | Other Mechanistic Interpretations | — | Safety & Robustness; Mechanism Interpretability | source_sections_checked |
+| [Disen-Forcing: Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion](https://arxiv.org/abs/2611.02822) | 2026-11-02 | Autoregressive Video Diffusion Model | — | Other Mechanistic Interpretations | — | Model Tuning; Long-Context Enhancement; Multi-Modal Enhancement | source_sections_checked |
+| [Spread Too Thin: How Higher Resolution Dilutes a Vision Transformer's Attention, and a Training-Free Rescaling](https://arxiv.org/abs/2611.18680) | 2026-11-01 | Vision Transformers | — | Softmax Limitations and No-Op Theory | — | Mechanism Interpretability; General Capability Enhancement | source_sections_checked |

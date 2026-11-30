@@ -1,0 +1,10 @@
+{
+  "as-link-2686d85fa2aeb23c": {
+    "paper_url": "https://aclanthology.org/2025.emnlp-main.421/",
+    "verified_title": "Variance Sensitivity Induces Attention Entropy Collapse and Instability in Transformers",
+    "verified_doi": "10.18653/v1/2025.emnlp-main.421",
+    "publication_record_checked": true,
+    "checked_on": "2026-11-24",
+    "note": "The imported PDF URL ending in 421v2.pdf returned 404. The display link and citation title now use the official ACL Anthology proceedings record, whose title includes 'and Instability'. The original catalog title, URL, and method labels are preserved. Checking the publication record does not constitute a new method reading."
+  }
+}
