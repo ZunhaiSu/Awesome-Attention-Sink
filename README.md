@@ -3,14 +3,11 @@
 
 <div align="center">
 
-[![PDF v2](https://img.shields.io/badge/PDF-v2-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://arxiv.org/pdf/2604.10098v2)
-[![arXiv v2](https://img.shields.io/badge/arXiv-2604.10098v2-b31b1b?style=for-the-badge)](https://arxiv.org/abs/2604.10098v2)
-
+[![arXiv v2](https://img.shields.io/badge/arXiv-v2-b31b1b?style=flat)](https://arxiv.org/abs/2604.10098v2)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/ZunhaiSu/Awesome-Attention-Sink?style=social)](https://github.com/ZunhaiSu/Awesome-Attention-Sink/stargazers)
 
-**[Explore the Curated Paper List · 280 papers](https://zunhaisu.github.io/Awesome-Attention-Sink/)**<br>
-<sub>Companion index for the forthcoming survey revision.</sub>
+**[Explore the Curated Paper List · 280 papers](https://zunhaisu.github.io/Awesome-Attention-Sink/)**
 
 </div>
 
@@ -31,7 +28,7 @@
 ## 🔥 Latest News
 
 - **[2026-11-30]** 🚀 **Meet the new HTML Paper List!** We built a searchable companion to the survey, with paper summaries and a reading list for saved studies. [Explore the Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/)
-- **[2026-11-30]** 📚 **Survey revision · 280 distinct papers.** The revised Appendix A.1 expands on the June edition's **208 distinct references**. It adds direct evidence from three studies of Looped Transformers and broadens coverage of hybrid linear attention, autoregressive video diffusion, and 3D reconstruction. *Updated manuscript forthcoming.* <!-- Replace the status with a versioned manuscript link when the revision is public. -->
+- **[2026-11-30]** 📚 **Survey update.** As research on attention sinks grows, we’ve expanded our survey by **72 papers**, from **208 to 280**. The update covers new work on Looped Transformers, hybrid linear attention, and autoregressive video diffusion. *Updated manuscript forthcoming.* <!-- Replace the status with a versioned manuscript link when the revision is public. -->
 - **[2026-06-05]** 📊 **Paper list migrated!** The surveyed paper list moved to an online spreadsheet for easier searching and continuous updates.
 - **[2026-06-05]** 📚 **Update!** The second arXiv version added **50+ new papers** and a dedicated subsection on attention sinks in Diffusion Transformers. Thank you for all the feedback! [arXiv v2](https://arxiv.org/abs/2604.10098v2)
 - **[2026-04-14]** ✨ We thanked the authors of related work for their contributions, shared that we were preparing the survey for journal submission, and invited readers to suggest papers for the list.
@@ -129,4 +126,4 @@ Use this BibTeX to cite the public June 2026 arXiv edition.
 
 ## 📧 Contact
 
-**Zunhai Su** · Corresponding author · [zunhai.su@connect.hku.hk](mailto:zunhai.su@connect.hku.hk)
+For questions about the survey, please contact the corresponding author, **Zunhai Su**, at [zunhai.su@connect.hku.hk](mailto:zunhai.su@connect.hku.hk).

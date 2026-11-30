@@ -28,6 +28,6 @@ The build uses the appendix snapshot, original paper-list export, per-paper summ
 
 The site's survey BibTeX comes from the Citation section of `README.md`. After refreshing the appendix or correcting publication years, run `python maintenance/scripts/plot_research_trends.py` with Matplotlib installed to regenerate the README figure and check its alt text. The plot uses the publication year shown in the Paper List. The bar chart gives the number of papers in each period, and the lines show cumulative counts. A paper can count toward multiple research objectives and counts once in the overall total.
 
-The visitor map placeholder uses land geometry from [Natural Earth](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/).
+The footer uses the [MapMyVisitors widget for the Paper List](https://mapmyvisitors.com/web/1c9s7). The image loads on page visits to record activity, and the footer links to the provider's privacy notice.
 
 GitHub Pages currently publishes from `gh-pages`. The draft on the working branch can be reviewed separately from the online deployment.
