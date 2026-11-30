@@ -8,7 +8,7 @@ import subprocess
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from catalog import ROOT, load
+from site_data import ROOT, load
 
 APPENDIX = 'Attention_Sink_in_Transformers/Appendix/A_Summary_of_Surveyed_Papers.tex'
 AXES = ('utilization', 'interpretation', 'mitigation', 'applications')

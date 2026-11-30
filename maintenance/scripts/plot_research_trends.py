@@ -11,7 +11,7 @@ from matplotlib.ticker import MaxNLocator
 from matplotlib.transforms import blended_transform_factory
 
 from build_site import SITE_DATE
-from catalog import ROOT, load
+from site_data import ROOT, load
 
 
 def main():
