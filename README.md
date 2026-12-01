@@ -54,7 +54,7 @@
 <div align="center">
   <a href="Figures/num_research.png"><img src="Figures/num_research.png" alt="Publication trends in the 280-paper list. By period, 2019–2022 has 5 papers, followed by 3 in 2023, 36 in 2024, 99 in 2025, and 137 in 2026 through November 30. The cumulative counts are 280 overall, 165 for utilization, 127 for interpretation, and 53 for mitigation. Objectives can overlap." width="95%"></a>
   <br>
-  <em>Figure 2. Papers surveyed through 30 November 2026.</em>
+  <em>Figure 2. Papers surveyed through 1 December 2026.</em>
 </div>
 
 ## 🔍 Three Research Objectives

@@ -11,7 +11,7 @@ from urllib.parse import unquote
 
 from site_data import ROOT, load
 
-SITE_DATE='2026-11-30'
+SITE_DATE='2026-12-01'
 CATEGORY_DESCRIPTIONS={
  'Sink Token Preservation':'Retain sink tokens or their conditioning role during inference and compression.',
  'Attention Redistribution':'Redirect attention or associated activations in models with existing sink behavior.',
