@@ -2,6 +2,7 @@
   "links": {
     "https://aclanthology.org/2025.emnlp-main.421v2.pdf": "https://aclanthology.org/2025.emnlp-main.421/",
     "https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.39/133612": "https://aclanthology.org/2025.tacl-1.59/",
+    "https://doi.org/10.18653/v1/W19-4828": "https://aclanthology.org/W19-4828/",
     "https://doi.org/10.1002/jsid.70086": "https://arxiv.org/abs/2602.21780",
     "https://doi.org/10.1109/ICASSP55912.2026.11463794": "https://arxiv.org/abs/2510.22603",
     "https://openreview.net/forum?id=VHhwhmtx3b": "https://arxiv.org/abs/2410.05648",
@@ -24,6 +25,22 @@
         "arxiv": [],
         "doi": "10.18653/v1/2026.acl-long.530",
         "bibtex": "@inproceedings{han-etal-2026-evolving,\n    title = \"Evolving Sparsity: Leveraging Token Importance Dynamics for Efficient {LLM} Decoding with Sparse Attention\",\n    author = \"Han, Ruizi  and\n      Zhang, Miao  and\n      Qiao, Ziyue  and\n      Nie, Liqiang\",\n    editor = \"Liakata, Maria  and\n      Moreira, Viviane P.  and\n      Zhang, Jiajun  and\n      Jurgens, David\",\n    booktitle = \"Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)\",\n    month = jul,\n    year = \"2026\",\n    address = \"San Diego, California, United States\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.acl-long.530/\",\n    doi = \"10.18653/v1/2026.acl-long.530\",\n    pages = \"11554--11566\",\n    ISBN = \"979-8-89176-390-6\"\n}\n\n"
+      }
+    },
+    "wu2025scope": {
+      "paper": {
+        "arxiv": [
+          "2412.13649"
+        ],
+        "doi": "10.18653/v1/2025.acl-long.529"
+      }
+    },
+    "zhang2025anchor": {
+      "paper": {
+        "arxiv": [
+          "2411.06680"
+        ],
+        "doi": "10.1109/TSE.2025.3570680"
       }
     }
   }

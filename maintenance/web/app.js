@@ -23,7 +23,6 @@
     toggle.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
     toggle.setAttribute('aria-pressed',String(dark));
   }
-  const statuses = {D: ['Direct evidence','reviewed'], R: ['Related evidence','context'], '': ['Unassigned','']};
   const columns = ['year','title','venue','summary','architecture',...axes,'applications'];
   const link = (url,label,extra='') => /^https?:\/\//i.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener" ${extra}>${label}</a>` : '';
   const distinct = items => [...new Set(items)];
@@ -157,13 +156,6 @@
       return `<button class="tag ${axis}" data-category-axis="${axis}" data-value="${esc(value)}" title="${esc(tag.category)}">${esc(label)}</button>`;
     }),'category-list');
   }
-  function evidenceBadges(entries) {
-    return distinct(entries.map(entry => entry.evidence)).map(status => {
-      const [label,style] = statuses[status];
-      const models = entries.filter(entry => entry.evidence === status).map(entry => entry.architecture);
-      return `<span class="paper-status ${style}" title="${esc([label,...models].join(' · '))}">${status || '—'}</span>`;
-    }).join(' ');
-  }
   function paperRow({paper,entries}) {
     const leadAuthor = authorNames(paper)[0];
     const authorText = leadAuthor ? leadAuthor + (paper.authors.length > 1 ? ' et\u00a0al.' : '') : '';
@@ -208,12 +200,11 @@
       const names = axes.map(axis => data.taxonomy.core_axes[axis].name).concat('Application');
       const terms = [...axes,'applications'].map(axis => entry.display_labels[axis].map(classificationText).join('; '));
       return `<section class="paper-evidence">
-        <h4>${esc(entry.architecture)} ${evidenceBadges([entry])}</h4>
+        <h4>${esc(entry.architecture)}</h4>
         <dl class="detail-meta">
-          <dt>Evidence</dt><dd>${statuses[entry.evidence][0]}</dd>
           ${terms.map((value,i) => `<dt>${esc(names[i])}</dt><dd>${esc(value || '—')}</dd>`).join('')}
           <dt>Publication</dt><dd>${esc(venueLabel(entry))} · ${link(entry.url,'Source')}</dd>
-          ${entry.sections ? `<dt>Checked sections</dt><dd>${esc(entry.sections)}</dd>` : ''}
+          ${entry.sections ? `<dt>Relevant sections</dt><dd>${esc(entry.sections)}</dd>` : ''}
         </dl>
         ${entry.finding ? `<p class="evidence-note">${esc(entry.finding)}</p>` : ''}
         ${entry.limits ? `<p class="evidence-note">${esc(entry.limits)}</p>` : ''}</section>`;

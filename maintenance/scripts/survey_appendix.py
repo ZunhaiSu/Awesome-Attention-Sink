@@ -6,6 +6,7 @@ import json
 import re
 import subprocess
 from pathlib import Path
+from unicodedata import normalize
 from urllib.parse import urlsplit
 
 from site_data import ROOT, load
@@ -24,8 +25,17 @@ def source(repo, revision, path):
 def plain_tex(value):
     value = re.sub(r'\\(?:texttt|textsc|textit|emph|mathrm|ensuremath|mathcal)\s*\{', '', value)
     value = re.sub(r'\\([&%#_])', r'\1', value)
-    value = re.sub(r"\\['\x60^~\"=]([A-Za-z])", r'\1', value)
-    value = re.sub(r'\\(?:[Hcuvr])\s*\{([A-Za-z])\}', r'\1', value)
+    marks = {
+        "'": "\u0301", "\x60": "\u0300", "^": "\u0302", "~": "\u0303",
+        '"': "\u0308", "=": "\u0304", "c": "\u0327", "v": "\u030c",
+        "r": "\u030a", "H": "\u030b", "u": "\u0306",
+    }
+    def accent(match):
+        command, braced, bare = match.groups()
+        letter = (braced or bare).lstrip("\\")
+        return normalize('NFC', letter + marks[command])
+    value = re.sub(r"\\([\x27\x60^~\x22=cvrHu])\s*(?:\{(\\[ij]|[A-Za-z])\}|(\\[ij]|[A-Za-z]))",
+                   accent, value)
     value = value.replace(r'\LaTeX', 'LaTeX').replace(r'\ldots', '…').replace(r'\log', ' log')
     return ' '.join(re.sub(r'[{}$]', '', value).replace('~', ' ').split())
 

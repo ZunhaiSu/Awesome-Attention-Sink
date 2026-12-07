@@ -1,6 +1,6 @@
 {
-  "revision": "f090403aa4928e4dd77da6f53cbeddc7c287aeae",
-  "appendix_sha256": "96653dafa61dfb494427dab01dffb10923ab2353de339381a7ab21ae2138ca10",
+  "revision": "43e7122d41f2806dbf749b9f68cf6d8f17a02ccd",
+  "appendix_sha256": "db99b8c5301e406790ecabc5a80ebf234e443fe4cc1fdc722594e22a7ad7af69",
   "architectures": [
     "Classical Language Models",
     "Large Language Models",
@@ -239,7 +239,7 @@
     "cakar2026statespace": {
       "title": "State Space Attention: Learning Context-Dependent Memory Retention",
       "authors": [
-        "Cakar, Ege",
+        "Çakar, Ege",
         "Pehlevan, Cengiz"
       ],
       "arxiv": [
@@ -370,7 +370,7 @@
     "arxiv2610_06012": {
       "title": "Spectral Geometry of Attention: From Information Routing to Uncertainty",
       "authors": [
-        "Giulio Vigan\\`o",
+        "Giulio Viganò",
         "Simone Melzi",
         "Maks Ovsjanikov"
       ],
@@ -572,7 +572,7 @@
         "Owen, Louis",
         "Chowdhury, Nilabhra Roy",
         "Kumar, Abhay",
-        "Gura, Fabian"
+        "Güra, Fabian"
       ],
       "arxiv": [
         "2503.22329"
@@ -638,8 +638,8 @@
     "sukenik2026sink": {
       "title": "Sink vs. diagonal patterns as mechanisms for attention switch and oversmoothing prevention",
       "authors": [
-        "Suken\\'\\ik, Peter",
-        "Amado, Cristina Lopez",
+        "Súkeník, Peter",
+        "Amado, Cristina López",
         "Lampert, Christoph H",
         "Mondelli, Marco"
       ],
@@ -795,8 +795,8 @@
       "arxiv": [
         "2603.11487"
       ],
-      "doi": "",
-      "bibtex": "@article{ran2026attention,\n  title={Attention Sinks Are Provably Necessary in Softmax Transformers: Evidence from Trigger-Conditional Tasks},\n  author={Ran-Milo, Yuval},\n  journal={arXiv preprint arXiv:2603.11487},\n  year={2026},\n}\n"
+      "doi": "10.18653/v1/2026.acl-short.8",
+      "bibtex": "@inproceedings{ran2026attention,\n    title = {Attention Sinks Are Provably Necessary in Softmax Transformers: Evidence from Trigger-Conditional Tasks},\n    author = {Ran-Milo, Yuval},\n    editor = {Liakata, Maria  and\n      Moreira, Viviane P.  and\n      Zhang, Jiajun  and\n      Jurgens, David},\n    booktitle = {Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 2: Short Papers)},\n    year = {2026},\n    address = {San Diego, California, United States},\n    publisher = {Association for Computational Linguistics},\n    url = {https://aclanthology.org/2026.acl-short.8/},\n    doi = {10.18653/v1/2026.acl-short.8},\n    pages = {70--89},\n    note = {Preprint arXiv:2603.11487}\n}\n"
     },
     "wang2026summarize": {
       "title": "Summarize Before You Speak with ARACH: A Training-Free Inference-Time Plug-In for Enhancing LLMs via Global Attention Reallocation",
@@ -1022,7 +1022,7 @@
       "title": "Attention sinks and compression valleys in llms are two sides of the same coin",
       "authors": [
         "Queipo-de-Llano, Enrique",
-        "Arroyo, Alvaro",
+        "Arroyo, Álvaro",
         "Barbero, Federico",
         "Dong, Xiaowen",
         "Bronstein, Michael",
@@ -1551,11 +1551,11 @@
       "title": "Why do LLMs attend to the first token?",
       "authors": [
         "Barbero, Federico",
-        "Arroyo, Alvaro",
+        "Arroyo, Álvaro",
         "Gu, Xiangming",
         "Perivolaropoulos, Christos",
         "Bronstein, Michael",
-        "Velickovic, Petar",
+        "Veličković, Petar",
         "Pascanu, Razvan"
       ],
       "arxiv": [],
@@ -1895,7 +1895,7 @@
         "2510.09883"
       ],
       "doi": "",
-      "bibtex": "@article{hanevolving,\n  title={Evolving Sparsity: Leveraging Token Importance Dynamics for Efficient LLM Decoding with Sparse Attention},\n  author={Han, Ruizi and Zhang, Miao and Qiao, Ziyue and Nie, Liqiang},\n  journal={arXiv preprint arXiv:2510.09883},\n  year={2025},\n}\n"
+      "bibtex": "@inproceedings{hanevolving,\n  title={Evolving Sparsity: Leveraging Token Importance Dynamics for Efficient LLM Decoding with Sparse Attention},\n  author={Han, Ruizi and Zhang, Miao and Qiao, Ziyue and Nie, Liqiang},\n  booktitle={Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},\n  pages={11554--11566},\n  year={2026},\n  url={https://aclanthology.org/2026.acl-long.530/},\n  note={Preprint arXiv:2510.09883}\n}\n"
     },
     "zhang2025anchor": {
       "title": "Anchor attention, small cache: Code generation with large language models",
@@ -1906,9 +1906,7 @@
         "Gall, Harald C",
         "Chen, Taolue"
       ],
-      "arxiv": [
-        "2411.06680"
-      ],
+      "arxiv": [],
       "doi": "",
       "bibtex": "@article{zhang2025anchor,\n  title={Anchor attention, small cache: Code generation with large language models},\n  author={Zhang, Xiangyu and Zhou, Yu and Yang, Guang and Gall, Harald C and Chen, Taolue},\n  journal={IEEE Transactions on Software Engineering},\n  year={2025},\n  publisher={IEEE}\n}\n"
     },
@@ -1975,11 +1973,23 @@
         "He, Yulan",
         "Zhou, Deyu"
       ],
-      "arxiv": [
-        "2412.13649"
-      ],
+      "arxiv": [],
       "doi": "",
       "bibtex": "@inproceedings{wu2025scope,\n  title={Scope: Optimizing key-value cache compression in long-context generation},\n  author={Wu, Jialong and Wang, Zhenglin and Zhang, Linhai and Lai, Yilong and He, Yulan and Zhou, Deyu},\n  booktitle={Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},\n  pages={10775--10790},\n  year={2025}\n}\n"
+    },
+    "lee2025tale": {
+      "title": "TALE: Token-Adaptive Low-Rank KVCache Approximation with Reconstruction Elimination",
+      "authors": [
+        "Lee, Jaeseong",
+        "Hwang, Seung-won",
+        "Qiao, Aurick",
+        "Campos, Daniel",
+        "Yao, Zhewei",
+        "He, Yuxiong"
+      ],
+      "arxiv": [],
+      "doi": "10.1162/TACL.a.39",
+      "bibtex": "@article{lee2025tale,\n  title={TALE: Token-Adaptive Low-Rank KVCache Approximation with Reconstruction Elimination},\n  author={Lee, Jaeseong and Hwang, Seung-won and Qiao, Aurick and Campos, Daniel and Yao, Zhewei and He, Yuxiong},\n  journal={Transactions of the Association for Computational Linguistics},\n  volume={13},\n  pages={1298--1318},\n  year={2025},\n  publisher={MIT Press},\n  doi={10.1162/TACL.a.39},\n  url={https://aclanthology.org/2025.tacl-1.59/}\n}\n"
     },
     "acharya2025star": {
       "title": "Star attention: Efficient llm inference over long sequences",
@@ -2254,10 +2264,10 @@
         "Banino, Andrea",
         "Kapturowski, Steven",
         "Kumaran, Dharshan",
-        "Madeira Araujo, Joao",
+        "Madeira Araújo, João",
         "Vitvitskyi, Oleksandr",
         "Pascanu, Razvan",
-        "Velickovic, Petar"
+        "Veličković, Petar"
       ],
       "arxiv": [
         "2406.04267"
@@ -2596,7 +2606,7 @@
         "Cai, Ruisi",
         "Song, Zhao",
         "Tian, Yuandong",
-        "Re, Christopher",
+        "Ré, Christopher",
         "Barrett, Clark",
         "others"
       ],
@@ -2765,11 +2775,11 @@
     "ngnawe2026mindspike": {
       "title": "Mind the Spike: Mechanisms and Brittleness of Visual Massive Activations in Large Vision-Language Models",
       "authors": [
-        "Jonas Ngnaw\\'e",
+        "Jonas Ngnawé",
         "Yann Pequignot",
         "Sabyasachi Sahoo",
-        "Christian Gagn\\'e",
-        "Fr\\'ed\\'eric Precioso",
+        "Christian Gagné",
+        "Frédéric Precioso",
         "Sanmi Koyejo"
       ],
       "arxiv": [
@@ -2877,15 +2887,15 @@
         "Li, Junlin",
         "Yao, Weijun",
         "Ma, Xilai",
-        "Du, Guodong",
+        "DU, Guodong",
         "Wang, Wenya",
         "Li, Jing"
       ],
       "arxiv": [
         "2605.10622"
       ],
-      "doi": "",
-      "bibtex": "@article{chen2026vocabulary,\n  title={Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination},\n  author={Chen, Yangneng and Li, Junlin and Yao, Weijun and Ma, Xilai and Du, Guodong and Wang, Wenya and Li, Jing},\n  journal={arXiv preprint arXiv:2605.10622},\n  year={2026}\n}\n"
+      "doi": "10.18653/v1/2026.acl-long.1782",
+      "bibtex": "@inproceedings{chen2026vocabulary,\n    title = {Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination},\n    author = {Chen, Yangneng  and\n      Li, Junlin  and\n      Yao, Weijun  and\n      Ma, Xilai  and\n      DU, Guodong  and\n      Wang, Wenya  and\n      Li, Jing},\n    editor = {Liakata, Maria  and\n      Moreira, Viviane P.  and\n      Zhang, Jiajun  and\n      Jurgens, David},\n    booktitle = {Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)},\n    year = {2026},\n    address = {San Diego, California, United States},\n    publisher = {Association for Computational Linguistics},\n    url = {https://aclanthology.org/2026.acl-long.1782/},\n    doi = {10.18653/v1/2026.acl-long.1782},\n    pages = {38458--38485},\n    note = {Preprint arXiv:2605.10622}\n}\n"
     },
     "jung2026probing": {
       "title": "Probing Cross-modal Information Hubs in Audio-Visual LLMs",
@@ -3278,21 +3288,7 @@
       ],
       "arxiv": [],
       "doi": "",
-      "bibtex": "@article{chenvocabulary,\n  title={Vocabulary Fixation Reveals Visual Attention Sink for Hallucination Mitigation in LVLMs},\n  author={Chen, Yangneng and Li, Junlin and Ma, Xilai and DU, Guodong and Liu, Fangming and Zhang, Min and Li, Jing},\n  year={2025},\n  journal={Openreview},\n}\n"
-    },
-    "lee2025tale": {
-      "title": "TALE: Token-Adaptive Low-Rank KVCache Approximation with Reconstruction Elimination",
-      "authors": [
-        "Lee, Jaeseong",
-        "Hwang, Seung-won",
-        "Qiao, Aurick",
-        "Campos, Daniel",
-        "Yao, Zhewei",
-        "He, Yuxiong"
-      ],
-      "arxiv": [],
-      "doi": "",
-      "bibtex": "@article{lee2025tale,\n  title={TALE: Token-Adaptive Low-Rank KVCache Approximation with Reconstruction Elimination},\n  author={Lee, Jaeseong and Hwang, Seung-won and Qiao, Aurick and Campos, Daniel and Yao, Zhewei and He, Yuxiong},\n  journal={Transactions of the Association for Computational Linguistics},\n  volume={13},\n  pages={1298--1318},\n  year={2025},\n  publisher={MIT Press 255 Main Street, 9th Floor, Cambridge, Massachusetts 02142, USA~…}\n}\n"
+      "bibtex": "@article{chenvocabulary,\n  title={Vocabulary Fixation Reveals Visual Attention Sink for Hallucination Mitigation in LVLMs},\n  author={Chen, Yangneng and Li, Junlin and Ma, Xilai and DU, Guodong and Liu, Fangming and Zhang, Min and Li, Jing},\n  year={2025},\n  journal={OpenReview},\n  url={https://openreview.net/forum?id=8o7iV9l27T},\n}\n"
     },
     "yang2025seed": {
       "title": "Seed-story: Multimodal long story generation with large language model",
@@ -3371,7 +3367,7 @@
     "simeoni2025dinov3": {
       "title": "Dinov3",
       "authors": [
-        "Simeoni, Oriane",
+        "Siméoni, Oriane",
         "Vo, Huy V",
         "Seitzer, Maximilian",
         "Baldassarre, Federico",
@@ -3380,7 +3376,7 @@
         "Khalidov, Vasil",
         "Szafraniec, Marc",
         "Yi, Seungeun",
-        "Ramamonjisoa, Michael",
+        "Ramamonjisoa, Michaël",
         "others"
       ],
       "arxiv": [
@@ -3506,7 +3502,7 @@
     "darcet2024vision": {
       "title": "Vision transformers need registers",
       "authors": [
-        "Darcet, Timothee",
+        "Darcet, Timothée",
         "Oquab, Maxime",
         "Mairal, Julien",
         "Bojanowski, Piotr"
@@ -4273,7 +4269,7 @@
       "title": "A Mechanistic Analysis of Looped Reasoning Language Models",
       "authors": [
         "Blayney, Hugh",
-        "Arroyo, Alvaro",
+        "Arroyo, Álvaro",
         "Obando-Ceron, Johan",
         "Castro, Pablo Samuel",
         "Courville, Aaron",
@@ -4336,7 +4332,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.13548"
@@ -4375,7 +4371,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.07298"
@@ -4579,7 +4575,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2023",
       "url": "https://doi.org/10.52202/075280-3282"
@@ -4817,7 +4813,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2605.20670v2"
@@ -4851,7 +4847,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ICLR",
       "year": "2026",
       "url": "https://arxiv.org/abs/2504.03889v4"
@@ -4885,7 +4881,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.30634v2"
@@ -4919,7 +4915,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.10560v1"
@@ -4951,7 +4947,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.33625v1"
@@ -4983,7 +4979,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "ICLR",
       "year": "2026",
       "url": "https://openreview.net/forum?id=qCaq3jGb0S"
@@ -5015,7 +5011,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "ICLR",
       "year": "2025",
       "url": "https://arxiv.org/abs/2404.15574"
@@ -5049,7 +5045,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2605.19660v3"
@@ -5100,7 +5096,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.23508"
@@ -5146,7 +5142,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.20403"
@@ -5180,7 +5176,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.13548"
@@ -5226,7 +5222,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.03198"
@@ -5260,7 +5256,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2610.16745"
@@ -5294,7 +5290,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2610.07661"
@@ -5328,7 +5324,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2610.06012"
@@ -5362,7 +5358,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2610.00423"
@@ -5401,7 +5397,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.23585"
@@ -5489,7 +5485,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.22005"
@@ -5523,7 +5519,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "EMNLP",
       "year": "2026",
       "url": "https://aclanthology.org/2026.emnlp-main.1366/"
@@ -5574,7 +5570,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.00746"
@@ -5754,7 +5750,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2606.02288"
@@ -5788,7 +5784,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2606.02378"
@@ -5844,7 +5840,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2605.17887"
@@ -5883,7 +5879,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2603.09616"
@@ -6184,7 +6180,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "BlackboxNLP",
       "year": "2026",
       "url": "https://aclanthology.org/2026.blackboxnlp-1.71/"
@@ -6223,7 +6219,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ICML",
       "year": "2026",
       "url": "https://proceedings.mlr.press/v306/wang26ed.html"
@@ -6262,7 +6258,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ACL",
       "year": "2026",
       "url": "https://aclanthology.org/2026.acl-short.9/"
@@ -6580,9 +6576,9 @@
         ]
       },
       "evidence": "",
-      "venue": "arXiv",
+      "venue": "ACL",
       "year": "2026",
-      "url": "https://arxiv.org/abs/2603.11487"
+      "url": "https://aclanthology.org/2026.acl-short.8/"
     },
     {
       "paper": "wang2026summarize",
@@ -6652,7 +6648,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2603.06591"
@@ -6788,7 +6784,8 @@
           "Other Mitigation Techniques"
         ],
         "applications": [
-          "Model Tuning"
+          "Model Tuning",
+          "Safety & Robustness"
         ]
       },
       "display_labels": {
@@ -6809,6 +6806,10 @@
           {
             "label": "Model Tuning",
             "category": "Model Tuning"
+          },
+          {
+            "label": "Safety & Robustness",
+            "category": "Safety & Robustness"
           }
         ]
       },
@@ -7386,7 +7387,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2025",
       "url": "https://arxiv.org/abs/2512.22213"
@@ -7459,7 +7460,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2025",
       "url": "https://arxiv.org/abs/2511.09146"
@@ -7500,7 +7501,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2025",
       "url": "https://arxiv.org/abs/2511.23225"
@@ -7850,7 +7851,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "COLM",
       "year": "2025",
       "url": "https://openreview.net/pdf/b192f1bfa40f51a5501e78eb839aa697e1a1a6c3.pdf"
@@ -7918,7 +7919,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2025",
       "url": "https://arxiv.org/abs/2508.02546"
@@ -8391,7 +8392,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2025",
       "url": "https://doi.org/10.52202/085713-3345"
@@ -8561,7 +8562,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "COLM",
       "year": "2025",
       "url": "https://openreview.net/pdf?id=tu4dFUsW5z"
@@ -8799,7 +8800,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ICLR",
       "year": "2025",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4e23bee2df5fc72018d9d74d875d7cf3-Abstract-Conference.html"
@@ -8913,7 +8914,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2025",
       "url": "https://arxiv.org/abs/2502.00919"
@@ -8988,7 +8989,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "IJCAI",
       "year": "2025",
       "url": "https://arxiv.org/abs/2501.16383"
@@ -9385,9 +9386,9 @@
         ]
       },
       "evidence": "",
-      "venue": "arXiv",
-      "year": "2025",
-      "url": "https://openreview.net/forum?id=YPjcyMzhE2"
+      "venue": "ACL",
+      "year": "2026",
+      "url": "https://aclanthology.org/2026.acl-long.530/"
     },
     {
       "paper": "zhang2025anchor",
@@ -9431,9 +9432,9 @@
         ]
       },
       "evidence": "",
-      "venue": "arXiv",
+      "venue": "IEEE TSE",
       "year": "2025",
-      "url": "https://arxiv.org/abs/2411.06680"
+      "url": "https://doi.org/10.1109/TSE.2025.3570680"
     },
     {
       "paper": "lin2025look",
@@ -9620,9 +9621,43 @@
         ]
       },
       "evidence": "",
-      "venue": "arXiv",
+      "venue": "ACL",
       "year": "2025",
-      "url": "https://arxiv.org/abs/2412.13649"
+      "url": "https://aclanthology.org/2025.acl-long.529/"
+    },
+    {
+      "paper": "lee2025tale",
+      "architecture": "Large Language Models",
+      "labels": {
+        "utilization": [
+          "Sink Token Preservation"
+        ],
+        "interpretation": [],
+        "mitigation": [],
+        "applications": [
+          "Efficient Inference"
+        ]
+      },
+      "display_labels": {
+        "utilization": [
+          {
+            "label": "Sink Token Preservation",
+            "category": "Sink Token Preservation"
+          }
+        ],
+        "interpretation": [],
+        "mitigation": [],
+        "applications": [
+          {
+            "label": "Efficient Inference",
+            "category": "Efficient Inference"
+          }
+        ]
+      },
+      "evidence": "",
+      "venue": "TACL",
+      "year": "2025",
+      "url": "https://aclanthology.org/2025.tacl-1.59/"
     },
     {
       "paper": "acharya2025star",
@@ -9709,7 +9744,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ICLR",
       "year": "2025",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f1b04face60081b689ba740d39ea8f37-Abstract-Conference.html"
@@ -9794,7 +9829,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2024",
       "url": "https://arxiv.org/abs/2410.13835"
@@ -9877,7 +9912,7 @@
       "architecture": "Large Language Models",
       "labels": {
         "utilization": [
-          "Learnable Prefix Tokens"
+          "Sink Token Preservation"
         ],
         "interpretation": [],
         "mitigation": [],
@@ -9888,8 +9923,8 @@
       "display_labels": {
         "utilization": [
           {
-            "label": "Learnable Prefix Tokens",
-            "category": "Learnable Prefix Tokens"
+            "label": "Sink Token Preservation",
+            "category": "Sink Token Preservation"
           }
         ],
         "interpretation": [],
@@ -10120,7 +10155,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "MLSys",
       "year": "2024",
       "url": "https://arxiv.org/abs/2403.09054"
@@ -10147,7 +10182,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2024",
       "url": "https://arxiv.org/abs/2404.14469"
@@ -10174,7 +10209,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2024",
       "url": "https://arxiv.org/abs/2407.20485"
@@ -10513,7 +10548,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2024",
       "url": "https://doi.org/10.52202/079017-0330"
@@ -10622,7 +10657,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ACL",
       "year": "2024",
       "url": "https://arxiv.org/abs/2402.09221"
@@ -10668,7 +10703,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "COLM",
       "year": "2024",
       "url": "https://openreview.net/pdf?id=F7aAhfitX6"
@@ -11103,7 +11138,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ICLR",
       "year": "2024",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/5e5fd18f863cbe6d8ae392a93fd271c9-Abstract-Conference.html"
@@ -11171,7 +11206,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2023",
       "url": "https://arxiv.org/abs/2306.14048"
@@ -11239,7 +11274,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.36760"
@@ -11480,7 +11515,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2606.02378"
@@ -11587,7 +11622,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ICLR",
       "year": "2026",
       "url": "https://openreview.net/pdf/d138f767360d7765520117d36637220c556ef885.pdf"
@@ -11745,7 +11780,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2025",
       "url": "https://doi.org/10.52202/085713-3345"
@@ -11864,7 +11899,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ICLR",
       "year": "2026",
       "url": "https://openreview.net/forum?id=gVbPWbA97s"
@@ -11898,7 +11933,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "EMNLP",
       "year": "2026",
       "url": "https://aclanthology.org/2026.emnlp-main.2358/"
@@ -11939,7 +11974,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ACM MM",
       "year": "2026",
       "url": "https://arxiv.org/abs/2607.24017"
@@ -11973,7 +12008,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.23516"
@@ -12024,7 +12059,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.23508"
@@ -12070,7 +12105,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.23432"
@@ -12116,7 +12151,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2610.15855"
@@ -12167,7 +12202,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2610.11469"
@@ -12211,7 +12246,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.32808"
@@ -12289,7 +12324,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.01004"
@@ -12340,7 +12375,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.00746"
@@ -12384,7 +12419,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2607.01707"
@@ -12423,7 +12458,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2607.00434"
@@ -12467,7 +12502,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2605.22372"
@@ -12536,9 +12571,9 @@
         ]
       },
       "evidence": "",
-      "venue": "arXiv",
+      "venue": "ACL",
       "year": "2026",
-      "url": "https://arxiv.org/abs/2605.10622v1"
+      "url": "https://aclanthology.org/2026.acl-long.1782/"
     },
     {
       "paper": "jung2026probing",
@@ -12930,7 +12965,8 @@
         ],
         "applications": [
           "General Capability Enhancement",
-          "Mechanism Interpretability"
+          "Mechanism Interpretability",
+          "Model Tuning"
         ]
       },
       "display_labels": {
@@ -12955,10 +12991,14 @@
           {
             "label": "Mechanism Interpretability",
             "category": "Mechanism Interpretability"
+          },
+          {
+            "label": "Model Tuning",
+            "category": "Model Tuning"
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ICASSP",
       "year": "2026",
       "url": "https://doi.org/10.1109/ICASSP55912.2026.11463794"
@@ -13240,7 +13280,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "AAAI",
       "year": "2025",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32567"
@@ -13286,7 +13326,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ICLR",
       "year": "2025",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/da8a39bc39ae1c89dd6ebb1e3bcbb3f3-Abstract-Conference.html"
@@ -13327,7 +13367,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ICME",
       "year": "2025",
       "url": "https://arxiv.org/abs/2501.15021"
@@ -13456,7 +13496,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "IP&M",
       "year": "2026",
       "url": "https://doi.org/10.1016/j.ipm.2025.104431"
@@ -13495,7 +13535,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "EMNLP",
       "year": "2025",
       "url": "https://doi.org/10.18653/v1/2025.emnlp-main.174"
@@ -13530,43 +13570,9 @@
         ]
       },
       "evidence": "",
-      "venue": "arXiv",
+      "venue": "OpenReview",
       "year": "2025",
       "url": "https://openreview.net/forum?id=8o7iV9l27T"
-    },
-    {
-      "paper": "lee2025tale",
-      "architecture": "Multi-Modal Large Language Models",
-      "labels": {
-        "utilization": [
-          "Sink Token Preservation"
-        ],
-        "interpretation": [],
-        "mitigation": [],
-        "applications": [
-          "Efficient Inference"
-        ]
-      },
-      "display_labels": {
-        "utilization": [
-          {
-            "label": "Sink Token Preservation",
-            "category": "Sink Token Preservation"
-          }
-        ],
-        "interpretation": [],
-        "mitigation": [],
-        "applications": [
-          {
-            "label": "Efficient Inference",
-            "category": "Efficient Inference"
-          }
-        ]
-      },
-      "evidence": "",
-      "venue": "arXiv",
-      "year": "2025",
-      "url": "https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.39/133612"
     },
     {
       "paper": "yang2025seed",
@@ -13636,7 +13642,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.13548"
@@ -13675,7 +13681,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.18680"
@@ -13714,7 +13720,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.01004"
@@ -13775,7 +13781,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2606.08105v2"
@@ -13877,7 +13883,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2605.25799"
@@ -14337,7 +14343,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "COLM",
       "year": "2024",
       "url": "https://openreview.net/pdf?id=F7aAhfitX6"
@@ -14466,7 +14472,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2023",
       "url": "https://doi.org/10.52202/075280-3282"
@@ -14505,7 +14511,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2610.22975"
@@ -14551,7 +14557,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2610.13337"
@@ -14585,7 +14591,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.34539"
@@ -14636,7 +14642,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2607.19139"
@@ -14704,7 +14710,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ICML",
       "year": "2026",
       "url": "https://proceedings.mlr.press/v306/wu26ax.html"
@@ -15037,7 +15043,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2025",
       "url": "https://arxiv.org/abs/2504.10317"
@@ -15076,7 +15082,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2025",
       "url": "https://arxiv.org/abs/2506.19852"
@@ -15103,7 +15109,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2025",
       "url": "https://arxiv.org/abs/2505.18584"
@@ -15239,7 +15245,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "XAI4Science",
       "year": "2026",
       "url": "https://openreview.net/forum?id=Fc7s3UrQr1"
@@ -15271,7 +15277,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "CVPR",
       "year": "2025",
       "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Kim_Text_Embedding_is_Not_All_You_Need_Attention_Control_for_CVPR_2025_paper.html"
@@ -15434,7 +15440,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ACL Findings",
       "year": "2026",
       "url": "https://doi.org/10.18653/v1/2026.findings-acl.2145"
@@ -15473,7 +15479,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2605.20670v2"
@@ -15549,7 +15555,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.08574"
@@ -15595,7 +15601,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2608.12149v4"
@@ -15746,7 +15752,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.26385"
@@ -15780,7 +15786,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "ECCV",
       "year": "2026",
       "url": "https://arxiv.org/abs/2602.21445"
@@ -15814,7 +15820,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2025",
       "url": "https://arxiv.org/abs/2509.21243"
@@ -15853,7 +15859,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.17629v1"
@@ -15892,7 +15898,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.27901"
@@ -15931,7 +15937,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "JSID",
       "year": "2026",
       "url": "https://doi.org/10.1002/jsid.70086"
@@ -16038,7 +16044,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2605.21028v5"
@@ -16077,7 +16083,7 @@
           }
         ]
       },
-      "evidence": "R",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.34907v1"
@@ -16118,7 +16124,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "CVPR",
       "year": "2026",
       "url": "https://arxiv.org/abs/2601.16914"
@@ -16162,7 +16168,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2611.02822"
@@ -16327,7 +16333,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2605.20670v2"
@@ -16361,7 +16367,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "NeurIPS",
       "year": "2026",
       "url": "https://arxiv.org/abs/2604.11791v2"
@@ -16395,7 +16401,7 @@
           }
         ]
       },
-      "evidence": "D",
+      "evidence": "",
       "venue": "arXiv",
       "year": "2026",
       "url": "https://arxiv.org/abs/2609.01343v3"

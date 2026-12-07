@@ -22,8 +22,6 @@
   --utilization-soft: #f2f8fc;
   --interpretation-soft: #f0f8f7;
   --mitigation-soft: #f0f8f2;
-  --related-bg: #fbeeda;
-  --related-ink: #684519;
   --star-ink: #8b5b11;
   --star-fill: #ffd888;
   --star-wash: #fff0d5;
@@ -52,8 +50,6 @@
   --utilization-soft: #223545;
   --interpretation-soft: #20373c;
   --mitigation-soft: #27392f;
-  --related-bg: #4c3927;
-  --related-ink: #f0d1a3;
   --star-ink: #f5ce83;
   --star-fill: #edb855;
   --star-wash: #46351e;
@@ -445,17 +441,6 @@ a.table-paper-title:hover { text-decoration-color: currentColor; }
 .tag.mitigation { background: var(--mitigation); }
 .tag:hover { box-shadow: inset 0 0 0 1px var(--accent); }
 .unassigned { color: var(--muted); }
-.paper-status {
-  display: inline-block;
-  padding: 1px 5px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: var(--paper);
-  color: var(--muted);
-  font-size: .75rem;
-}
-.paper-status.reviewed { background: var(--utilization); color: var(--ink); }
-.paper-status.context { background: var(--related-bg); color: var(--related-ink); }
 .pagination { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 20px 0 10px; font-size: .875rem; color: var(--muted); }
 .compact-pagination { gap: 6px; margin: 0; font-size: .8125rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .compact-pagination button { min-width: 27px; padding: 1px 5px; font-size: 1rem; }
