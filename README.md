@@ -30,7 +30,7 @@
 ## 🔥 Latest News
 
 - **[2026-11-30]** 🚀 **Meet the new HTML Paper List!** We built a searchable companion to the survey, with paper summaries and a reading list for saved studies. [Explore the Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/)
-- **[2026-11-30]** 📚 **Survey update.** As research on attention sinks grows, we’ve expanded our survey by **72 papers**, from **208 to 280**. The update covers new work on Looped Transformers, hybrid linear attention, and autoregressive video diffusion. *Updated manuscript forthcoming.* <!-- Replace the status with a versioned manuscript link when the revision is public. -->
+- **[2026-11-30]** 📚 **Survey update.** To keep pace with research on attention sinks, we expanded the survey from **208 to 280 papers**, a net increase of **72**. The update covers new work on Looped Transformers, hybrid linear attention, and autoregressive video diffusion. *Updated manuscript forthcoming.*
 - **[2026-06-05]** 📊 **Paper list migrated!** The surveyed paper list moved to an online spreadsheet for easier searching and continuous updates.
 - **[2026-06-05]** 📚 **Update!** The second arXiv version added **50+ new papers** and a dedicated subsection on attention sinks in Diffusion Transformers. Thank you for all the feedback! [arXiv v2](https://arxiv.org/abs/2604.10098v2)
 - **[2026-04-14]** ✨ We thanked the authors of related work for their contributions, shared that we were preparing the survey for journal submission, and invited readers to suggest papers for the list.
@@ -52,7 +52,7 @@
 ## 📈 Research Trends
 
 <div align="center">
-  <a href="Figures/num_research.png"><img src="Figures/num_research.png" alt="Publication trends in the 280-paper list. By period, 2019–2022 has 5 papers, followed by 3 in 2023, 36 in 2024, 99 in 2025, and 137 in 2026 through November 30. The cumulative counts are 280 overall, 165 for utilization, 127 for interpretation, and 53 for mitigation. Objectives can overlap." width="95%"></a>
+  <a href="Figures/num_research.png"><img src="Figures/num_research.png" alt="Publication trends in the 280-paper list. By period, 2019–2022 has 5 papers, followed by 3 in 2023, 36 in 2024, 99 in 2025, and 137 in 2026 through 1 December. The cumulative counts are 280 overall, 165 for utilization, 127 for interpretation, and 53 for mitigation. Objectives can overlap." width="95%"></a>
   <br>
   <em>Figure 2. Papers surveyed through 1 December 2026.</em>
 </div>
@@ -66,7 +66,7 @@ We group studies by their research objective. The same technique can serve diffe
 > Use sink behavior in an existing model or train dedicated tokens to take on that role.
 
 - **Sink Token Preservation.** Keep selected sink positions accessible when applying sparse attention or compressing the KV cache.
-- **Attention Redistribution.** Redirect attention from identified sinks toward task-relevant tokens or recalibrate attention scores in an existing model.
+- **Attention Redistribution.** Adjust attention toward or away from sinks. Related calibration methods change allocation indirectly.
 - **Learnable Prefix Tokens.** Learn auxiliary prefixes or registers that can receive sink attention or support internal computation.
 - **Sink Token Repurposing.** Reuse sink-associated representations or positions for tasks such as context compression or visual aggregation.
 
@@ -96,12 +96,12 @@ We group studies by their research objective. The same technique can serve diffe
 
 **[Open the Attention Sink Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/)**
 
-The Paper List has one row for each of the **280 distinct papers** in Appendix A.1 of the forthcoming revision.
+The Paper List covers **280 distinct papers**, indexed across **311 architecture entries** in Appendix A.1 of the forthcoming revision.
 
 ### How we curated the Paper List
 
 - **Deduplication and ordering.** Preprints and published versions of the same study share one entry. The original entries keep their order, followed by new papers in appendix order.
-- **Classification and evidence.** We use the survey's formal category names and retain separate classifications for each architecture. When the appendix assigns an evidence status, the paper details distinguish direct from related evidence.
+- **Classification.** We use the survey’s formal category names and retain separate classifications for each architecture. Related studies can inform an application or comparison without a research-objective label.
 - **Sources and summaries.** Each title links directly to the source. Entries pair checked publication details with an expandable summary and a BibTeX record.
 
 ### Browse and export
