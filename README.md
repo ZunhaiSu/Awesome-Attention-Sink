@@ -30,7 +30,7 @@
 ## 🔥 Latest News
 
 - **[2026-11-30]** 🚀 **Meet the new HTML Paper List!** We built a searchable companion to the survey, with paper summaries and a reading list for saved studies. [Explore the Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/)
-- **[2026-11-30]** 📚 **Survey update.** To keep pace with research on attention sinks, we expanded the survey from **208 to 280 papers**, a net increase of **72**. The update covers new work on Looped Transformers, hybrid linear attention, and autoregressive video diffusion. *Updated manuscript forthcoming.*
+- **[2026-11-30]** 📚 **Survey update.** To keep pace with research on attention sinks, we expanded the survey from **208 to 280 papers**, a net increase of **72**. The update covers new work on Looped Transformers, hybrid linear attention, and autoregressive video diffusion. [Read the revised survey (arXiv v3)](https://arxiv.org/abs/2604.10098v3)
 - **[2026-06-05]** 📊 **Paper list migrated!** The surveyed paper list moved to an online spreadsheet for easier searching and continuous updates.
 - **[2026-06-05]** 📚 **Update!** The second arXiv version added **50+ new papers** and a dedicated subsection on attention sinks in Diffusion Transformers. Thank you for all the feedback! [arXiv v2](https://arxiv.org/abs/2604.10098v2)
 - **[2026-04-14]** ✨ We thanked the authors of related work for their contributions, shared that we were preparing the survey for journal submission, and invited readers to suggest papers for the list.
@@ -96,7 +96,7 @@ We group studies by their research objective. The same technique can serve diffe
 
 **[Open the Attention Sink Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/)**
 
-The Paper List covers **280 distinct papers**, indexed across **311 architecture entries** in Appendix A.1 of the forthcoming revision.
+The Paper List covers **280 distinct papers**, indexed across **311 architecture entries** in Appendix A.1 of [the revised survey](https://arxiv.org/abs/2604.10098v3).
 
 ### How we curated the Paper List
 
@@ -112,17 +112,20 @@ To suggest a paper or report a correction, email Zunhai Su. [zunhai.su@connect.h
 
 ## 🌟 Citation
 
-Use this BibTeX to cite the public June 2026 arXiv edition.
+Use this BibTeX to cite [arXiv v3](https://arxiv.org/abs/2604.10098v3).
 
 ```bibtex
 @article{su2026attention,
   title={Attention sink in transformers: A survey on utilization, interpretation, and mitigation},
-  author={Su, Zunhai and Zhang, Hengyuan and Wu, Wei and Zhang, Yifan and Liu, Yaxiu and Xiao, He and Yang, Qingyao
-          and Sun, Yuxuan and Yang, Rui and Zhang, Chao and Xiong, Jing and Shen, Hui and Fan, Keyu and Ye, Weihao
-          and Tao, Chaofan and Wu, Taiqiang and Wan, Zhongwei and Zhang, Tiantian and Yan, Bowen and Li, Zhen and Zhang, Yiming
-          and Xie, Congkai and Qian, Yulei and Xie, Yuchen and Wu, Yik-Chung and Yang, Hongxia and Wong, Ngai},
+  author={Su, Zunhai and Zhang, Hengyuan and Wu, Wei and Zhang, Yifan and Liu, Yaxiu and Xiao, He
+          and Yang, Qingyao and Sun, Yuxuan and Yang, Rui and Zhang, Chao and Xiong, Jing and Shen, Hui
+          and Fan, Keyu and Ye, Weihao and Tao, Chaofan and Wu, Taiqiang and Li, Junlin and Zhuang, Xialie
+          and Wan, Zhongwei and Zhang, Tiantian and Li, Zhen and Zhang, Yiming and Xie, Congkai
+          and Tan, Jianchao and Qian, Yulei and Zhang, Kefeng and Xie, Yuchen and Wu, Yik-Chung
+          and Yang, Hongxia and Wong, Ngai},
   journal={arXiv preprint arXiv:2604.10098},
-  year={2026}
+  year={2026},
+  url={https://arxiv.org/abs/2604.10098v3}
 }
 ```
 
