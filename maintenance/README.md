@@ -1,18 +1,18 @@
 # Paper List maintenance
 
-The [online Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/) follows Appendix A.1 of the long survey. Each study appears once. The original list keeps its order, with new papers following in appendix order. The original spreadsheet snapshot in `data/sources/` preserves that ordering.
+The [online Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/) tracks the survey and incorporates publication and classification corrections. Each study appears once. The original list keeps its order, with new papers following in appendix order. The original spreadsheet snapshot in `data/sources/` preserves that ordering.
 
 ## Update the list
 
-From the repository root, export Appendix A.1 from a local checkout of the long manuscript. Use the manuscript commit you want to publish.
+From the repository root, export the index from a local survey checkout. The exporter reads the structured table and category definitions in `literature_records/` alongside `reference.bib`. It also supports the original long-form Appendix A.1.
 
 ```sh
-python3 maintenance/scripts/survey_appendix.py /path/to/long-manuscript HEAD
+python3 maintenance/scripts/survey_appendix.py /path/to/survey HEAD
 ```
 
 These paths are relative to `maintenance/`.
 
-- Add a short, source-based summary for each new paper in `data/site/paper-summaries.json`. Use `data/site/paper-links.json` for verified link and publication corrections and `data/site/appendix-notes.json` for architecture-specific evidence notes.
+- Add a short, source-based summary for each new paper in `data/site/paper-summaries.json`. Use `data/site/paper-links.json` for verified links, publication details and alternate titles. Record architecture-specific evidence in `data/site/appendix-notes.json`.
 - Use the category names in `data/taxonomy.json`. Keep preprints and published versions of the same study under one entry.
 - Update `SITE_DATE` in `scripts/build_site.py` to the literature cutoff. Update the count and citation in the [project README](../README.md) as needed. The site takes its survey BibTeX from that README.
 

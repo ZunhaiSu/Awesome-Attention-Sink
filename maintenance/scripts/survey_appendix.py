@@ -1,4 +1,4 @@
-"""Export the public long-version Appendix A.1 at a specific Git revision."""
+"""Export a paper index and bibliography from a survey revision."""
 
 import argparse
 import hashlib
@@ -37,6 +37,7 @@ def plain_tex(value):
     value = re.sub(r"\\([\x27\x60^~\x22=cvrHu])\s*(?:\{(\\[ij]|[A-Za-z])\}|(\\[ij]|[A-Za-z]))",
                    accent, value)
     value = value.replace(r'\LaTeX', 'LaTeX').replace(r'\ldots', '…').replace(r'\log', ' log')
+    value = value.replace("``", '“').replace("''", '”').replace('--', '–')
     return ' '.join(re.sub(r'[{}$]', '', value).replace('~', ' ').split())
 
 
@@ -54,10 +55,13 @@ def bib_field(entry, name):
     return entry[start.end():closing_brace(entry, start.end())] if start else ''
 
 
-def read_appendix(appendix, bibliography, taxonomy):
-    allowed = {axis: set(group['categories']) for axis, group in taxonomy['core_axes'].items()}
-    allowed['applications'] = set(taxonomy['applications'])
-    labels = {}
+def label_definitions(appendix, records):
+    if records is not None:
+        prefixes = dict(zip(('Uti', 'Interpret', 'Eliminate', 'App'), AXES))
+        for macro, label in records['detailed_inherited_table_tags'].items():
+            axis = next(axis for prefix, axis in prefixes.items() if macro.startswith(prefix))
+            yield macro, axis, plain_tex(label)
+        return
     for macro, style, label in re.findall(
         r'^\\def\\([A-Za-z]+)\{\\(UtilizeStyle|InterpretStyle|EliminateStyle|AppStyle)\{(.*)\}\}\s*$',
         appendix, re.M,
@@ -65,6 +69,26 @@ def read_appendix(appendix, bibliography, taxonomy):
         label = re.sub(r'\\begin\{tabular\}\[c\]\{@\{\}c@\{\}\}|\\end\{tabular\}', '', label)
         label = plain_tex(label.replace(r'\\', ' '))
         axis = dict(zip(('UtilizeStyle', 'InterpretStyle', 'EliminateStyle', 'AppStyle'), AXES))[style]
+        if label == 'Mechanism Interpretability':
+            label = 'Mechanistic Interpretability'
+        yield macro, axis, label
+
+
+def index_rows(appendix):
+    for row in json.loads(appendix)['active_rows']:
+        cells = row['row'].split(' & ')
+        if len(cells) != 6 or cells[0] != r'\citealt{' + row['key'] + '}':
+            raise ValueError(f"Invalid index row for {row['key']}")
+        yield (row['architecture'], row['key'], cells[1:5], row['source'],
+               row['year'], row['link'], '')
+
+
+def read_appendix(appendix, bibliography, taxonomy, records=None):
+    """Accept either the long-form TeX appendix or the structured study index."""
+    allowed = {axis: set(group['categories']) for axis, group in taxonomy['core_axes'].items()}
+    allowed['applications'] = set(taxonomy['applications'])
+    labels = {}
+    for macro, axis, label in label_definitions(appendix, records):
         parent = label if label in allowed[axis] else FINE_LABEL_PARENTS.get(
             label, {'interpretation': 'Other Mechanistic Interpretations', 'mitigation': 'Other Mitigation Techniques'}.get(axis))
         if parent not in allowed[axis]:
@@ -74,23 +98,17 @@ def read_appendix(appendix, bibliography, taxonomy):
     entries = {m[1]: bibliography[m.start():closing_brace(bibliography, m.end()) + 1]
                for m in re.finditer(r'(?m)^@\w+\{([^,]+),', bibliography)}
     rows, works, groups = [], {}, []
-    for line in appendix.splitlines():
-        group = re.search(r'\[HTML\]\{EFEFEF\}\\textbf\{([^{}]+)\}', line)
-        if group:
-            groups.append(group[1].strip())
-        if not line.lstrip().startswith(r'\cite{'):
-            continue
-        paper, *cells, venue, year, link = re.split(r'(?<!\\)&', line, maxsplit=7)
-        key = re.search(r'\\cite\{([^{}]+)\}', paper)[1]
-        evidence = re.search(r'\\SinkEvidence\{([DR])\}', paper)
-        url = re.search(r'\\href\{([^{}]+)\}', link)[1]
-        if not groups or len(cells) != len(AXES) or urlsplit(url).scheme != 'https':
+    lines = index_rows(appendix) if records is not None else tex_rows(appendix)
+    for group, key, cells, venue, year, url, evidence in lines:
+        if group not in groups:
+            groups.append(group)
+        if not group or len(cells) != len(AXES) or urlsplit(url).scheme != 'https':
             raise ValueError(f'Invalid appendix row: {key}')
         tags, displayed = {}, {}
         for axis, cell in zip(AXES, cells):
             tags[axis], displayed[axis] = [], []
             for macro in re.findall(r'\\([A-Za-z]+)', cell):
-                if macro in {'begin', 'end', 'None'}:
+                if macro in {'begin', 'end', 'None', 'newline'}:
                     continue
                 source_axis, label, parent = labels[macro]
                 if axis != source_axis:
@@ -108,7 +126,7 @@ def read_appendix(appendix, bibliography, taxonomy):
         works.setdefault(key, {'title': title, 'authors': authors, 'arxiv': arxiv_ids,
                                'doi': bib_field(entry, 'doi'), 'bibtex': entry + '\n'})
         rows.append({'paper': key, 'architecture': groups[-1], 'labels': tags, 'display_labels': displayed,
-                     'evidence': evidence[1] if evidence else '', 'venue': plain_tex(venue), 'year': year, 'url': url})
+                     'evidence': evidence, 'venue': plain_tex(venue), 'year': year, 'url': url})
     if not rows or len(set(groups)) != len(groups):
         raise ValueError('Invalid appendix architecture groups')
     if len({(row['paper'], row['architecture']) for row in rows}) != len(rows):
@@ -116,10 +134,32 @@ def read_appendix(appendix, bibliography, taxonomy):
     return {'architectures': groups, 'papers': works, 'rows': rows}
 
 
+def tex_rows(appendix):
+    current = None
+    for line in appendix.splitlines():
+        group = re.search(r'\[HTML\]\{EFEFEF\}\\textbf\{([^{}]+)\}', line)
+        if group:
+            current = group[1].strip()
+        if not line.lstrip().startswith(r'\cite{'):
+            continue
+        paper, *cells, venue, year, link = re.split(r'(?<!\\)&', line, maxsplit=7)
+        key = re.search(r'\\cite\{([^{}]+)\}', paper)[1]
+        evidence = re.search(r'\\SinkEvidence\{([DR])\}', paper)
+        url = re.search(r'\\href\{([^{}]+)\}', link)[1]
+        yield current, key, cells, venue, year, url, evidence[1] if evidence else ''
+
+
 def export(repo, revision):
     commit = subprocess.check_output(['git', '-C', str(repo), 'rev-parse', revision], text=True).strip()
-    appendix = source(repo, commit, APPENDIX)
     bibliography = source(repo, commit, 'reference.bib')
+    index = 'literature_records/full_table_records.json'
+    if subprocess.check_output(['git', '-C', str(repo), 'ls-tree', '--name-only', commit, index]):
+        appendix = source(repo, commit, index)
+        labels = source(repo, commit, 'literature_records/canonical_taxonomy.json')
+        data = read_appendix(appendix, bibliography, load('data/taxonomy.json'), json.loads(labels))
+        # Identify the exported data by content, independently of the source repository.
+        return {'appendix_sha256': hashlib.sha256(appendix.encode()).hexdigest(), **data}
+    appendix = source(repo, commit, APPENDIX)
     data = read_appendix(appendix, bibliography, load('data/taxonomy.json'))
     return {'revision': commit, 'appendix_sha256': hashlib.sha256(appendix.encode()).hexdigest(), **data}
 

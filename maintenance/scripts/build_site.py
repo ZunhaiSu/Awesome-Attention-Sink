@@ -30,6 +30,7 @@ CATEGORY_DESCRIPTIONS={
 
 # Earlier paper links that are absent from the current bibliography.
 LEGACY_IDENTIFIERS = {
+    'url:https://openreview.net/forum?id=8o7iV9l27T': 'chen2026vocabulary',
     'url:https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/main/DeepSeek_V4.pdf': 'deepseekai2026deepseekv4',
     'arxiv:2510.22603': 'cappellazzo2025mitigating',
     'arxiv:2505.05892': 'lappe2025register',
@@ -61,12 +62,14 @@ def title_key(value):
     return ''.join(char for char in normalize('NFKC', value).casefold() if char.isalnum())
 
 
-def source_order(snapshot, source):
+def source_order(snapshot, source, publications):
     works = snapshot['papers']
     links = defaultdict(set)
     titles = defaultdict(set)
     for key, paper in works.items():
-        titles[title_key(paper['title'])].add(key)
+        paper = {**paper, **publications.get(key, {}).get('paper', {})}
+        for title in [paper['title'], *paper.get('alternate_titles', [])]:
+            titles[title_key(title)].add(key)
         for identifier in identifiers(paper['doi']) | {'arxiv:' + aid for aid in paper['arxiv']}:
             links[identifier].add(key)
     for row in snapshot['rows']:
@@ -109,7 +112,7 @@ def build(output=None, check=False):
         category for group in taxonomy['core_axes'].values() for category in group['categories']
     }
 
-    originals = source_order(snapshot, feishu)
+    originals = source_order(snapshot, feishu, publications)
     missing_summaries = snapshot['papers'].keys() - summaries.keys()
     if missing_summaries:
         raise ValueError(f"Missing paper summaries: {', '.join(sorted(missing_summaries))}")
@@ -133,6 +136,19 @@ def build(output=None, check=False):
         }
         for key in keys
     ]
+    for paper in papers:
+        # Keep the BibTeX destination and searchable IDs in sync with the title link.
+        url = paper['entries'][0]['url']
+        ids = re.findall(r'arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})', url)
+        paper['arxiv'] = list(dict.fromkeys(paper['arxiv'] + ids))
+        paper['bibtex'] = re.sub(r'https://[^\s}"\\]+',
+                                 lambda match: paper_links.get(match[0], match[0]), paper['bibtex'])
+
+    if len({p['entries'][0]['url'] for p in papers}) != len(papers):
+        raise ValueError('Check for duplicate studies or repeated paper links')
+    if any(len({(e['url'], e['year'], e['venue']) for e in p['entries']}) != 1 for p in papers):
+        raise ValueError('Publication details must agree across architectures')
+
     architecture_tags = [tag for entries in by_paper.values() for entry in entries
                          for tag in entry.get('architecture_tags', [])]
     web = {

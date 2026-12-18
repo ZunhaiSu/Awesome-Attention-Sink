@@ -1,30 +1,165 @@
 {
   "links": {
     "https://aclanthology.org/2025.emnlp-main.421v2.pdf": "https://aclanthology.org/2025.emnlp-main.421/",
-    "https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.39/133612": "https://aclanthology.org/2025.tacl-1.59/",
-    "https://doi.org/10.18653/v1/W19-4828": "https://aclanthology.org/W19-4828/",
+    "https://arxiv.org/abs/2405.14858": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Mamba-Reg_Vision_Mamba_Also_Needs_Registers_CVPR_2025_paper.html",
+    "https://arxiv.org/abs/2507.19608": "https://arxiv.org/abs/2507.19608v1",
+    "https://arxiv.org/abs/2507.21526": "https://arxiv.org/abs/2507.21526v3",
+    "https://arxiv.org/abs/2509.21623": "https://arxiv.org/abs/2509.21623v1",
+    "https://arxiv.org/abs/2510.05688": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/55cb562b1f5af71f6707f3ff3c7941e6-Abstract-Conference.html",
+    "https://dl.acm.org/doi/abs/10.1145/3774904.3792911": "https://doi.org/10.1145/3774904.3792911",
     "https://doi.org/10.1002/jsid.70086": "https://arxiv.org/abs/2602.21780",
     "https://doi.org/10.1109/ICASSP55912.2026.11463794": "https://arxiv.org/abs/2510.22603",
+    "https://doi.org/10.1109/ICCAD66269.2025.11240713": "https://arxiv.org/abs/2508.16653",
+    "https://doi.org/10.1109/ICCV51701.2025.02208": "https://openaccess.thecvf.com/content/ICCV2025/html/Khaki_SparseVILA_Decoupling_Visual_Sparsity_for_Efficient_VLM_Inference_ICCV_2025_paper.html",
+    "https://doi.org/10.1109/ICCVW69036.2025.00197": "https://openaccess.thecvf.com/content/ICCV2025W/HiGen/html/Yang_SEED-Story_Multimodal_Long_Story_Generation_with_Large_Language_Model_ICCVW_2025_paper.html",
+    "https://doi.org/10.1109/TSE.2025.3570680": "https://arxiv.org/abs/2411.06680",
+    "https://doi.org/10.18653/v1/2021.acl-long.413": "https://aclanthology.org/2021.acl-long.413/",
+    "https://doi.org/10.18653/v1/2021.emnlp-main.627": "https://aclanthology.org/2021.emnlp-main.627/",
+    "https://doi.org/10.18653/v1/2021.findings-acl.300": "https://aclanthology.org/2021.findings-acl.300/",
+    "https://doi.org/10.18653/v1/2022.findings-emnlp.93": "https://aclanthology.org/2022.findings-emnlp.93/",
+    "https://doi.org/10.18653/v1/2024.findings-acl.460": "https://aclanthology.org/2024.findings-acl.460/",
+    "https://doi.org/10.18653/v1/2025.emnlp-main.174": "https://aclanthology.org/2025.emnlp-main.174/",
+    "https://doi.org/10.18653/v1/2026.acl-long.1782": "https://aclanthology.org/2026.acl-long.1782/",
+    "https://doi.org/10.18653/v1/2026.findings-acl.2145": "https://aclanthology.org/2026.findings-acl.2145/",
+    "https://doi.org/10.18653/v1/2026.findings-acl.905": "https://aclanthology.org/2026.findings-acl.905/",
+    "https://doi.org/10.18653/v1/W19-4828": "https://aclanthology.org/W19-4828/",
+    "https://openreview.net/forum?id=3r7EPzZLIs": "https://arxiv.org/abs/2510.17021",
     "https://openreview.net/forum?id=VHhwhmtx3b": "https://arxiv.org/abs/2410.05648",
-    "https://openreview.net/forum?id=YPjcyMzhE2": "https://aclanthology.org/2026.acl-long.530/",
     "https://openreview.net/forum?id=gVbPWbA97s": "https://arxiv.org/abs/2510.09608",
     "https://openreview.net/forum?id=qCaq3jGb0S": "https://arxiv.org/abs/2512.03324",
     "https://openreview.net/pdf/b192f1bfa40f51a5501e78eb839aa697e1a1a6c3.pdf": "https://arxiv.org/abs/2508.04257",
     "https://openreview.net/pdf/d138f767360d7765520117d36637220c556ef885.pdf": "https://arxiv.org/abs/2507.23279",
     "https://openreview.net/pdf?id=F7aAhfitX6": "https://arxiv.org/abs/2402.17762",
     "https://openreview.net/pdf?id=XM31M3uSUU": "https://arxiv.org/abs/2609.03235",
-    "https://openreview.net/pdf?id=tu4dFUsW5z": "https://arxiv.org/abs/2504.02732"
+    "https://openreview.net/pdf?id=tu4dFUsW5z": "https://arxiv.org/abs/2504.02732",
+    "https://proceedings.mlsys.org/paper_files/paper/2024/hash/48fecef47b19fe501d27d338b6d52582-Abstract-Conference.html": "https://mlsys.org/2024/papers/aec2d56a-0acf-550b-98ae-710b8e891135",
+    "https://proceedings.mlsys.org/paper_files/paper/2024/hash/bbb7506579431a85861a05fff048d3e1-Abstract-Conference.html": "https://mlsys.org/2024/papers/b58f6c41-31ea-5659-8821-4118fa2e3277",
+    "https://www.arxiv.org/abs/2601.00919": "https://arxiv.org/abs/2601.00919",
+    "https://www.arxiv.org/abs/2602.08071": "https://arxiv.org/abs/2602.08071"
   },
   "publications": {
+    "bae2026affine": {
+      "paper": {
+        "arxiv": [
+          "2602.23057"
+        ]
+      }
+    },
+    "binkowski2026attention": {
+      "paper": {
+        "arxiv": [
+          "2604.10697"
+        ]
+      }
+    },
+    "chen2026vocabulary": {
+      "paper": {
+        "arxiv": [
+          "2605.10622"
+        ],
+        "alternate_titles": [
+          "Vocabulary Fixation Reveals Visual Attention Sink for Hallucination Mitigation in LVLMs"
+        ]
+      }
+    },
+    "fu2025h2eal": {
+      "paper": {
+        "arxiv": [
+          "2508.16653"
+        ]
+      }
+    },
+    "fu2026attention2": {
+      "paper": {
+        "arxiv": [
+          "2602.01203"
+        ]
+      }
+    },
     "hanevolving": {
-      "entry": {
-        "venue": "ACL",
-        "year": "2026"
-      },
       "paper": {
         "arxiv": [],
         "doi": "10.18653/v1/2026.acl-long.530",
         "bibtex": "@inproceedings{han-etal-2026-evolving,\n    title = \"Evolving Sparsity: Leveraging Token Importance Dynamics for Efficient {LLM} Decoding with Sparse Attention\",\n    author = \"Han, Ruizi  and\n      Zhang, Miao  and\n      Qiao, Ziyue  and\n      Nie, Liqiang\",\n    editor = \"Liakata, Maria  and\n      Moreira, Viviane P.  and\n      Zhang, Jiajun  and\n      Jurgens, David\",\n    booktitle = \"Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)\",\n    month = jul,\n    year = \"2026\",\n    address = \"San Diego, California, United States\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.acl-long.530/\",\n    doi = \"10.18653/v1/2026.acl-long.530\",\n    pages = \"11554--11566\",\n    ISBN = \"979-8-89176-390-6\"\n}\n\n"
+      }
+    },
+    "he2025trianglemix": {
+      "paper": {
+        "alternate_titles": [
+          "Accelerating Prefilling via Decoding-time Contribution Sparsity"
+        ]
+      }
+    },
+    "hongvariance": {
+      "paper": {
+        "title": "Variance Sensitivity Induces Attention Entropy Collapse and Instability in Transformers",
+        "doi": "10.18653/v1/2025.emnlp-main.421",
+        "bibtex": "@inproceedings{hong-lee-2025-variance,\n    title = \"Variance Sensitivity Induces Attention Entropy Collapse and Instability in Transformers\",\n    author = \"Hong, Jonghyun  and\n      Lee, Sungyoon\",\n    editor = \"Christodoulopoulos, Christos  and\n      Chakraborty, Tanmoy  and\n      Rose, Carolyn  and\n      Peng, Violet\",\n    booktitle = \"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.emnlp-main.421/\",\n    doi = \"10.18653/v1/2025.emnlp-main.421\",\n    pages = \"8360--8378\",\n    ISBN = \"979-8-89176-332-6\"\n}\n\n"
+      }
+    },
+    "khaki2025sparsevila": {
+      "paper": {
+        "arxiv": [
+          "2510.17777"
+        ]
+      }
+    },
+    "li2026paosc": {
+      "paper": {
+        "doi": "10.1145/3774904.3792911",
+        "bibtex": "@inproceedings{li2026paosc,\n  title={{PAOSC: Plug-and-play Attention Optimization for Semantic Consistency in LLMs}},\n  author={Li, Chang and Liu, Yawei and Long, Chun and Zhao, Jing and Du, Guanyao},\n  booktitle={Proceedings of the ACM Web Conference 2026},\n  pages={8565--8568},\n  year={2026},\n  doi={10.1145/3774904.3792911},\n}\n"
+      }
+    },
+    "li2026structural": {
+      "paper": {
+        "arxiv": [
+          "2605.06611"
+        ]
+      }
+    },
+    "liu2026krause": {
+      "paper": {
+        "arxiv": [
+          "2602.11534"
+        ]
+      }
+    },
+    "liu2026slash": {
+      "paper": {
+        "arxiv": [
+          "2605.10503"
+        ]
+      }
+    },
+    "qi2025deltallm": {
+      "paper": {
+        "alternate_titles": [
+          "DeltaLLM: Delta-Key Sparse Attention for Edge LLMs"
+        ]
+      }
+    },
+    "shang2025forgetting": {
+      "paper": {
+        "arxiv": [
+          "2510.17021"
+        ]
+      }
+    },
+    "shi2026single": {
+      "paper": {
+        "arxiv": [
+          "2605.08504"
+        ]
+      }
+    },
+    "sun2026spike": {
+      "paper": {
+        "arxiv": [
+          "2603.05498"
+        ],
+        "alternate_titles": [
+          "The Spike, the Sparse and the Sink: Anatomy of Massive Activations and Attention Sinks"
+        ]
       }
     },
     "wu2025scope": {
@@ -35,12 +170,36 @@
         "doi": "10.18653/v1/2025.acl-long.529"
       }
     },
+    "yang2025seed": {
+      "paper": {
+        "arxiv": [
+          "2407.08683"
+        ]
+      }
+    },
     "zhang2025anchor": {
       "paper": {
         "arxiv": [
           "2411.06680"
         ],
         "doi": "10.1109/TSE.2025.3570680"
+      }
+    },
+    "zhang2026freetext": {
+      "paper": {
+        "arxiv": [
+          "2601.00535"
+        ],
+        "alternate_titles": [
+          "FreeText: Training-Free Text Rendering in Diffusion Transformers via Attention Localization and Spectral Glyph Injection"
+        ]
+      }
+    },
+    "zhu2025ojakv": {
+      "paper": {
+        "alternate_titles": [
+          "OjaKV: Context-Aware Online Low-Rank KV Cache Compression"
+        ]
       }
     }
   }
