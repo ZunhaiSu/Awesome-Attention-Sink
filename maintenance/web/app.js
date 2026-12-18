@@ -40,8 +40,17 @@
     for (const entry of paper.entries) byId.set(`${paperId(paper)}-${data.architectures.indexOf(entry.architecture)+1}`,paper);
     for (const id of paper.arxiv) byId.set(`as-arxiv-${id}`,paper);
   }
+  // Saved entries and deep links may still refer to the earlier manuscript.
+  const published = byId.get('appendix-chen2026vocabulary');
+  if (published) {
+    byId.set('appendix-chenvocabulary', published);
+    for (const entry of published.entries) {
+      const n = data.architectures.indexOf(entry.architecture) + 1;
+      byId.set('appendix-chenvocabulary-' + n, published);
+    }
+  }
   const searchText = new Map(data.papers.map(paper => [paper.key, normalize([
-    paper.key, paper.title, paper.authors.join(' '), authorNames(paper).join(' '), paper.arxiv.join(' '), paper.doi,
+    paper.key, paper.title, ...(paper.alternate_titles || []), paper.authors.join(' '), authorNames(paper).join(' '), paper.arxiv.join(' '), paper.doi,
     JSON.stringify(paper.entries), paper.summary.join(' '),
     ...paper.entries.flatMap(entry => facets.flatMap(axis => filterValues(entry,axis))),
   ].join(' '))]));

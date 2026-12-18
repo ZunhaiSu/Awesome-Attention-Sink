@@ -4,7 +4,7 @@
 <div align="center">
 
 [![arXiv 2604.10098](https://img.shields.io/badge/arXiv-2604.10098-b31b1b?style=flat)](https://arxiv.org/abs/2604.10098)
-[![Curated Paper List — 280 papers](https://img.shields.io/badge/Curated%20Paper%20List-280%20papers-246b77?style=flat)](https://zunhaisu.github.io/Awesome-Attention-Sink/)
+[![Curated Paper List — 279 papers](https://img.shields.io/badge/Curated%20Paper%20List-279%20papers-246b77?style=flat)](https://zunhaisu.github.io/Awesome-Attention-Sink/)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/ZunhaiSu/Awesome-Attention-Sink?style=social)](https://github.com/ZunhaiSu/Awesome-Attention-Sink/stargazers)<br>
 [![HKU — The University of Hong Kong](https://img.shields.io/badge/HKU-The%20University%20of%20Hong%20Kong-295c9f?style=flat)](https://www.hku.hk/)
@@ -29,7 +29,7 @@
 
 ## 🔥 Latest News
 
-- **[2026-12-07]** 📚 **Survey update.** To keep pace with research on attention sinks, we expanded the survey from **208 to 280 papers**, a net increase of **72**. The update covers new work on Looped Transformers, hybrid linear attention, and autoregressive video diffusion. [Read the revised survey (arXiv v3)](https://arxiv.org/abs/2604.10098v3)
+- **[2026-12-07]** 📚 **Survey update.** To keep pace with research on attention sinks, we expanded the survey from **208 to 280 entries** in arXiv v3. The update covers new work on Looped Transformers, hybrid linear attention, and autoregressive video diffusion. [Read the revised survey (arXiv v3)](https://arxiv.org/abs/2604.10098v3)
 - **[2026-11-30]** 🚀 **Meet the new HTML Paper List!** We built a searchable companion to the survey, with paper summaries and a reading list for saved studies. [Explore the Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/)
 - **[2026-06-05]** 📊 **Paper list migrated!** The surveyed paper list moved to an online spreadsheet for easier searching and continuous updates.
 - **[2026-06-05]** 📚 **Update!** The second arXiv version added **50+ new papers** and a dedicated subsection on attention sinks in Diffusion Transformers. Thank you for all the feedback! [arXiv v2](https://arxiv.org/abs/2604.10098v2)
@@ -52,7 +52,7 @@
 ## 📈 Research Trends
 
 <div align="center">
-  <a href="Figures/num_research.png"><img src="Figures/num_research.png" alt="Publication trends in the 280-paper list. By period, 2019–2022 has 5 papers, followed by 3 in 2023, 36 in 2024, 99 in 2025, and 137 in 2026 through 1 December. The cumulative counts are 280 overall, 165 for utilization, 127 for interpretation, and 53 for mitigation. Objectives can overlap." width="95%"></a>
+  <a href="Figures/num_research.png"><img src="Figures/num_research.png" alt="Publication trends in the 279-paper list. By period, 2019–2022 has 5 papers, followed by 3 in 2023, 36 in 2024, 97 in 2025, and 138 in 2026 through 1 December. The cumulative counts are 279 overall, 161 for utilization, 125 for interpretation, and 52 for mitigation. Objectives can overlap." width="95%"></a>
   <br>
   <em>Figure 2. Papers surveyed through 1 December 2026.</em>
 </div>
@@ -96,7 +96,7 @@ We group studies by their research objective. The same technique can serve diffe
 
 **[Open the Attention Sink Paper List](https://zunhaisu.github.io/Awesome-Attention-Sink/)**
 
-The Paper List covers **280 distinct papers**, indexed across **311 architecture entries** in Appendix A.1 of [the revised survey](https://arxiv.org/abs/2604.10098v3).
+The Paper List covers **279 distinct studies** across **310 architecture entries**. It follows [the survey](https://arxiv.org/abs/2604.10098v3) and groups earlier manuscripts with their published versions.
 
 ### How we curated the Paper List
 

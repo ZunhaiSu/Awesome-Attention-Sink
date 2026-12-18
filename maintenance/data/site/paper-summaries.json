@@ -272,10 +272,6 @@
     "Cache-consistent training and periodic refresh reduce the mismatch between short training and long streaming inference.",
     "The authors demonstrate reconstruction on kilometer-scale trajectories at real-time rates."
   ],
-  "chenvocabulary": [
-    "Logit-lens probes find that visual sink tokens repeatedly map to a small set of low-information words.",
-    "The authors use this signal to identify sinks and select heads for an inference-time intervention that strengthens visual grounding."
-  ],
   "choi2026sinks": [
     "This study distinguishes visual sinks that originate in the vision encoder from those that arise deeper in the language model.",
     "Perturbations show that sinks can supply scene-level priors while competing with local evidence.",
@@ -1133,9 +1129,8 @@
     "Its experiments distinguish the benefits of this two-stage design from simply masking high-norm tokens."
   ],
   "xiang2025dfrot": [
-    "DFRot designs rotations to reduce extreme activations before low-bit quantization.",
-    "It builds on evidence that some rotation families handle activation outliers more effectively than others.",
-    "The paper compares quantized accuracy and the distribution of transformed features."
+    "DFRot uses rotations to reduce activation outliers before post-training quantization.",
+    "The authors compare how different rotations affect the distribution of activations and the accuracy of low-bit models."
   ],
   "xiao2024efficient": [
     "StreamingLLM keeps a few initial tokens together with a recent context window.",

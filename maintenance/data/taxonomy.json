@@ -35,7 +35,7 @@
     "Model Pre-training",
     "Model Tuning",
     "Efficient Inference",
-    "Mechanism Interpretability",
+    "Mechanistic Interpretability",
     "Reducing Hallucination",
     "Safety & Robustness",
     "General Capability Enhancement",
@@ -75,7 +75,7 @@
     {
       "axis": "applications",
       "source_label": "4 Mechansim Interpretability",
-      "canonical_label": "Mechanism Interpretability"
+      "canonical_label": "Mechanistic Interpretability"
     },
     {
       "axis": "applications",
